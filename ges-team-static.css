@@ -1,0 +1,1091 @@
+/* GES leadership profiles: mirrored portrait panels with biography aligned to the portrait-side skills/social column. */
+.team-hero .eyebrow{display:none!important;}
+.team-hero-art .team-art-orbit-one,.team-hero-art .team-art-orbit-two,.team-hero-art .team-art-core,.team-hero-art .team-art-note,.team-hero-art .team-art-star,.team-hero-link span,.team-profile,.team-profile-featured{animation:none!important;transition:none!important;}
+.team-profile:hover{transform:none!important}.team-hero-carousel,.team-principles{display:none!important;}
+.team-profile-leadership{display:grid!important;grid-template-columns:minmax(330px,42%) minmax(0,1fr)!important;gap:clamp(28px,3.5vw,48px)!important;align-items:stretch!important;padding:clamp(22px,2.6vw,34px)!important;background:#fff!important;border:1px solid rgba(18,59,93,.09)!important;border-radius:18px!important;box-shadow:0 12px 38px rgba(18,59,93,.07)!important;overflow:hidden!important;direction:ltr!important;}
+.team-profile-leadership.team-profile-cofounder{grid-template-columns:minmax(0,1fr) minmax(330px,42%)!important;}
+.team-profile-leadership .team-leader-visual{grid-column:1;grid-row:1;min-width:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:stretch;}
+.team-profile-leadership.team-profile-cofounder .team-leader-visual{grid-column:2;}
+.team-profile-leadership .team-profile-photo{width:100%!important;max-width:none!important;min-height:0!important;aspect-ratio:4/4.7!important;overflow:hidden!important;margin:0!important;border-radius:14px!important;background:#e8efef!important;box-shadow:0 10px 26px rgba(18,59,93,.12)!important;}
+.team-profile-leadership .team-profile-photo img{display:block!important;width:100%!important;height:100%!important;min-height:0!important;aspect-ratio:4/4.7!important;object-fit:cover!important;object-position:center 30%!important;transform:none!important;filter:none!important;}
+.team-profile-leadership .team-leader-identity{position:relative;z-index:1;width:88%;margin:-30px auto 0!important;padding:13px 16px 12px!important;text-align:center!important;background:#fff!important;border:1px solid rgba(18,59,93,.08)!important;border-radius:13px!important;box-shadow:0 7px 20px rgba(18,59,93,.09)!important;}
+.team-profile-leadership .team-leader-identity h3{margin:0 0 5px!important;color:#17202a!important;font-size:clamp(20px,1.8vw,25px)!important;line-height:1.2!important;font-weight:800!important;}
+.team-profile-leadership .team-leader-role{display:block!important;margin:0!important;padding:0!important;background:transparent!important;color:#123b5d!important;font-size:14px!important;line-height:1.4!important;font-weight:750!important;}
+.team-profile-leadership .team-secondary-role{margin:5px 0 0!important;color:#159a9c!important;font-size:12px!important;line-height:1.4!important;font-weight:700!important;}
+.team-profile-leadership .team-skills-block{margin:18px auto 0!important;width:94%!important;padding:0!important;border:0!important;text-align:center!important;}
+.team-profile-leadership .team-skills-block h4{margin:0 0 10px!important;color:#17202a!important;font-size:15px!important;line-height:1.3!important;font-weight:800!important;}
+.team-profile-leadership .team-leader-expertise{width:100%!important;display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:7px 8px!important;margin:0!important;padding:0!important;}
+.team-profile-leadership .team-leader-expertise span{display:inline-flex!important;min-width:0!important;min-height:28px!important;padding:6px 10px!important;align-items:center!important;justify-content:center!important;text-align:center!important;border:0!important;border-radius:20px!important;background:#fff5e3!important;color:#a94b13!important;font-size:11px!important;line-height:1.2!important;font-weight:650!important;white-space:normal!important;overflow-wrap:anywhere!important;}
+.team-profile-leadership .team-leader-socials{width:100%!important;display:flex!important;flex-wrap:wrap!important;justify-content:center!important;align-items:center!important;gap:10px!important;margin:14px 0 0!important;padding:0!important;}
+.team-profile-leadership .team-leader-socials .team-social{display:inline-flex!important;width:36px!important;height:36px!important;min-width:36px!important;align-items:center!important;justify-content:center!important;border:0!important;border-radius:50%!important;background:#fff5e3!important;color:#b84e12!important;box-shadow:none!important;}
+.team-profile-leadership .team-leader-socials .team-social svg{width:17px!important;height:17px!important;fill:currentColor!important;stroke:currentColor!important;}
+.team-profile-leadership .team-leader-socials .team-social-instagram svg{fill:none!important;stroke:currentColor!important;stroke-width:2!important;stroke-linecap:round!important;stroke-linejoin:round!important;}
+.team-profile-leadership .team-leader-socials .team-social-instagram svg .icon-fill{fill:currentColor!important;stroke:none!important;}
+.team-profile-leadership .team-leader-biography{grid-column:2;grid-row:1;min-width:0!important;display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:stretch!important;text-align:left!important;padding:0!important;margin:0!important;}
+.team-profile-leadership.team-profile-cofounder .team-leader-biography{grid-column:1;}
+.team-profile-leadership .team-full-biography{display:block!important;margin:0!important;padding:0!important;white-space:normal!important;}
+.team-profile-leadership .team-bio-paragraph{margin:0 0 13px!important;padding:0!important;color:#344b5b!important;font-size:clamp(14px,1.02vw,15px)!important;line-height:1.68!important;font-weight:400!important;overflow-wrap:break-word!important;word-break:normal!important;}
+.team-profile-leadership .team-bio-paragraph:last-child{margin-bottom:0!important;}
+@media(max-width:900px) and (min-width:651px){.team-profile-leadership,.team-profile-leadership.team-profile-cofounder{grid-template-columns:minmax(0,1fr) minmax(260px,42%)!important;gap:22px!important;padding:18px!important;}.team-profile-leadership.team-profile-cofounder{grid-template-columns:minmax(260px,42%) minmax(0,1fr)!important;}.team-profile-leadership .team-bio-paragraph{font-size:13px!important;line-height:1.58!important;}}
+@media(max-width:650px){.team-profile-leadership,.team-profile-leadership.team-profile-cofounder{grid-template-columns:1fr!important;gap:20px!important;padding:15px!important;}.team-profile-leadership .team-leader-visual,.team-profile-leadership.team-profile-cofounder .team-leader-visual{grid-column:1!important;grid-row:1!important;width:100%!important;max-width:390px!important;margin-inline:auto!important;}.team-profile-leadership .team-profile-photo{width:100%!important;max-width:390px!important;aspect-ratio:4/4.7!important;}.team-profile-leadership .team-profile-photo img{object-position:center 30%!important;}.team-profile-leadership .team-leader-biography,.team-profile-leadership.team-profile-cofounder .team-leader-biography{grid-column:1!important;grid-row:2!important;width:100%!important;padding:0 3px 4px!important;}.team-profile-leadership .team-bio-paragraph{font-size:14px!important;line-height:1.62!important;margin-bottom:11px!important;}}
+@media(prefers-reduced-motion:reduce){.team-profile-leadership *{scroll-behavior:auto!important;animation:none!important;transition:none!important;}}
+
+/* Final leadership layout: mirrored columns and skills directly below each portrait card. */
+.team-profile-leadership .team-leader-expertise{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;justify-content:stretch!important;align-items:stretch!important;}
+.team-profile-leadership .team-leader-expertise span{width:100%!important;}
+
+/* Biography labels and clear role-first identity across every team profile. */
+.team-profile-leadership .team-leader-identity{display:flex!important;flex-direction:column!important;align-items:center!important;}
+.team-profile-leadership .team-leader-role{order:0!important;margin:0 0 6px!important;}
+.team-profile-leadership .team-leader-identity h3{order:1!important;margin:0!important;}
+.team-bio-heading{margin:0 0 12px!important;color:#159a9c!important;font-size:12px!important;line-height:1.35!important;font-weight:800!important;letter-spacing:.08em!important;text-transform:uppercase!important;}
+.team-profile-leadership .team-leader-biography{justify-content:center!important;}
+
+/* Leadership title hierarchy: full role below portrait and repeated as the biography heading. */
+.team-profile-leadership .team-leader-role{font-size:clamp(12px,1.05vw,14px)!important;line-height:1.45!important;white-space:normal!important;overflow-wrap:anywhere!important;max-width:100%!important;}
+.team-profile-leadership .team-leader-identity h3{margin:7px 0 0!important;}
+.team-profile-leadership .team-leader-bio-intro{margin:0 0 17px!important;}
+.team-profile-leadership .team-leader-bio-label{margin:0 0 7px!important;color:#159a9c!important;font-size:12px!important;line-height:1.3!important;font-weight:800!important;letter-spacing:.08em!important;text-transform:uppercase!important;}
+.team-profile-leadership .team-leader-bio-title{margin:0!important;color:#123b5d!important;font-size:clamp(20px,2vw,28px)!important;line-height:1.22!important;font-weight:800!important;overflow-wrap:anywhere!important;}
+
+/* Desktop refinement: slightly narrower portrait column so the photo, full role, and name sit more comfortably. */
+@media(min-width:901px){
+  .team-profile-leadership{grid-template-columns:minmax(300px,38%) minmax(0,1fr)!important;}
+  .team-profile-leadership.team-profile-cofounder{grid-template-columns:minmax(0,1fr) minmax(300px,38%)!important;}
+}
+@media(max-width:900px) and (min-width:651px){
+  .team-profile-leadership{grid-template-columns:minmax(250px,38%) minmax(0,1fr)!important;}
+  .team-profile-leadership.team-profile-cofounder{grid-template-columns:minmax(0,1fr) minmax(250px,38%)!important;}
+}
+
+
+/* Alignment and compact skills refinement requested for GES leadership profiles. */
+.team-profile-leadership{align-items:start!important;}
+.team-profile-leadership .team-leader-visual{height:auto!important;align-self:start!important;}
+.team-profile-leadership .team-leader-biography{align-self:start!important;justify-content:flex-start!important;padding-top:0!important;}
+.team-profile-leadership .team-leader-bio-intro{margin:0 0 11px!important;}
+.team-profile-leadership .team-leader-bio-label{margin:0 0 6px!important;}
+.team-profile-leadership .team-leader-bio-secondary{margin:7px 0 0!important;color:#159a9c!important;font-size:clamp(13px,1.05vw,15px)!important;line-height:1.45!important;font-weight:750!important;}
+.team-profile-leadership .team-skills-block{margin-top:15px!important;}
+.team-profile-leadership .team-skills-block h4{font-size:13px!important;margin-bottom:8px!important;}
+.team-profile-leadership .team-leader-expertise{gap:6px 7px!important;}
+.team-profile-leadership .team-leader-expertise span{min-height:25px!important;padding:5px 8px!important;font-size:10px!important;}
+@media(max-width:650px){.team-profile-leadership .team-leader-biography,.team-profile-leadership.team-profile-cofounder .team-leader-biography{justify-content:flex-start!important;}}
+
+
+/* Final leadership profile correction: show both executive and communications roles in full. */
+.team-profile-leadership .team-leader-identity{display:flex!important;flex-direction:column!important;align-items:center!important;gap:0!important;}
+.team-profile-leadership .team-leader-role{order:0!important;margin:0 0 4px!important;font-size:clamp(12px,1.02vw,14px)!important;line-height:1.4!important;}
+.team-profile-leadership .team-leader-secondary-role{order:1!important;margin:0 0 5px!important;color:#159a9c!important;font-size:clamp(11px,.94vw,13px)!important;line-height:1.4!important;font-weight:750!important;text-align:center!important;overflow-wrap:anywhere!important;}
+.team-profile-leadership .team-leader-identity h3{order:2!important;margin:0!important;}
+.team-profile-leadership{align-items:start!important;}
+.team-profile-leadership .team-leader-visual,.team-profile-leadership .team-leader-biography{align-self:start!important;}
+.team-profile-leadership .team-leader-biography{justify-content:flex-start!important;margin-top:0!important;padding-top:0!important;}
+.team-profile-leadership .team-leader-bio-intro{margin-top:0!important;padding-top:0!important;}
+.team-profile-leadership .team-profile-photo{margin-top:0!important;}
+@media(min-width:901px){.team-profile-leadership{grid-template-columns:minmax(290px,37%) minmax(0,1fr)!important;gap:clamp(26px,3vw,42px)!important;}.team-profile-leadership.team-profile-cofounder{grid-template-columns:minmax(0,1fr) minmax(290px,37%)!important;}}
+
+/* Compact, balanced two-line role treatment beneath the co-founder portrait. */
+.team-profile-leadership .team-leader-identity{width:92%!important;margin:-24px auto 0!important;padding:10px 12px 10px!important;gap:0!important;}
+.team-profile-leadership .team-leader-role,
+.team-profile-leadership .team-leader-secondary-role{display:block!important;width:100%!important;margin:0 0 3px!important;padding:0!important;color:#123b5d!important;font-size:clamp(11.5px,.92vw,13px)!important;line-height:1.38!important;font-weight:700!important;text-align:center!important;letter-spacing:0!important;white-space:normal!important;overflow-wrap:anywhere!important;}
+.team-profile-leadership .team-leader-secondary-role{margin-bottom:6px!important;}
+.team-profile-leadership .team-leader-identity h3{margin:0!important;font-size:clamp(17px,1.45vw,20px)!important;line-height:1.22!important;font-weight:800!important;}
+/* Keep both roles equally prominent in the biography introduction as well. */
+.team-profile-leadership .team-leader-bio-title,
+.team-profile-leadership .team-leader-bio-secondary{display:block!important;margin:0 0 4px!important;padding:0!important;color:#123b5d!important;font-size:clamp(17px,1.55vw,21px)!important;line-height:1.3!important;font-weight:800!important;letter-spacing:0!important;text-transform:none!important;overflow-wrap:anywhere!important;}
+.team-profile-leadership .team-leader-bio-secondary{margin-bottom:0!important;}
+@media(max-width:650px){
+ .team-profile-leadership .team-leader-identity{width:94%!important;margin-top:-20px!important;padding:10px 11px 9px!important;}
+ .team-profile-leadership .team-leader-role,
+ .team-profile-leadership .team-leader-secondary-role{font-size:12px!important;line-height:1.36!important;}
+ .team-profile-leadership .team-leader-identity h3{font-size:18px!important;}
+ .team-profile-leadership .team-leader-bio-title,
+ .team-profile-leadership .team-leader-bio-secondary{font-size:18px!important;line-height:1.3!important;}
+}
+
+
+/* V7 final refinement: name first under the portrait, followed by a compact combined role. */
+.team-profile-leadership .team-leader-identity{
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  width:92%!important;margin:-22px auto 0!important;padding:9px 12px 10px!important;
+  gap:0!important;text-align:center!important;
+}
+.team-profile-leadership .team-leader-identity h3{
+  order:0!important;margin:0 0 4px!important;
+  color:#17202a!important;font-size:clamp(18px,1.5vw,21px)!important;
+  line-height:1.2!important;font-weight:800!important;
+}
+.team-profile-leadership .team-leader-role{
+  order:1!important;display:block!important;width:100%!important;max-width:100%!important;
+  margin:0!important;padding:0!important;background:transparent!important;
+  color:#123b5d!important;font-size:clamp(10.5px,.82vw,12px)!important;
+  line-height:1.34!important;font-weight:700!important;letter-spacing:0!important;
+  text-align:center!important;white-space:normal!important;overflow-wrap:anywhere!important;
+  text-wrap:balance!important;
+}
+.team-profile-leadership .team-leader-bio-title{
+  display:block!important;margin:0!important;padding:0!important;color:#123b5d!important;
+  font-size:clamp(22px,1.85vw,25px)!important;line-height:1.28!important;
+  font-weight:800!important;letter-spacing:0!important;text-transform:none!important;
+  overflow-wrap:anywhere!important;text-wrap:pretty!important;
+}
+@media(max-width:650px){
+  .team-profile-leadership .team-leader-identity{
+    width:94%!important;margin-top:-19px!important;padding:9px 10px 9px!important;
+  }
+  .team-profile-leadership .team-leader-identity h3{font-size:18px!important;line-height:1.2!important;margin-bottom:4px!important;}
+  .team-profile-leadership .team-leader-role{font-size:11.5px!important;line-height:1.32!important;}
+  .team-profile-leadership .team-leader-bio-title{font-size:20px!important;line-height:1.3!important;}
+}
+
+
+/* V8 responsive typography: preserve whole words and keep the executive title first. */
+.team-profile-leadership .team-leader-identity{display:flex!important;flex-direction:column!important;align-items:center!important;}
+.team-profile-leadership .team-leader-identity h3{order:0!important;}
+.team-profile-leadership .team-leader-role{order:1!important;overflow-wrap:normal!important;word-break:normal!important;hyphens:none!important;text-wrap:balance!important;}
+.team-profile-leadership .team-leader-role-line{display:block!important;width:100%!important;max-width:100%!important;white-space:normal!important;overflow-wrap:normal!important;word-break:normal!important;hyphens:none!important;text-wrap:balance!important;}
+.team-profile-leadership .team-leader-bio-title{overflow-wrap:normal!important;word-break:normal!important;hyphens:none!important;text-wrap:balance!important;}
+.team-profile-leadership .team-leader-bio-title-line{display:block!important;max-width:100%!important;white-space:normal!important;overflow-wrap:normal!important;word-break:normal!important;hyphens:none!important;text-wrap:pretty!important;}
+@media(max-width:650px){
+ .team-profile-leadership .team-leader-role{font-size:11.5px!important;line-height:1.38!important;}
+ .team-profile-leadership .team-leader-role-line{font-size:inherit!important;line-height:inherit!important;}
+ .team-profile-leadership .team-leader-bio-title{font-size:20px!important;line-height:1.3!important;}
+ .team-profile-leadership .team-leader-bio-title-line{font-size:inherit!important;line-height:inherit!important;}
+}
+
+/* Dedicated Leadership category cards. Executive Leadership (Founder / Co-Founder) remains unchanged. */
+.team-group[data-team-category="Leadership"] .team-profile-grid-leadership{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  align-items:stretch!important;
+  gap:clamp(20px,2.2vw,30px)!important;
+}
+.team-group[data-team-category="Leadership"] .team-profile-team-leader{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  min-width:0!important;
+  height:100%!important;
+  padding:0 0 18px!important;
+  overflow:hidden!important;
+  background:#fff!important;
+  border:1px solid rgba(18,59,93,.10)!important;
+  border-radius:18px!important;
+  box-shadow:0 10px 30px rgba(18,59,93,.08)!important;
+  transform:none!important;
+  transition:none!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-photo{
+  width:100%!important;
+  aspect-ratio:4/4.55!important;
+  min-height:0!important;
+  overflow:hidden!important;
+  padding:14px 14px 0!important;
+  background:#f3f5f5!important;
+  box-sizing:border-box!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-photo img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  min-height:0!important;
+  object-fit:cover!important;
+  object-position:center 25%!important;
+  border-radius:11px!important;
+  transform:none!important;
+  filter:none!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-avatar{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:8px!important;
+  width:100%!important;
+  height:100%!important;
+  border-radius:11px!important;
+  background:linear-gradient(145deg,#e7eeee,#d8e2e5)!important;
+  color:#123b5d!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-avatar span{
+  display:grid!important;
+  width:76px!important;
+  height:76px!important;
+  place-items:center!important;
+  border-radius:50%!important;
+  background:#fff!important;
+  color:#123b5d!important;
+  font-size:25px!important;
+  font-weight:800!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-avatar small{
+  color:#526775!important;
+  font-size:10px!important;
+  font-weight:800!important;
+  letter-spacing:.12em!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-identity{
+  position:relative!important;
+  z-index:2!important;
+  width:88%!important;
+  margin:-25px auto 0!important;
+  padding:12px 13px 11px!important;
+  text-align:center!important;
+  background:#fff!important;
+  border:1px solid rgba(18,59,93,.08)!important;
+  border-radius:12px!important;
+  box-shadow:0 7px 19px rgba(18,59,93,.10)!important;
+  box-sizing:border-box!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-identity h3{
+  margin:0 0 5px!important;
+  color:#17202a!important;
+  font-size:clamp(17px,1.45vw,21px)!important;
+  line-height:1.25!important;
+  font-weight:800!important;
+  overflow-wrap:break-word!important;
+  word-break:normal!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-role{
+  margin:0!important;
+  color:#123b5d!important;
+  font-size:clamp(11px,.95vw,13px)!important;
+  line-height:1.45!important;
+  font-weight:700!important;
+  overflow-wrap:break-word!important;
+  word-break:normal!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-skills{
+  margin:16px 18px 0!important;
+  padding:0!important;
+  text-align:center!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-skills h4{
+  margin:0 0 9px!important;
+  color:#17202a!important;
+  font-size:13px!important;
+  line-height:1.35!important;
+  font-weight:800!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-skill-list{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  justify-content:center!important;
+  align-items:center!important;
+  gap:6px 7px!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-skill-list span{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  max-width:100%!important;
+  min-height:25px!important;
+  padding:5px 9px!important;
+  border:0!important;
+  border-radius:18px!important;
+  background:#fff4df!important;
+  color:#a94b13!important;
+  font-size:10.5px!important;
+  line-height:1.25!important;
+  font-weight:650!important;
+  text-align:center!important;
+  white-space:normal!important;
+  overflow-wrap:break-word!important;
+  word-break:normal!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-biography{
+  margin:17px 20px 0!important;
+  color:#344b5b!important;
+  font-size:13px!important;
+  line-height:1.62!important;
+  text-align:left!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-biography .team-member-bio-label{
+  margin:0 0 8px!important;
+  color:#159a9c!important;
+  font-size:11px!important;
+  line-height:1.3!important;
+  font-weight:800!important;
+  letter-spacing:.08em!important;
+  text-transform:uppercase!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-biography p:not(.team-member-bio-label){
+  margin:0 0 10px!important;
+  color:#344b5b!important;
+  font-size:13px!important;
+  line-height:1.62!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-biography p:last-child{margin-bottom:0!important;}
+.team-group[data-team-category="Leadership"] .team-member-socials{
+  display:flex!important;
+  justify-content:center!important;
+  align-items:center!important;
+  flex-wrap:wrap!important;
+  gap:9px!important;
+  margin:auto 18px 0!important;
+  padding-top:16px!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-socials .team-social{
+  display:inline-flex!important;
+  width:35px!important;
+  height:35px!important;
+  min-width:35px!important;
+  align-items:center!important;
+  justify-content:center!important;
+  border:0!important;
+  border-radius:50%!important;
+  background:#fff4df!important;
+  color:#a94b13!important;
+  box-shadow:none!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-socials .team-social svg{
+  width:17px!important;
+  height:17px!important;
+  fill:currentColor!important;
+  stroke:currentColor!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-socials .team-social-instagram svg{
+  fill:none!important;
+  stroke:currentColor!important;
+  stroke-width:2!important;
+  stroke-linecap:round!important;
+  stroke-linejoin:round!important;
+}
+@media(max-width:700px){
+  .team-group[data-team-category="Leadership"] .team-profile-grid-leadership{
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:20px!important;
+  }
+  .team-group[data-team-category="Leadership"] .team-profile-team-leader{
+    width:100%!important;
+    max-width:470px!important;
+    margin-inline:auto!important;
+  }
+  .team-group[data-team-category="Leadership"] .team-member-photo{aspect-ratio:4/4.45!important;}
+  .team-group[data-team-category="Leadership"] .team-member-biography,
+  .team-group[data-team-category="Leadership"] .team-member-biography p:not(.team-member-bio-label){font-size:13px!important;}
+}
+@media(prefers-reduced-motion:reduce){
+  .team-group[data-team-category="Leadership"] .team-profile-team-leader{animation:none!important;transition:none!important;}
+}
+
+
+/* 2026-12-14: final Leadership alignment — match Executive Leadership image ratio, card typography and restrained socials. */
+.team-group[data-team-category="Leadership"] .team-profile-grid-leadership{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-auto-rows:1fr!important;
+  align-items:stretch!important;
+  gap:clamp(20px,2vw,30px)!important;
+}
+.team-group[data-team-category="Leadership"] .team-profile-team-leader{
+  display:flex!important;flex-direction:column!important;align-items:stretch!important;
+  min-width:0!important;width:100%!important;height:100%!important;box-sizing:border-box!important;
+  padding:0 0 18px!important;overflow:hidden!important;background:#fff!important;
+  border:1px solid rgba(18,59,93,.09)!important;border-radius:18px!important;
+  box-shadow:0 12px 38px rgba(18,59,93,.07)!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-photo{
+  display:block!important;width:70%!important;max-width:none!important;margin-inline:auto!important;
+  aspect-ratio:4/4.7!important;min-height:0!important;padding:0!important;margin:0!important;
+  overflow:hidden!important;box-sizing:border-box!important;background:#e8efef!important;
+  border-radius:14px!important;box-shadow:0 10px 26px rgba(18,59,93,.10)!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-photo img{
+  display:block!important;width:100%!important;height:100%!important;min-height:0!important;
+  aspect-ratio:4/4.7!important;object-fit:cover!important;object-position:center 30%!important;
+  border-radius:14px!important;transform:none!important;filter:none!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-avatar{
+  width:100%!important;height:100%!important;aspect-ratio:4/4.7!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+  background:#f3f5f5!important;color:#123b5d!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-identity{
+  position:relative!important;z-index:1!important;width:88%!important;margin:-24px auto 0!important;
+  padding:10px 12px 10px!important;display:flex!important;flex-direction:column!important;align-items:center!important;
+  text-align:center!important;background:#fff!important;border:1px solid rgba(18,59,93,.08)!important;
+  border-radius:13px!important;box-shadow:0 7px 20px rgba(18,59,93,.09)!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-identity h3{
+  order:0!important;margin:0 0 4px!important;color:#17202a!important;
+  font-size:clamp(18px,1.5vw,21px)!important;line-height:1.2!important;font-weight:800!important;
+  overflow-wrap:normal!important;word-break:normal!important;hyphens:none!important;text-wrap:balance!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-role{
+  order:1!important;display:block!important;width:100%!important;margin:0!important;padding:0!important;
+  background:transparent!important;color:#123b5d!important;font-size:clamp(11.5px,.92vw,13px)!important;
+  line-height:1.38!important;font-weight:700!important;text-align:center!important;
+  overflow-wrap:normal!important;word-break:normal!important;hyphens:none!important;text-wrap:balance!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-skills{
+  width:92%!important;margin:16px auto 0!important;padding:0!important;border:0!important;text-align:center!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-skills h4{
+  margin:0 0 9px!important;color:#17202a!important;font-size:13px!important;line-height:1.3!important;font-weight:800!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-skill-list{
+  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  align-items:stretch!important;justify-content:stretch!important;gap:6px 7px!important;
+  margin:0!important;padding:0!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-skill-list span{
+  display:inline-flex!important;min-width:0!important;min-height:25px!important;max-width:100%!important;
+  align-items:center!important;justify-content:center!important;padding:5px 8px!important;
+  border:0!important;border-radius:18px!important;background:#fff5e3!important;color:#a94b13!important;
+  font-size:10.5px!important;line-height:1.25!important;font-weight:650!important;text-align:center!important;
+  white-space:normal!important;overflow-wrap:break-word!important;word-break:normal!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-biography{
+  margin:16px 20px 0!important;color:#344b5b!important;font-size:13px!important;line-height:1.62!important;text-align:left!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-bio-label{
+  margin:0 0 8px!important;color:#159a9c!important;font-size:12px!important;line-height:1.3!important;
+  font-weight:800!important;letter-spacing:.08em!important;text-transform:uppercase!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-bio-text{
+  display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:5!important;
+  overflow:hidden!important;margin:0!important;color:#344b5b!important;font-size:13px!important;line-height:1.62!important;
+  white-space:normal!important;overflow-wrap:break-word!important;word-break:normal!important;
+}
+.team-group[data-team-category="Leadership"] .team-profile-team-leader.is-bio-expanded .team-member-bio-text{
+  display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-read-more{
+  display:inline-flex!important;align-items:center!important;justify-content:flex-start!important;
+  margin:9px 0 0!important;padding:0!important;border:0!important;border-radius:0!important;
+  background:transparent!important;color:#159a9c!important;box-shadow:none!important;
+  font-family:inherit!important;font-size:12px!important;font-weight:700!important;line-height:1.4!important;text-decoration:underline!important;text-underline-offset:3px!important;
+  cursor:pointer!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-socials{
+  display:flex!important;justify-content:center!important;align-items:center!important;flex-wrap:wrap!important;
+  gap:15px!important;margin:auto 18px 0!important;padding-top:14px!important;
+  background:transparent!important;border:0!important;box-shadow:none!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-socials .team-social{
+  display:inline-flex!important;width:24px!important;height:24px!important;min-width:24px!important;
+  align-items:center!important;justify-content:center!important;padding:0!important;margin:0!important;
+  border:0!important;border-radius:0!important;background:transparent!important;color:#123b5d!important;
+  box-shadow:none!important;opacity:.88!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-socials .team-social:hover{
+  background:transparent!important;color:#159a9c!important;opacity:1!important;transform:none!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-socials .team-social svg{
+  display:block!important;width:19px!important;height:19px!important;fill:currentColor!important;
+  stroke:none!important;filter:none!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-socials .team-social-email svg{
+  fill:none!important;stroke:currentColor!important;stroke-width:1.7!important;
+  stroke-linecap:round!important;stroke-linejoin:round!important;
+}
+@media(max-width:700px){
+ .team-group[data-team-category="Leadership"] .team-profile-grid-leadership{grid-template-columns:minmax(0,1fr)!important;grid-auto-rows:auto!important;gap:20px!important;}
+ .team-group[data-team-category="Leadership"] .team-profile-team-leader{width:100%!important;max-width:480px!important;margin-inline:auto!important;}
+ .team-group[data-team-category="Leadership"] .team-member-photo{width:100%!important;max-width:390px!important;margin-inline:auto!important;aspect-ratio:4/4.7!important;}
+ .team-group[data-team-category="Leadership"] .team-member-photo img{aspect-ratio:4/4.7!important;object-position:center 30%!important;}
+ .team-group[data-team-category="Leadership"] .team-member-biography{font-size:13px!important;line-height:1.62!important;}
+}
+@media(prefers-reduced-motion:reduce){.team-group[data-team-category="Leadership"] .team-profile-team-leader{animation:none!important;transition:none!important;}}
+
+
+/* 2026-12-14 final pass: unify every team's skill type and lock Leadership portrait/skill alignment. */
+#teamGroups .team-expertise span,
+#teamGroups .team-leader-expertise span,
+#teamGroups .team-member-skill-list span{
+  font-size:10px!important;
+  line-height:1.25!important;
+  font-weight:650!important;
+}
+
+/* Keep the four Leadership cards on one measured grid. */
+.team-group[data-team-category="Leadership"] .team-profile-grid-leadership{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-auto-rows:1fr!important;
+  align-items:stretch!important;
+  gap:clamp(20px,2vw,30px)!important;
+}
+.team-group[data-team-category="Leadership"] .team-profile-team-leader{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  min-width:0!important;
+  width:100%!important;
+  height:100%!important;
+  box-sizing:border-box!important;
+}
+
+/* Match the actual Executive Leadership portrait footprint. The executive portrait fills a 37% visual column
+   inside a padded full-width card; Leadership tiles are half-width, so 70% of each tile accounts for the
+   padding and inter-column gaps while keeping the same rendered portrait width. */
+.team-group[data-team-category="Leadership"] .team-member-photo{
+  display:block!important;
+  flex:0 0 auto!important;
+  width:70%!important;
+  max-width:none!important;
+  height:auto!important;
+  aspect-ratio:4/4.7!important;
+  min-height:0!important;
+  margin:0 auto!important;
+  padding:0!important;
+  overflow:hidden!important;
+  box-sizing:border-box!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-photo img,
+.team-group[data-team-category="Leadership"] .team-member-photo .team-member-avatar{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  min-height:0!important;
+  aspect-ratio:4/4.7!important;
+  object-fit:cover!important;
+  object-position:center 30%!important;
+}
+
+/* One fixed identity band makes all skill headings start at the same vertical position. */
+.team-group[data-team-category="Leadership"] .team-member-identity{
+  display:flex!important;
+  flex:0 0 104px!important;
+  width:88%!important;
+  height:104px!important;
+  min-height:104px!important;
+  box-sizing:border-box!important;
+  align-items:center!important;
+  justify-content:center!important;
+  margin:-24px auto 0!important;
+  padding:10px 12px!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-identity h3{
+  width:100%!important;
+  margin:0 0 5px!important;
+  text-align:center!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-role{
+  width:100%!important;
+  margin:0!important;
+  text-align:center!important;
+  text-wrap:balance!important;
+}
+
+/* All four members have ten skills: five equal rows, two columns, matching chip type. */
+.team-group[data-team-category="Leadership"] .team-member-skills{
+  flex:0 0 auto!important;
+  width:92%!important;
+  margin:16px auto 0!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-skill-list{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-template-rows:repeat(5,36px)!important;
+  grid-auto-rows:36px!important;
+  align-items:stretch!important;
+  gap:6px 7px!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-skill-list span{
+  display:flex!important;
+  width:100%!important;
+  height:36px!important;
+  min-height:36px!important;
+  max-width:100%!important;
+  box-sizing:border-box!important;
+  padding:4px 7px!important;
+  align-items:center!important;
+  justify-content:center!important;
+  text-align:center!important;
+  white-space:normal!important;
+  overflow-wrap:normal!important;
+  word-break:normal!important;
+  text-wrap:balance!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-biography{
+  flex:1 0 auto!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-socials{
+  margin-top:auto!important;
+}
+
+@media(max-width:700px){
+  .team-group[data-team-category="Leadership"] .team-profile-grid-leadership{
+    grid-template-columns:minmax(0,1fr)!important;
+    grid-auto-rows:auto!important;
+  }
+  .team-group[data-team-category="Leadership"] .team-profile-team-leader{
+    height:auto!important;
+    min-height:0!important;
+  }
+  .team-group[data-team-category="Leadership"] .team-member-photo{
+    width:100%!important;
+    max-width:390px!important;
+    margin:0 auto!important;
+    aspect-ratio:4/4.7!important;
+  }
+}
+
+
+/* Final requested adjustment: match Leadership Skills & Expertise to Executive Leadership
+   and make each Read More control affect only its own biography without stretching sibling cards. */
+.team-group[data-team-category="Leadership"] .team-profile-grid-leadership{
+  grid-auto-rows:auto!important;
+  align-items:start!important;
+}
+.team-group[data-team-category="Leadership"] .team-profile-team-leader{
+  height:auto!important;
+  min-height:0!important;
+  align-self:start!important;
+  justify-content:flex-start!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-skills{
+  display:block!important;
+  flex:0 0 auto!important;
+  width:94%!important;
+  margin:15px auto 0!important;
+  padding:0!important;
+  border:0!important;
+  text-align:center!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-skills h4{
+  margin:0 0 8px!important;
+  color:#17202a!important;
+  font-size:13px!important;
+  line-height:1.3!important;
+  font-weight:800!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-skill-list{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-auto-rows:minmax(25px,auto)!important;
+  align-items:stretch!important;
+  justify-content:stretch!important;
+  gap:6px 7px!important;
+  margin:0!important;
+  padding:0!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-skill-list span{
+  display:inline-flex!important;
+  width:100%!important;
+  min-width:0!important;
+  min-height:25px!important;
+  height:auto!important;
+  max-width:100%!important;
+  box-sizing:border-box!important;
+  align-items:center!important;
+  justify-content:center!important;
+  padding:5px 8px!important;
+  border:0!important;
+  border-radius:20px!important;
+  background:#fff5e3!important;
+  color:#a94b13!important;
+  font-size:10px!important;
+  line-height:1.25!important;
+  font-weight:650!important;
+  text-align:center!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
+  word-break:normal!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-biography{
+  flex:0 0 auto!important;
+  width:auto!important;
+  margin:16px 20px 0!important;
+  padding:0!important;
+  color:#344b5b!important;
+  font-size:13px!important;
+  line-height:1.62!important;
+  text-align:left!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-bio-text{
+  display:-webkit-box!important;
+  -webkit-box-orient:vertical!important;
+  -webkit-line-clamp:5!important;
+  overflow:hidden!important;
+  margin:0!important;
+  color:#344b5b!important;
+  font-size:13px!important;
+  line-height:1.62!important;
+  white-space:normal!important;
+  overflow-wrap:break-word!important;
+  word-break:normal!important;
+}
+.team-group[data-team-category="Leadership"] .team-profile-team-leader.is-bio-expanded .team-member-bio-text{
+  display:block!important;
+  -webkit-line-clamp:unset!important;
+  overflow:visible!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-read-more{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  margin:8px 0 0!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  color:#159a9c!important;
+  box-shadow:none!important;
+  font-family:inherit!important;
+  font-size:12px!important;
+  font-weight:700!important;
+  line-height:1.4!important;
+  text-decoration:underline!important;
+  text-underline-offset:3px!important;
+  cursor:pointer!important;
+}
+.team-group[data-team-category="Leadership"] .team-member-socials{
+  flex:0 0 auto!important;
+  margin:12px 18px 0!important;
+  padding-top:0!important;
+}
+@media(max-width:700px){
+  .team-group[data-team-category="Leadership"] .team-profile-grid-leadership{
+    grid-template-columns:minmax(0,1fr)!important;
+    grid-auto-rows:auto!important;
+    align-items:start!important;
+  }
+  .team-group[data-team-category="Leadership"] .team-profile-team-leader{
+    height:auto!important;
+    min-height:0!important;
+    align-self:start!important;
+  }
+  .team-group[data-team-category="Leadership"] .team-member-biography{
+    margin:16px 14px 0!important;
+  }
+}
+
+
+/* FINAL CONSISTENCY PASS — 10 skills and social links shared across Executive Leadership and Leadership. */
+#teamGroups .team-profile-leadership .team-skills-block,
+#teamGroups .team-profile-team-leader .team-member-skills{
+  width:92%!important;margin:16px auto 0!important;padding:0!important;border:0!important;text-align:center!important;
+}
+#teamGroups .team-profile-leadership .team-skills-block h4,
+#teamGroups .team-profile-team-leader .team-member-skills h4{
+  margin:0 0 9px!important;color:#17202a!important;font-size:13px!important;line-height:1.3!important;font-weight:800!important;
+}
+#teamGroups .team-profile-leadership .team-leader-expertise,
+#teamGroups .team-profile-team-leader .team-member-skill-list{
+  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:minmax(25px,auto)!important;
+  align-items:stretch!important;justify-content:stretch!important;gap:6px 7px!important;width:100%!important;margin:0!important;padding:0!important;
+}
+#teamGroups .team-profile-leadership .team-leader-expertise span,
+#teamGroups .team-profile-team-leader .team-member-skill-list span,
+#teamGroups .team-expertise span{
+  display:inline-flex!important;width:100%!important;min-width:0!important;min-height:25px!important;max-width:100%!important;box-sizing:border-box!important;
+  align-items:center!important;justify-content:center!important;padding:5px 8px!important;border:0!important;border-radius:20px!important;
+  background:#fff5e3!important;color:#a94b13!important;font-size:10px!important;line-height:1.25!important;font-weight:650!important;text-align:center!important;
+  white-space:normal!important;overflow-wrap:break-word!important;word-break:normal!important;
+}
+#teamGroups .team-group[data-team-category="Leadership"] .team-member-photo{
+  display:block!important;width:70%!important;max-width:none!important;height:auto!important;aspect-ratio:4/4.7!important;min-height:0!important;
+  margin:0 auto!important;padding:0!important;overflow:hidden!important;box-sizing:border-box!important;border-radius:14px!important;background:#e8efef!important;
+}
+#teamGroups .team-group[data-team-category="Leadership"] .team-member-photo img,
+#teamGroups .team-group[data-team-category="Leadership"] .team-member-photo .team-member-avatar{
+  display:block!important;width:100%!important;height:100%!important;min-height:0!important;aspect-ratio:4/4.7!important;object-fit:cover!important;object-position:center 30%!important;
+}
+/* Same social icon circles, dimensions and spacing as Founder / Co-Founder. */
+#teamGroups .team-profile-leadership .team-leader-socials,
+#teamGroups .team-profile-team-leader .team-member-socials{
+  display:flex!important;flex:0 0 auto!important;width:100%!important;flex-wrap:wrap!important;align-items:center!important;justify-content:center!important;
+  gap:10px!important;margin:14px 0 0!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;
+}
+#teamGroups .team-profile-leadership .team-leader-socials .team-social,
+#teamGroups .team-profile-team-leader .team-member-socials .team-social{
+  display:inline-flex!important;width:36px!important;height:36px!important;min-width:36px!important;align-items:center!important;justify-content:center!important;
+  padding:0!important;margin:0!important;border:0!important;border-radius:50%!important;background:#fff5e3!important;color:#b84e12!important;box-shadow:none!important;opacity:1!important;
+}
+#teamGroups .team-profile-leadership .team-leader-socials .team-social svg,
+#teamGroups .team-profile-team-leader .team-member-socials .team-social svg{
+  display:block!important;width:17px!important;height:17px!important;fill:currentColor!important;stroke:currentColor!important;
+}
+#teamGroups .team-profile-leadership .team-leader-socials .team-social-instagram svg,
+#teamGroups .team-profile-team-leader .team-member-socials .team-social-instagram svg{
+  fill:none!important;stroke:currentColor!important;stroke-width:2!important;stroke-linecap:round!important;stroke-linejoin:round!important;
+}
+#teamGroups .team-profile-leadership .team-leader-socials .team-social-email svg,
+#teamGroups .team-profile-team-leader .team-member-socials .team-social-email svg{
+  fill:none!important;stroke:currentColor!important;stroke-width:1.7!important;stroke-linecap:round!important;stroke-linejoin:round!important;
+}
+#teamGroups .team-profile-leadership .team-leader-socials .team-social:hover,
+#teamGroups .team-profile-team-leader .team-member-socials .team-social:hover{
+  background:#fff5e3!important;color:#159a9c!important;transform:none!important;
+}
+@media(max-width:700px){#teamGroups .team-group[data-team-category="Leadership"] .team-member-photo{width:70%!important;max-width:390px!important;aspect-ratio:4/4.7!important;}}
+
+
+/* 2026-12-14 verified alignment correction r3.
+   Leadership cards are half-width compared with the full-width Executive cards.
+   74% of each Leadership card matches the Executive portrait's 37% visual-column
+   footprint, while keeping all four portraits identical to one another. */
+@media (min-width: 701px) {
+  #teamGroups .team-group[data-team-category="Leadership"] .team-member-photo {
+    display: block !important;
+    width: 74% !important;
+    max-width: none !important;
+    height: auto !important;
+    aspect-ratio: 4 / 4.7 !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+  #teamGroups .team-group[data-team-category="Leadership"] .team-member-photo img,
+  #teamGroups .team-group[data-team-category="Leadership"] .team-member-photo .team-member-avatar {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    aspect-ratio: 4 / 4.7 !important;
+    object-fit: cover !important;
+    object-position: center 30% !important;
+  }
+}
+@media (max-width: 700px) {
+  #teamGroups .team-group[data-team-category="Leadership"] .team-member-photo {
+    width: 100% !important;
+    max-width: 390px !important;
+    aspect-ratio: 4 / 4.7 !important;
+    margin: 0 auto !important;
+  }
+}
+
+
+/* FINAL SKILLS & CARD ALIGNMENT — 2026-12-14.
+   One-line compact labels; exact common chip metrics for Executive and Leadership cards. */
+#teamGroups .team-profile-leadership .team-leader-expertise,
+#teamGroups .team-profile-team-leader .team-member-skill-list{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-template-rows:repeat(5,25px)!important;
+  grid-auto-rows:25px!important;
+  align-items:stretch!important;
+  justify-content:stretch!important;
+  gap:6px 7px!important;
+  width:100%!important;
+  margin:0!important;
+  padding:0!important;
+}
+#teamGroups .team-profile-leadership .team-leader-expertise span,
+#teamGroups .team-profile-team-leader .team-member-skill-list span,
+#teamGroups .team-expertise span{
+  display:inline-flex!important;
+  width:100%!important;
+  height:25px!important;
+  min-height:25px!important;
+  max-height:25px!important;
+  min-width:0!important;
+  max-width:100%!important;
+  box-sizing:border-box!important;
+  align-items:center!important;
+  justify-content:center!important;
+  padding:0 8px!important;
+  border:0!important;
+  border-radius:20px!important;
+  background:#fff5e3!important;
+  color:#a94b13!important;
+  font-size:10px!important;
+  line-height:1.25!important;
+  font-weight:650!important;
+  text-align:center!important;
+  white-space:nowrap!important;
+  overflow:hidden!important;
+  text-overflow:ellipsis!important;
+  overflow-wrap:normal!important;
+  word-break:normal!important;
+}
+/* Identical five-row skill block, portrait and card widths; collapsed cards share the same footprint. */
+#teamGroups .team-group[data-team-category="Leadership"] .team-profile-grid-leadership{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-auto-rows:auto!important;
+  align-items:start!important;
+  gap:clamp(20px,2vw,30px)!important;
+}
+#teamGroups .team-group[data-team-category="Leadership"] .team-profile-team-leader{
+  display:flex!important;
+  flex-direction:column!important;
+  width:100%!important;
+  height:auto!important;
+  min-width:0!important;
+  min-height:0!important;
+  align-self:start!important;
+  box-sizing:border-box!important;
+}
+#teamGroups .team-group[data-team-category="Leadership"] .team-member-skills{
+  width:92%!important;
+  margin:16px auto 0!important;
+  flex:0 0 auto!important;
+}
+#teamGroups .team-group[data-team-category="Leadership"] .team-member-skills h4,
+#teamGroups .team-profile-leadership .team-skills-block h4{
+  margin:0 0 9px!important;
+  font-size:13px!important;
+  line-height:1.3!important;
+  font-weight:800!important;
+}
+/* Five-line collapsed biography gives all four Leadership cards the same default content height. */
+#teamGroups .team-group[data-team-category="Leadership"] .team-member-biography{
+  flex:0 0 auto!important;
+  width:auto!important;
+  margin:14px 20px 0!important;
+  padding:0!important;
+  box-sizing:border-box!important;
+}
+#teamGroups .team-group[data-team-category="Leadership"] .team-member-bio-label{
+  margin:0 0 5px!important;
+}
+#teamGroups .team-group[data-team-category="Leadership"] .team-member-bio-text{
+  display:-webkit-box!important;
+  -webkit-box-orient:vertical!important;
+  -webkit-line-clamp:5!important;
+  height:calc(5 * 1.62em)!important;
+  min-height:calc(5 * 1.62em)!important;
+  max-height:calc(5 * 1.62em)!important;
+  overflow:hidden!important;
+  margin:0!important;
+  line-height:1.62!important;
+}
+#teamGroups .team-group[data-team-category="Leadership"] .team-profile-team-leader.is-bio-expanded .team-member-bio-text{
+  display:block!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  -webkit-line-clamp:unset!important;
+  overflow:visible!important;
+}
+/* Move Read More close to the final visible bio line; keep click state scoped to its own card. */
+#teamGroups .team-group[data-team-category="Leadership"] .team-member-read-more{
+  margin:2px 0 0!important;
+  padding:0!important;
+  line-height:1.2!important;
+}
+/* Keep social row footprint consistent even for members without a published social link. */
+#teamGroups .team-group[data-team-category="Leadership"] .team-member-socials{
+  display:flex!important;
+  flex:0 0 36px!important;
+  min-height:36px!important;
+  align-items:center!important;
+  justify-content:center!important;
+  margin:12px 0 0!important;
+}
+#teamGroups .team-group[data-team-category="Leadership"] .team-member-socials.is-empty{
+  visibility:hidden!important;
+}
+@media(max-width:700px){
+  #teamGroups .team-group[data-team-category="Leadership"] .team-profile-grid-leadership{
+    grid-template-columns:minmax(0,1fr)!important;
+    grid-auto-rows:auto!important;
+  }
+  #teamGroups .team-group[data-team-category="Leadership"] .team-profile-team-leader{
+    width:100%!important;
+    max-width:480px!important;
+    margin-inline:auto!important;
+  }
+  #teamGroups .team-group[data-team-category="Leadership"] .team-member-biography{
+    margin:14px 14px 0!important;
+  }
+}
+
+
+/* PHOTO DIMENSIONS MATCH EXECUTIVE LEADERSHIP — 2026-12-14.
+   Executive portraits occupy 37% of the full team content width. Leadership
+   cards are two-up on desktop, so use 74% of each half-width card (the same
+   rendered width); on single-column/mobile layouts use 37% of the full width. */
+@media (min-width: 701px) {
+  #teamGroups .team-group[data-team-category="Leadership"] .team-member-photo {
+    width: 74% !important; max-width: none !important; height: auto !important;
+    aspect-ratio: 4 / 4.7 !important; margin: 0 auto !important;
+    box-sizing: border-box !important; overflow: hidden !important;
+  }
+}
+@media (max-width: 700px) {
+  #teamGroups .team-group[data-team-category="Leadership"] .team-member-photo {
+    width: 37% !important; max-width: none !important; height: auto !important;
+    aspect-ratio: 4 / 4.7 !important; margin: 0 auto !important;
+    box-sizing: border-box !important; overflow: hidden !important;
+  }
+}
+#teamGroups .team-group[data-team-category="Leadership"] .team-member-photo img,
+#teamGroups .team-group[data-team-category="Leadership"] .team-member-photo .team-member-avatar {
+  display: block !important; width: 100% !important; height: 100% !important;
+  aspect-ratio: 4 / 4.7 !important; object-fit: cover !important;
+  object-position: center 30% !important;
+}
+
+/* Department Heads: three cards per desktop row, responsive and image-led. */
+#teamGroups .team-group[data-team-category="Department Leadership"] .team-profile-grid-department-heads{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  align-items:stretch!important;
+  gap:clamp(18px,2vw,28px)!important;
+}
+#teamGroups .team-group[data-team-category="Department Leadership"] .team-profile-department-head{
+  display:flex!important; flex-direction:column!important; align-items:center!important;
+  min-width:0!important; height:100%!important; box-sizing:border-box!important;
+}
+#teamGroups .team-group[data-team-category="Department Leadership"] .team-member-photo{
+  width:100%!important; max-width:100%!important; aspect-ratio:4/4.7!important;
+  height:auto!important; overflow:hidden!important; margin:0 auto!important;
+}
+#teamGroups .team-group[data-team-category="Department Leadership"] .team-member-photo img{
+  display:block!important; width:100%!important; height:100%!important;
+  object-fit:cover!important; object-position:center 30%!important;
+}
+#teamGroups .team-group[data-team-category="Department Leadership"] .team-member-identity{
+  width:100%!important; text-align:center!important; padding:18px 16px 20px!important;
+  box-sizing:border-box!important;
+}
+#teamGroups .team-group[data-team-category="Department Leadership"] .team-member-identity h3{margin:0 0 8px!important;}
+#teamGroups .team-group[data-team-category="Department Leadership"] .team-department{
+  margin:8px 0 0!important; font-weight:700!important;
+}
+#teamGroups .team-group[data-team-category="Department Leadership"] .team-department-coming{
+  margin:12px 0 0!important; font-size:.88rem!important; opacity:.72!important;
+}
+@media(max-width:900px){
+ #teamGroups .team-group[data-team-category="Department Leadership"] .team-profile-grid-department-heads{grid-template-columns:repeat(2,minmax(0,1fr))!important;}
+}
+@media(max-width:600px){
+ #teamGroups .team-group[data-team-category="Department Leadership"] .team-profile-grid-department-heads{grid-template-columns:minmax(0,1fr)!important;}
+ #teamGroups .team-group[data-team-category="Department Leadership"] .team-profile-department-head{max-width:440px!important;margin-inline:auto!important;width:100%!important;}
+}
+
+
+/* Teachers: three cards per desktop row, responsive and image-led. */
+#teamGroups .team-group[data-team-category="Teachers"] .team-profile-grid-teachers{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  align-items:stretch!important;
+  gap:clamp(18px,2vw,28px)!important;
+}
+#teamGroups .team-group[data-team-category="Teachers"] .team-profile-department-head{
+  display:flex!important; flex-direction:column!important; align-items:center!important;
+  min-width:0!important; height:100%!important; box-sizing:border-box!important;
+}
+#teamGroups .team-group[data-team-category="Teachers"] .team-member-photo{
+  width:100%!important; max-width:100%!important; aspect-ratio:4/4.7!important;
+  height:auto!important; overflow:hidden!important; margin:0 auto!important;
+}
+#teamGroups .team-group[data-team-category="Teachers"] .team-member-photo img{
+  display:block!important; width:100%!important; height:100%!important;
+  object-fit:cover!important; object-position:center 30%!important;
+}
+#teamGroups .team-group[data-team-category="Teachers"] .team-member-identity{
+  width:100%!important; text-align:center!important; padding:18px 16px 20px!important;
+  box-sizing:border-box!important;
+}
+#teamGroups .team-group[data-team-category="Teachers"] .team-member-identity h3{margin:0 0 8px!important;}
+#teamGroups .team-group[data-team-category="Teachers"] .team-department{
+  margin:8px 0 0!important; font-weight:700!important;
+}
+#teamGroups .team-group[data-team-category="Teachers"] .team-department-coming{
+  margin:12px 0 0!important; font-size:.88rem!important; opacity:.72!important;
+}
+@media(max-width:900px){
+ #teamGroups .team-group[data-team-category="Teachers"] .team-profile-grid-teachers{grid-template-columns:repeat(2,minmax(0,1fr))!important;}
+}
+@media(max-width:600px){
+ #teamGroups .team-group[data-team-category="Teachers"] .team-profile-grid-teachers{grid-template-columns:minmax(0,1fr)!important;}
+ #teamGroups .team-group[data-team-category="Teachers"] .team-profile-department-head{max-width:440px!important;margin-inline:auto!important;width:100%!important;}
+}

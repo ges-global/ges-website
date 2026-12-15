@@ -1,0 +1,1236 @@
+/* GES homepage sixth refinement — mobile CTA visibility, aligned metrics, concise purpose and balanced WHY CHOOSE copy. */
+
+/* Keep both hero actions visible on phones and prevent parent/child clipping. */
+@media (max-width: 760px) {
+  body.home-page #homeHero.hero {
+    display: block !important;
+    min-height: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+    padding: 0 !important;
+  }
+  body.home-page #homeHero .hero-content {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    position: relative !important;
+    width: min(100% - 32px, 560px) !important;
+    max-width: 560px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin-inline: auto !important;
+    padding: 48px 0 42px !important;
+    overflow: visible !important;
+    transform: none !important;
+    box-sizing: border-box !important;
+  }
+  body.home-page #homeHero .hero-buttons {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 12px !important;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 360px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 21px 0 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    clip: auto !important;
+  }
+  body.home-page #homeHero .hero-buttons > a.btn,
+  body.home-page #homeHero .hero-buttons > a#heroPrimaryButton,
+  body.home-page #homeHero .hero-buttons > a#heroSecondaryButton {
+    display: inline-flex !important;
+    position: relative !important;
+    inset: auto !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    min-height: 50px !important;
+    height: auto !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 13px 18px !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    line-height: 1.35 !important;
+    font-size: 14px !important;
+    text-align: center !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    clip: auto !important;
+    box-sizing: border-box !important;
+  }
+}
+
+/* OUR IMPACT — use matching grid rows so every icon, value and label starts at the same level. */
+.home-page #impactStats.metrics-band .metrics-grid {
+  display: grid !important;
+  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  align-items: stretch !important;
+  justify-items: stretch !important;
+  gap: 22px 14px !important;
+}
+.home-page #impactStats.metrics-band .impact-metric {
+  display: grid !important;
+  grid-template-rows: 48px 48px minmax(58px, auto) !important;
+  justify-items: center !important;
+  align-content: start !important;
+  align-items: start !important;
+  min-width: 0 !important;
+  min-height: 178px !important;
+  height: 100% !important;
+  padding: 8px 6px 8px !important;
+  gap: 5px !important;
+  text-align: center !important;
+}
+.home-page #impactStats.metrics-band .impact-metric .metric-icon {
+  grid-row: 1 !important;
+  align-self: start !important;
+  margin: 0 auto !important;
+  width: 48px !important;
+  height: 48px !important;
+  min-width: 48px !important;
+}
+.home-page #impactStats.metrics-band .impact-metric .count-up,
+.home-page #impactStats.metrics-band .impact-metric .metric-static {
+  grid-row: 2 !important;
+  align-self: center !important;
+  justify-self: stretch !important;
+  width: 100% !important;
+  height: 48px !important;
+  min-height: 48px !important;
+  margin: 0 !important;
+  font-size: clamp(29px, 3.2vw, 42px) !important;
+  line-height: 1 !important;
+  white-space: nowrap !important;
+}
+.home-page #impactStats.metrics-band .impact-metric .metric-label {
+  grid-row: 3 !important;
+  align-self: start !important;
+  justify-self: center !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  width: 100% !important;
+  max-width: 190px !important;
+  min-height: 58px !important;
+  height: auto !important;
+  margin: 0 auto !important;
+  padding: 2px 2px 0 !important;
+  font-size: 13px !important;
+  line-height: 1.38 !important;
+  text-align: center !important;
+  white-space: normal !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  hyphens: none !important;
+}
+@media (max-width: 900px) {
+  .home-page #impactStats.metrics-band .metrics-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 20px 12px !important;
+  }
+}
+@media (max-width: 560px) {
+  .home-page #impactStats.metrics-band .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 20px 12px !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric {
+    grid-template-rows: 44px 44px minmax(62px, auto) !important;
+    min-height: 174px !important;
+    padding: 6px 5px 8px !important;
+    gap: 5px !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric .metric-icon {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric .count-up,
+  .home-page #impactStats.metrics-band .impact-metric .metric-static {
+    height: 44px !important;
+    min-height: 44px !important;
+    font-size: clamp(27px, 7.2vw, 35px) !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric .metric-label {
+    min-height: 62px !important;
+    font-size: 12.5px !important;
+    line-height: 1.36 !important;
+  }
+}
+
+/* WHY CHOOSE GES — eight concise benefits, consistently sized and aligned. */
+.home-page #why-ges .why-benefits {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 5px !important;
+  margin: 0 0 18px !important;
+  padding: 0 !important;
+}
+.home-page #why-ges .why-benefits li {
+  display: flex !important;
+  align-items: center !important;
+  position: relative !important;
+  box-sizing: border-box !important;
+  min-height: 72px !important;
+  margin: 0 !important;
+  padding: 8px 2px 8px 39px !important;
+  color: #243747 !important;
+  font-size: 13.2px !important;
+  font-weight: 500 !important;
+  line-height: 1.46 !important;
+  letter-spacing: 0 !important;
+  white-space: normal !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  border-bottom: 1px solid rgba(18, 59, 93, .08) !important;
+}
+.home-page #why-ges .why-benefits li:last-child { border-bottom: 0 !important; }
+.home-page #why-ges .why-benefits li::before {
+  inset-inline-start: 2px !important;
+  left: auto !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 23px !important;
+  height: 23px !important;
+  flex: 0 0 23px !important;
+}
+html[dir="rtl"] .home-page #why-ges .why-benefits li,
+body.rtl.home-page #why-ges .why-benefits li {
+  padding: 8px 39px 8px 2px !important;
+}
+@media (max-width: 900px) {
+  .home-page #why-ges .why-benefits li {
+    min-height: 0 !important;
+    padding-top: 9px !important;
+    padding-bottom: 9px !important;
+    font-size: 13.5px !important;
+  }
+}
+@media (max-width: 560px) {
+  .home-page #why-ges .why-benefits { gap: 3px !important; }
+  .home-page #why-ges .why-benefits li {
+    font-size: 13px !important;
+    line-height: 1.45 !important;
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+  }
+}
+
+/* The four GES indicators: larger, more readable values and labels, with the approved ≈ retained. */
+.home-page #why-ges #whyMetrics.why-metrics {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  align-items: stretch !important;
+  gap: 9px !important;
+}
+.home-page #why-ges #whyMetrics .why-metric {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  min-width: 0 !important;
+  min-height: 92px !important;
+  padding: 11px 6px !important;
+}
+.home-page #why-ges #whyMetrics .why-metric strong {
+  display: block !important;
+  margin: 0 0 6px !important;
+  font-size: clamp(23px, 2.1vw, 27px) !important;
+  line-height: 1.08 !important;
+  white-space: nowrap !important;
+  font-variant-numeric: tabular-nums !important;
+}
+.home-page #why-ges #whyMetrics .why-metric span {
+  display: block !important;
+  width: 100% !important;
+  font-size: 12px !important;
+  line-height: 1.35 !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+  overflow-wrap: normal !important;
+}
+@media (max-width: 900px) {
+  .home-page #why-ges #whyMetrics.why-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+@media (max-width: 560px) {
+  .home-page #why-ges #whyMetrics .why-metric { min-height: 86px !important; padding: 10px 8px !important; }
+  .home-page #why-ges #whyMetrics .why-metric strong { font-size: 25px !important; }
+  .home-page #why-ges #whyMetrics .why-metric span { font-size: 12.5px !important; }
+}
+
+/* OUR PURPOSE — 50% more generous on desktop; one-screen, compact and complete on phones. */
+@media (min-width: 761px) {
+  body.home-page main > section.purpose-section {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    min-height: 730px !important;
+    height: auto !important;
+    padding: 70px 0 !important;
+    box-sizing: border-box !important;
+    overflow: visible !important;
+  }
+  body.home-page main > section.purpose-section > .wrap.purpose-layout {
+    width: min(calc(100% - 64px), 1180px) !important;
+    max-width: 1180px !important;
+    min-height: 555px !important;
+    height: auto !important;
+    padding: clamp(42px, 4.2vw, 58px) !important;
+    gap: clamp(42px, 6vw, 82px) !important;
+    align-content: center !important;
+    align-items: center !important;
+  }
+  body.home-page .purpose-heading h2#purposeTitle {
+    font-size: clamp(38px, 3.2vw, 46px) !important;
+    line-height: 1.14 !important;
+  }
+  body.home-page .purpose-copy > p {
+    font-size: 15.5px !important;
+    line-height: 1.72 !important;
+    margin-bottom: 12px !important;
+  }
+}
+@media (max-width: 760px) {
+  body.home-page main > section.purpose-section {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 100vh !important;
+    min-height: 100svh !important;
+    height: auto !important;
+    padding: 16px 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    overflow: visible !important;
+  }
+  body.home-page main > section.purpose-section > .wrap.purpose-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    align-content: center !important;
+    align-items: start !important;
+    gap: 12px !important;
+    width: calc(100% - 28px) !important;
+    max-width: 540px !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 19px 17px !important;
+    border-radius: 17px !important;
+  }
+  body.home-page .purpose-heading .eyebrow {
+    margin: 0 0 7px !important;
+    font-size: 10px !important;
+    line-height: 1.3 !important;
+    letter-spacing: 2px !important;
+  }
+  body.home-page .purpose-heading .purpose-line {
+    width: 45px !important;
+    height: 2px !important;
+    margin: 0 0 10px !important;
+  }
+  body.home-page .purpose-heading h2#purposeTitle {
+    max-width: 100% !important;
+    font-size: clamp(27px, 7.1vw, 33px) !important;
+    line-height: 1.12 !important;
+    letter-spacing: -.55px !important;
+    text-wrap: balance !important;
+  }
+  body.home-page .purpose-copy {
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+  }
+  body.home-page .purpose-copy h3 { display: none !important; }
+  body.home-page .purpose-copy > p,
+  body.home-page .purpose-copy > p.purpose-closing {
+    display: block !important;
+    max-width: none !important;
+    margin: 0 0 7px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #344b5b !important;
+    font-size: 12.5px !important;
+    font-weight: 450 !important;
+    line-height: 1.48 !important;
+    letter-spacing: 0 !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+  }
+  body.home-page .purpose-copy > p:last-child { margin-bottom: 0 !important; }
+}
+@media (max-width: 380px) {
+  body.home-page main > section.purpose-section > .wrap.purpose-layout {
+    width: calc(100% - 22px) !important;
+    padding: 16px 14px !important;
+    gap: 9px !important;
+  }
+  body.home-page .purpose-heading h2#purposeTitle { font-size: 26px !important; }
+  body.home-page .purpose-copy > p,
+  body.home-page .purpose-copy > p.purpose-closing { font-size: 11.8px !important; line-height: 1.43 !important; }
+}
+
+
+/* FINAL REQUESTED HOMEPAGE CORRECTIONS — 11 December 2026 */
+
+/* OUR PURPOSE: restore the original desktop section rhythm; retain a compact mobile panel. */
+@media (min-width: 761px) {
+  body.home-page main > section.purpose-section {
+    display: block !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 86px 0 72px !important;
+    overflow: visible !important;
+  }
+  body.home-page main > section.purpose-section > .wrap.purpose-layout {
+    width: min(100% - 44px, 1000px) !important;
+    max-width: 1000px !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 0 !important;
+    gap: 48px !important;
+  }
+}
+
+/* WHY CHOOSE GES: concise single-line statements on desktop. */
+@media (min-width: 901px) {
+  .home-page #why-ges .why-benefits li {
+    min-height: 52px !important;
+    height: auto !important;
+    padding-top: 7px !important;
+    padding-bottom: 7px !important;
+    font-size: 12.2px !important;
+    line-height: 1.35 !important;
+    white-space: nowrap !important;
+  }
+}
+
+/* OUR IMPACT: balanced metric grid, equal items and consistent content rows. */
+.home-page #impactStats.metrics-band .metrics-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  align-items: stretch !important;
+  justify-items: stretch !important;
+  gap: 18px 16px !important;
+}
+.home-page #impactStats.metrics-band .impact-metric {
+  display: grid !important;
+  grid-template-rows: 48px 48px minmax(48px, auto) minmax(0, auto) !important;
+  align-content: start !important;
+  justify-items: center !important;
+  align-items: start !important;
+  min-width: 0 !important;
+  min-height: 190px !important;
+  height: 100% !important;
+  padding: 13px 12px 12px !important;
+  gap: 6px !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+.home-page #impactStats.metrics-band .impact-metric .metric-icon {
+  grid-row: 1 !important;
+  align-self: center !important;
+  justify-self: center !important;
+}
+.home-page #impactStats.metrics-band .impact-metric .count-up,
+.home-page #impactStats.metrics-band .impact-metric .metric-static {
+  grid-row: 2 !important;
+  align-self: center !important;
+  justify-self: center !important;
+  width: 100% !important;
+  height: 48px !important;
+  min-height: 48px !important;
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  white-space: nowrap !important;
+}
+.home-page #impactStats.metrics-band .impact-metric .metric-label {
+  grid-row: 3 !important;
+  align-self: start !important;
+  justify-self: center !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  width: 100% !important;
+  max-width: 230px !important;
+  min-height: 48px !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 2px 0 0 !important;
+  text-align: center !important;
+}
+.home-page #impactStats.metrics-band .impact-metric small {
+  grid-row: 4 !important;
+  align-self: start !important;
+  width: 100% !important;
+  max-width: 230px !important;
+  margin: 0 !important;
+  text-align: center !important;
+  line-height: 1.4 !important;
+}
+@media (max-width: 900px) {
+  .home-page #impactStats.metrics-band .metrics-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 16px 12px !important;
+  }
+}
+@media (max-width: 560px) {
+  .home-page #impactStats.metrics-band .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px 10px !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric {
+    min-height: 176px !important;
+    padding: 9px 7px 10px !important;
+    grid-template-rows: 44px 44px minmax(48px, auto) minmax(0, auto) !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric .metric-icon {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric .count-up,
+  .home-page #impactStats.metrics-band .impact-metric .metric-static {
+    height: 44px !important;
+    min-height: 44px !important;
+    font-size: clamp(25px, 7vw, 33px) !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric .metric-label {
+    min-height: 48px !important;
+    font-size: 12px !important;
+    line-height: 1.34 !important;
+  }
+}
+
+/* WHAT GUIDES US / OUR CORE VALUES: uniform card typography and aligned card content. */
+.home-page .values-grid-home {
+  align-items: stretch !important;
+  gap: 18px !important;
+}
+.home-page .values-grid-home .home-value {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  height: 100% !important;
+  min-height: 205px !important;
+  box-sizing: border-box !important;
+}
+.home-page .values-grid-home .home-value > span {
+  min-height: 24px !important;
+  margin: 0 0 12px !important;
+  font-size: 16px !important;
+  line-height: 24px !important;
+}
+.home-page .values-grid-home .home-value h3 {
+  min-height: 44px !important;
+  width: 100% !important;
+  margin: 0 0 9px !important;
+  font-size: 15px !important;
+  line-height: 1.4 !important;
+}
+.home-page .values-grid-home .home-value p {
+  width: 100% !important;
+  margin: 0 !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+}
+@media (max-width: 560px) {
+  .home-page .values-grid-home .home-value {
+    min-height: 0 !important;
+  }
+  .home-page .values-grid-home .home-value h3 {
+    min-height: 0 !important;
+  }
+}
+
+/* HOMEPAGE HERO: fit the complete message and both actions in the first mobile viewport. */
+@media (max-width: 760px) {
+  body.home-page #homeHero.hero {
+    min-height: calc(100svh - 82px) !important;
+    height: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    overflow: visible !important;
+  }
+  body.home-page #homeHero .hero-content {
+    width: min(100% - 32px, 560px) !important;
+    padding: 22px 0 24px !important;
+    margin-inline: auto !important;
+    gap: 0 !important;
+  }
+  body.home-page #homeHero #heroEyebrow {
+    margin: 0 0 12px !important;
+    padding: 7px 11px !important;
+    font-size: 10px !important;
+    line-height: 1.25 !important;
+  }
+  body.home-page #homeHero h1#heroTitle {
+    margin: 0 0 12px !important;
+    font-size: clamp(31px, 8.3vw, 39px) !important;
+    line-height: 1.05 !important;
+    letter-spacing: -1.1px !important;
+  }
+  body.home-page #homeHero h1#heroTitle .hero-title-line {
+    display: block !important;
+  }
+  body.home-page #homeHero .hero-text {
+    max-width: 520px !important;
+    margin: 0 !important;
+    font-size: 13px !important;
+    line-height: 1.42 !important;
+  }
+  body.home-page #homeHero .hero-buttons {
+    max-width: 340px !important;
+    gap: 9px !important;
+    margin-top: 15px !important;
+  }
+  body.home-page #homeHero .hero-buttons > a.btn {
+    min-height: 44px !important;
+    padding: 10px 15px !important;
+    font-size: 13px !important;
+  }
+}
+@media (max-width: 380px) {
+  body.home-page #homeHero .hero-content { padding: 16px 0 18px !important; }
+  body.home-page #homeHero h1#heroTitle { font-size: 30px !important; }
+  body.home-page #homeHero .hero-text { font-size: 12px !important; line-height: 1.38 !important; }
+  body.home-page #homeHero .hero-buttons { margin-top: 12px !important; gap: 8px !important; }
+}
+
+/* FINAL HOMEPAGE TUNE — 12 impact indicators: six desktop, three tablet, two phone. */
+.home-page #impactStats.metrics-band .metrics-grid {
+  display: grid !important;
+  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  grid-auto-rows: minmax(190px, auto) !important;
+  align-items: stretch !important;
+  justify-items: stretch !important;
+  gap: 18px 13px !important;
+  margin-top: 28px !important;
+}
+.home-page #impactStats.metrics-band .impact-metric {
+  display: grid !important;
+  grid-template-rows: 46px 48px minmax(58px, auto) !important;
+  align-content: start !important;
+  align-items: start !important;
+  justify-items: center !important;
+  box-sizing: border-box !important;
+  min-width: 0 !important;
+  min-height: 190px !important;
+  height: 100% !important;
+  padding: 8px 5px 10px !important;
+  gap: 5px !important;
+  text-align: center !important;
+}
+.home-page #impactStats.metrics-band .impact-metric .metric-icon {
+  grid-row: 1 !important;
+  align-self: center !important;
+  justify-self: center !important;
+  width: 46px !important;
+  height: 46px !important;
+  min-width: 46px !important;
+  margin: 0 auto !important;
+}
+.home-page #impactStats.metrics-band .impact-metric .count-up,
+.home-page #impactStats.metrics-band .impact-metric .metric-static {
+  grid-row: 2 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  align-self: center !important;
+  justify-self: stretch !important;
+  width: 100% !important;
+  height: 48px !important;
+  min-height: 48px !important;
+  margin: 0 !important;
+  white-space: nowrap !important;
+}
+.home-page #impactStats.metrics-band .impact-metric .metric-label {
+  grid-row: 3 !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  align-self: start !important;
+  justify-self: center !important;
+  width: 100% !important;
+  max-width: 190px !important;
+  min-height: 58px !important;
+  height: auto !important;
+  margin: 0 auto !important;
+  padding: 2px 2px 0 !important;
+  text-align: center !important;
+  font-size: 12.5px !important;
+  line-height: 1.38 !important;
+  white-space: normal !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  .home-page #impactStats.metrics-band .metrics-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 18px 12px !important;
+  }
+}
+@media (max-width: 760px) {
+  .home-page #impactStats.metrics-band .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-auto-rows: minmax(184px, auto) !important;
+    gap: 16px 10px !important;
+    margin-top: 24px !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric {
+    grid-template-rows: 44px 44px minmax(58px, auto) !important;
+    min-height: 184px !important;
+    padding: 7px 5px 9px !important;
+    gap: 4px !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric .metric-icon {
+    width: 42px !important;
+    height: 42px !important;
+    min-width: 42px !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric .count-up,
+  .home-page #impactStats.metrics-band .impact-metric .metric-static {
+    height: 44px !important;
+    min-height: 44px !important;
+    font-size: clamp(25px, 7.2vw, 33px) !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric .metric-label {
+    min-height: 58px !important;
+    font-size: 12px !important;
+    line-height: 1.35 !important;
+  }
+}
+
+/* WHY CHOOSE GES — shorter lines, a subtle left shift, and consistent alignment. */
+.home-page #why-ges .why-benefits {
+  gap: 4px !important;
+}
+.home-page #why-ges .why-benefits li {
+  min-height: 48px !important;
+  padding-top: 6px !important;
+  padding-bottom: 6px !important;
+  text-align: left !important;
+  justify-content: flex-start !important;
+  font-size: 12px !important;
+  line-height: 1.35 !important;
+}
+.home-page #why-ges .why-benefits li::before {
+  inset-inline-start: 0 !important;
+  left: 0 !important;
+  right: auto !important;
+}
+@media (min-width: 901px) {
+  .home-page #why-ges .why-benefits {
+    width: calc(100% + 4px) !important;
+    margin-left: -4px !important;
+  }
+  .home-page #why-ges .why-benefits li {
+    min-height: 40px !important;
+    padding-left: 35px !important;
+    padding-right: 0 !important;
+    font-size: 11.8px !important;
+    line-height: 1.3 !important;
+    white-space: nowrap !important;
+  }
+}
+html[dir="rtl"] .home-page #why-ges .why-benefits li,
+body.rtl.home-page #why-ges .why-benefits li {
+  text-align: right !important;
+}
+@media (min-width: 901px) {
+  html[dir="rtl"] .home-page #why-ges .why-benefits,
+  body.rtl.home-page #why-ges .why-benefits {
+    margin-left: 0 !important;
+    margin-right: -4px !important;
+  }
+  html[dir="rtl"] .home-page #why-ges .why-benefits li,
+  body.rtl.home-page #why-ges .why-benefits li {
+    padding-left: 0 !important;
+    padding-right: 35px !important;
+  }
+  html[dir="rtl"] .home-page #why-ges .why-benefits li::before,
+  body.rtl.home-page #why-ges .why-benefits li::before {
+    left: auto !important;
+    right: 0 !important;
+  }
+}
+
+
+
+/* STAGE 1 — HOMEPAGE: purpose, impact alignment, and WHY CHOOSE GES. */
+
+/* OUR PURPOSE: match the reference's balanced two-column editorial structure. */
+.home-page main > section.purpose-section {
+  display: block !important;
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 68px 0 66px !important;
+  overflow: visible !important;
+  background: linear-gradient(120deg, #f5f0e5 0%, #fffdf8 48%, #f4f7f6 100%) !important;
+  border-top: 1px solid #eee7d9 !important;
+  border-bottom: 1px solid #e8e4da !important;
+}
+.home-page main > section.purpose-section > .wrap.purpose-layout {
+  display: grid !important;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr) !important;
+  align-items: center !important;
+  align-content: center !important;
+  gap: clamp(38px, 5.5vw, 76px) !important;
+  width: min(calc(100% - 64px), 1120px) !important;
+  max-width: 1120px !important;
+  min-height: 0 !important;
+  height: auto !important;
+  margin-inline: auto !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.home-page .purpose-heading {
+  min-width: 0 !important;
+  align-self: center !important;
+}
+.home-page .purpose-heading .eyebrow {
+  margin: 0 0 13px !important;
+  color: #b65b2b !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  letter-spacing: 2.5px !important;
+  line-height: 1.3 !important;
+}
+.home-page .purpose-heading .purpose-line { display: none !important; }
+.home-page .purpose-heading h2#purposeTitle {
+  max-width: 500px !important;
+  margin: 0 !important;
+  color: #111820 !important;
+  font-size: clamp(37px, 3.65vw, 48px) !important;
+  font-weight: 750 !important;
+  line-height: 1.1 !important;
+  letter-spacing: -1.15px !important;
+  text-wrap: balance !important;
+}
+.home-page .purpose-copy {
+  min-width: 0 !important;
+  max-width: 620px !important;
+  align-self: center !important;
+}
+.home-page .purpose-copy h3#purposeSubtitle {
+  display: block !important;
+  margin: 0 0 15px !important;
+  color: #b64018 !important;
+  font-size: clamp(16px, 1.45vw, 19px) !important;
+  font-weight: 650 !important;
+  line-height: 1.48 !important;
+  letter-spacing: 0 !important;
+}
+.home-page .purpose-copy > p,
+.home-page .purpose-copy > p#purposeBody2 {
+  display: block !important;
+  max-width: 620px !important;
+  margin: 0 0 14px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #273c4d !important;
+  font-size: clamp(14px, 1.16vw, 16px) !important;
+  font-weight: 400 !important;
+  line-height: 1.72 !important;
+  letter-spacing: 0 !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+}
+.home-page .purpose-copy > p:last-child { margin-bottom: 0 !important; }
+@media (min-width: 761px) and (max-width: 1000px) {
+  .home-page main > section.purpose-section > .wrap.purpose-layout {
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr) !important;
+    gap: 30px !important;
+  }
+  .home-page .purpose-heading h2#purposeTitle { font-size: clamp(34px, 4vw, 41px) !important; }
+}
+@media (max-width: 760px) {
+  .home-page main > section.purpose-section {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 100svh !important;
+    height: auto !important;
+    padding: 22px 0 !important;
+    box-sizing: border-box !important;
+  }
+  .home-page main > section.purpose-section > .wrap.purpose-layout {
+    grid-template-columns: minmax(0, 1fr) !important;
+    align-content: center !important;
+    align-items: start !important;
+    gap: 13px !important;
+    width: calc(100% - 34px) !important;
+    max-width: 560px !important;
+    padding: 0 !important;
+  }
+  .home-page .purpose-heading .eyebrow { margin-bottom: 9px !important; font-size: 10px !important; }
+  .home-page .purpose-heading h2#purposeTitle {
+    max-width: 100% !important;
+    font-size: clamp(29px, 7.6vw, 36px) !important;
+    line-height: 1.12 !important;
+    letter-spacing: -.65px !important;
+  }
+  .home-page .purpose-copy { max-width: none !important; width: 100% !important; }
+  .home-page .purpose-copy h3#purposeSubtitle {
+    margin: 0 0 10px !important;
+    font-size: 15px !important;
+    line-height: 1.42 !important;
+  }
+  .home-page .purpose-copy > p,
+  .home-page .purpose-copy > p#purposeBody2 {
+    margin: 0 0 9px !important;
+    font-size: 13.4px !important;
+    line-height: 1.53 !important;
+  }
+  .home-page .purpose-copy > p:last-child { margin-bottom: 0 !important; }
+}
+@media (max-width: 380px) {
+  .home-page main > section.purpose-section { padding: 17px 0 !important; }
+  .home-page main > section.purpose-section > .wrap.purpose-layout { width: calc(100% - 28px) !important; gap: 10px !important; }
+  .home-page .purpose-heading h2#purposeTitle { font-size: 28px !important; }
+  .home-page .purpose-copy h3#purposeSubtitle { font-size: 14px !important; }
+  .home-page .purpose-copy > p,
+  .home-page .purpose-copy > p#purposeBody2 { font-size: 12.8px !important; line-height: 1.48 !important; }
+}
+
+/* OUR IMPACT: fixed, shared content tracks keep all 12 metrics aligned. */
+.home-page #impactStats.metrics-band {
+  padding: 62px 0 58px !important;
+}
+.home-page #impactStats.metrics-band .metrics-heading {
+  max-width: 760px !important;
+  margin: 0 auto 25px !important;
+  text-align: center !important;
+}
+.home-page #impactStats.metrics-band .metrics-heading .eyebrow {
+  margin: 0 0 9px !important;
+  font-size: 10px !important;
+  letter-spacing: 2.4px !important;
+}
+.home-page #impactStats.metrics-band .metrics-heading h2 {
+  margin: 0 0 10px !important;
+  font-size: clamp(28px, 3.1vw, 38px) !important;
+  line-height: 1.16 !important;
+  text-wrap: balance !important;
+}
+.home-page #impactStats.metrics-band .metrics-heading > p:not(.eyebrow) {
+  max-width: 650px !important;
+  margin: 0 auto 5px !important;
+  font-size: 14.5px !important;
+  line-height: 1.55 !important;
+}
+.home-page #impactStats.metrics-band .impact-heading-link {
+  display: inline-block !important;
+  margin: 2px 0 0 !important;
+  color: #f2bd55 !important;
+  font-size: 14px !important;
+  font-weight: 650 !important;
+  line-height: 1.4 !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: 1px !important;
+  text-underline-offset: 4px !important;
+}
+.home-page #impactStats.metrics-band .metrics-grid {
+  display: grid !important;
+  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  grid-auto-rows: 184px !important;
+  align-items: stretch !important;
+  justify-items: stretch !important;
+  gap: 20px 12px !important;
+  margin: 30px auto 0 !important;
+  width: 100% !important;
+}
+.home-page #impactStats.metrics-band .impact-metric {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: 48px 48px 58px !important;
+  align-content: start !important;
+  align-items: start !important;
+  justify-items: center !important;
+  min-width: 0 !important;
+  min-height: 184px !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 8px 5px 7px !important;
+  gap: 5px !important;
+  box-sizing: border-box !important;
+  text-align: center !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.home-page #impactStats.metrics-band .impact-metric:hover { transform: none !important; }
+.home-page #impactStats.metrics-band .impact-metric .metric-icon {
+  grid-row: 1 !important;
+  display: grid !important;
+  place-items: center !important;
+  align-self: center !important;
+  justify-self: center !important;
+  width: 48px !important;
+  height: 48px !important;
+  min-width: 48px !important;
+  min-height: 48px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  border-radius: 12px !important;
+}
+.home-page #impactStats.metrics-band .impact-metric .metric-icon svg {
+  display: block !important;
+  width: 23px !important;
+  height: 23px !important;
+  margin: 0 !important;
+}
+.home-page #impactStats.metrics-band .impact-metric .metric-icon-image {
+  display: block !important;
+  width: 25px !important;
+  height: 25px !important;
+  object-fit: contain !important;
+}
+.home-page #impactStats.metrics-band .impact-metric .count-up,
+.home-page #impactStats.metrics-band .impact-metric .metric-static {
+  grid-row: 2 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  align-self: center !important;
+  justify-self: stretch !important;
+  width: 100% !important;
+  height: 48px !important;
+  min-height: 48px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: clamp(25px, 2.7vw, 39px) !important;
+  line-height: 1 !important;
+  white-space: nowrap !important;
+  font-variant-numeric: tabular-nums !important;
+}
+.home-page #impactStats.metrics-band .impact-metric .metric-label {
+  grid-row: 3 !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  align-self: stretch !important;
+  justify-self: center !important;
+  width: 100% !important;
+  max-width: 168px !important;
+  height: 58px !important;
+  min-height: 58px !important;
+  margin: 0 !important;
+  padding: 3px 2px 0 !important;
+  color: #e8edf2 !important;
+  font-size: 12.5px !important;
+  font-weight: 550 !important;
+  line-height: 1.38 !important;
+  text-align: center !important;
+  white-space: normal !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+  box-sizing: border-box !important;
+}
+.home-page #impactStats.metrics-band .impact-metric small { display: none !important; }
+.home-page #impactStats.metrics-band .impact-final-note {
+  margin: 12px 0 0 !important;
+  color: rgba(221, 230, 238, .56) !important;
+  font-size: 11px !important;
+  line-height: 1.45 !important;
+  text-align: center !important;
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  .home-page #impactStats.metrics-band .metrics-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    grid-auto-rows: 180px !important;
+    gap: 18px 14px !important;
+  }
+}
+@media (max-width: 760px) {
+  .home-page #impactStats.metrics-band { padding: 44px 0 42px !important; }
+  .home-page #impactStats.metrics-band .metrics-heading { margin-bottom: 20px !important; padding: 0 4px !important; }
+  .home-page #impactStats.metrics-band .metrics-heading h2 { font-size: clamp(25px, 6.4vw, 31px) !important; }
+  .home-page #impactStats.metrics-band .metrics-heading > p:not(.eyebrow) { font-size: 13px !important; }
+  .home-page #impactStats.metrics-band .impact-heading-link { font-size: 13px !important; }
+  .home-page #impactStats.metrics-band .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-auto-rows: 170px !important;
+    gap: 14px 8px !important;
+    margin-top: 22px !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric {
+    grid-template-rows: 43px 44px 56px !important;
+    min-height: 170px !important;
+    padding: 7px 3px 6px !important;
+    gap: 4px !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric .metric-icon {
+    width: 43px !important;
+    height: 43px !important;
+    min-width: 43px !important;
+    min-height: 43px !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric .count-up,
+  .home-page #impactStats.metrics-band .impact-metric .metric-static {
+    height: 44px !important;
+    min-height: 44px !important;
+    font-size: clamp(24px, 7.2vw, 32px) !important;
+  }
+  .home-page #impactStats.metrics-band .impact-metric .metric-label {
+    height: 56px !important;
+    min-height: 56px !important;
+    max-width: 155px !important;
+    font-size: 11.7px !important;
+    line-height: 1.34 !important;
+  }
+}
+
+/* WHY CHOOSE GES: five clear reasons, aligned to a consistent left edge. */
+.home-page #why-ges .why-copy h2#whyTitle {
+  max-width: 590px !important;
+  margin: 0 0 19px !important;
+  font-size: clamp(27px, 2.85vw, 35px) !important;
+  line-height: 1.17 !important;
+  letter-spacing: -.65px !important;
+  text-wrap: balance !important;
+}
+.home-page #why-ges .why-benefits {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 9px !important;
+  margin: 0 0 18px -3px !important;
+  padding: 0 !important;
+}
+.home-page #why-ges .why-benefits li {
+  display: block !important;
+  position: relative !important;
+  min-height: 0 !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 5px 0 5px 32px !important;
+  color: #243341 !important;
+  font-size: 13.6px !important;
+  font-weight: 500 !important;
+  line-height: 1.42 !important;
+  text-align: left !important;
+  white-space: normal !important;
+  overflow-wrap: normal !important;
+  border: 0 !important;
+}
+.home-page #why-ges .why-benefits li::before {
+  content: '✓' !important;
+  position: absolute !important;
+  left: 0 !important;
+  right: auto !important;
+  top: 5px !important;
+  transform: none !important;
+  display: grid !important;
+  place-items: center !important;
+  width: 21px !important;
+  height: 21px !important;
+  border-radius: 50% !important;
+  background: #fff0e9 !important;
+  color: #c9410b !important;
+  font-size: 12px !important;
+  font-weight: 800 !important;
+}
+@media (max-width: 900px) {
+  .home-page #why-ges .why-copy h2#whyTitle { font-size: clamp(26px, 4.4vw, 33px) !important; }
+  .home-page #why-ges .why-benefits { gap: 8px !important; margin-left: 0 !important; }
+  .home-page #why-ges .why-benefits li { font-size: 13.4px !important; }
+}
+html[dir="rtl"] .home-page #why-ges .why-benefits li,
+body.rtl.home-page #why-ges .why-benefits li {
+  text-align: right !important;
+  padding: 5px 32px 5px 0 !important;
+}
+html[dir="rtl"] .home-page #why-ges .why-benefits li::before,
+body.rtl.home-page #why-ges .why-benefits li::before {
+  left: auto !important;
+  right: 0 !important;
+}
+
+/* Final visual balance for the OUR PURPOSE reference composition. */
+.home-page .purpose-section .purpose-heading .eyebrow::before { display: none !important; content: none !important; }
+.home-page .purpose-section .purpose-copy h3#purposeSubtitle {
+  position: static !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+.home-page .purpose-section .purpose-copy h3#purposeSubtitle::before {
+  display: none !important;
+  content: none !important;
+}
+@media (min-width: 1001px) {
+  .home-page main > section.purpose-section > .wrap.purpose-layout {
+    grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr) !important;
+  }
+  .home-page .purpose-heading h2#purposeTitle { max-width: 420px !important; }
+}
+
+/* Ensure the reference-sized OUR PURPOSE title wins over legacy page-wide rules. */
+body.home-page main > section.purpose-section .purpose-heading h2#purposeTitle {
+  max-width: 420px !important;
+  font-size: clamp(38px, 3.2vw, 46px) !important;
+  line-height: 1.1 !important;
+  letter-spacing: -1.1px !important;
+}
+@media (max-width: 760px) {
+  body.home-page main > section.purpose-section .purpose-heading h2#purposeTitle {
+    max-width: 100% !important;
+    font-size: clamp(29px, 7.6vw, 36px) !important;
+    line-height: 1.12 !important;
+  }
+}
+@media (max-width: 380px) {
+  body.home-page main > section.purpose-section .purpose-heading h2#purposeTitle {
+    font-size: 28px !important;
+  }
+}
+
+/* Outrank the legacy global typography priority selector for this one heading only. */
+html body.home-page #purposeTitle#purposeTitle#purposeTitle {
+  max-width: 420px !important;
+  font-size: clamp(38px, 3.2vw, 46px) !important;
+  line-height: 1.1 !important;
+  letter-spacing: -1.1px !important;
+}
+@media (max-width: 760px) {
+  html body.home-page #purposeTitle#purposeTitle#purposeTitle {
+    max-width: 100% !important;
+    font-size: clamp(29px, 7.6vw, 36px) !important;
+    line-height: 1.12 !important;
+  }
+}
+@media (max-width: 380px) {
+  html body.home-page #purposeTitle#purposeTitle#purposeTitle { font-size: 28px !important; }
+}
+
+@media (min-width: 761px) {
+  html body.home-page #purposeTitle#purposeTitle#purposeTitle {
+    max-width: 440px !important;
+    font-size: 40px !important;
+    line-height: 1.1 !important;
+  }
+}

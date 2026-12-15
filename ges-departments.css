@@ -1,0 +1,184 @@
+/* GES Departments directory and coming-soon profile pages */
+.ges-departments-page .ges-departments-hero,
+.ges-department-detail-page .ges-departments-hero { padding-top: 38px; padding-bottom: 42px; }
+.ges-departments-hero .crumb { margin-bottom: 16px; }
+.ges-departments-hero h1 { margin: 0 0 8px; color: #123b5d; }
+.ges-departments-hero .ges-departments-hero-lead { margin: 0 0 10px; color: #159a9c; font-weight: 750; font-size: 17px; }
+.ges-departments-hero > .wrap > p:last-child { max-width: 760px; }
+.ges-departments-section { padding-top: 38px; }
+.ges-departments-heading { margin-bottom: 26px; }
+.ges-departments-heading h2 { color: #123b5d; }
+.ges-departments-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+.ges-department-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  min-height: 330px;
+  padding: 28px 27px 24px;
+  overflow: hidden;
+  color: #17202a;
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid #e4e8eb;
+  border-radius: 22px;
+  box-shadow: 0 8px 24px rgba(18, 59, 93, .065);
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+  isolation: isolate;
+}
+.ges-department-card::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 0 0 auto;
+  height: 6px;
+  background: linear-gradient(90deg, #159a9c 0%, #f2b84b 100%);
+}
+.ges-department-card::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 170px;
+  height: 170px;
+  right: -92px;
+  bottom: -100px;
+  border-radius: 50%;
+  background: rgba(21, 154, 156, .055);
+  transition: transform .25s ease;
+}
+.ges-department-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(21, 154, 156, .35);
+  box-shadow: 0 17px 36px rgba(18, 59, 93, .12);
+}
+.ges-department-card:hover::after { transform: scale(1.45); }
+.ges-department-card:focus-visible { outline: 3px solid rgba(242, 184, 75, .7); outline-offset: 4px; }
+.ges-department-icon {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  margin: 1px 0 20px;
+  color: #fff;
+  background: linear-gradient(145deg, #123b5d 0%, #159a9c 100%);
+  border-radius: 16px;
+  box-shadow: 0 5px 12px rgba(18, 59, 93, .16);
+}
+.ges-department-icon svg {
+  display: block;
+  width: 29px;
+  height: 29px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.ges-department-kicker {
+  display: block;
+  margin: 0 0 8px;
+  color: #159a9c;
+  font-size: 10px;
+  line-height: 1.3;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.ges-department-card h3 {
+  margin: 0 0 10px;
+  color: #17202a;
+  font-size: 19px;
+  font-weight: 780;
+  line-height: 1.42;
+  letter-spacing: -.015em;
+}
+.ges-department-focus {
+  display: block;
+  margin: 0 0 10px;
+  color: #c94a12;
+  font-size: 12px;
+  line-height: 1.55;
+  font-weight: 650;
+}
+.ges-department-summary {
+  margin: 0 0 20px;
+  color: #526170;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.ges-department-card-action {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: auto;
+  padding-top: 7px;
+  color: #123b5d;
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+.ges-department-card-action svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s ease; }
+.ges-department-card:hover .ges-department-card-action svg { transform: translateX(4px); }
+.ges-departments-note {
+  margin: 26px 0 0;
+  padding: 15px 18px;
+  color: #526170;
+  background: #f5f7f7;
+  border-left: 3px solid #f2b84b;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.65;
+}
+.ges-department-coming-section { padding-top: 26px; }
+.ges-department-coming-card {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: clamp(30px, 5vw, 52px);
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e4e8eb;
+  border-radius: 24px;
+  box-shadow: 0 12px 34px rgba(18, 59, 93, .08);
+}
+.ges-department-coming-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 12px;
+  margin-bottom: 16px;
+  color: #123b5d;
+  background: rgba(242, 184, 75, .2);
+  border-radius: 100px;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: .12em;
+}
+.ges-department-coming-card h2 { margin: 0 0 12px; color: #123b5d; font-size: clamp(24px, 3vw, 32px); }
+.ges-department-coming-card p { max-width: 560px; margin: 0 auto 22px; color: #526170; line-height: 1.75; }
+.ges-department-coming-card .btn { display: inline-flex; justify-content: center; }
+@media (max-width: 980px) {
+  .ges-departments-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .ges-department-card { min-height: 320px; padding: 25px 23px 22px; }
+}
+@media (max-width: 620px) {
+  .ges-departments-page .ges-departments-hero,
+  .ges-department-detail-page .ges-departments-hero { padding-top: 25px; padding-bottom: 27px; }
+  .ges-departments-section { padding-top: 29px; }
+  .ges-departments-grid { grid-template-columns: minmax(0, 1fr); gap: 15px; }
+  .ges-department-card { min-height: 0; padding: 23px 21px 21px; border-radius: 18px; }
+  .ges-department-icon { width: 58px; height: 58px; flex-basis: 58px; margin-bottom: 16px; }
+  .ges-department-card h3 { font-size: 18px; }
+  .ges-department-summary { margin-bottom: 17px; }
+  .ges-departments-note { margin-top: 19px; }
+  .ges-department-coming-section { padding-top: 20px; }
+  .ges-department-coming-card { border-radius: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ges-department-card, .ges-department-card::after, .ges-department-card-action svg { transition: none !important; }
+}

@@ -1,0 +1,109 @@
+.ges-history-section{background:var(--surface,#f5f7f7);overflow:hidden}.ges-history-heading{max-width:850px;margin:0 auto 42px;text-align:center}.ges-history-heading h2{margin:8px 0 14px}.ges-history-heading .lead{margin:0 auto;color:var(--muted,#596875);max-width:790px}.ges-history-timeline{max-width:930px;margin:0 auto 64px;position:relative;display:grid;gap:0}.ges-history-timeline:before{content:"";position:absolute;left:79px;top:20px;bottom:20px;width:2px;background:linear-gradient(var(--gold,#f2b84b),var(--teal,#159a9c));opacity:.65}.ges-history-milestone{display:grid;grid-template-columns:160px 1fr;gap:24px;position:relative;padding:0 0 34px}.ges-history-year{justify-self:center;z-index:1;display:grid;place-items:center;min-width:88px;height:42px;padding:0 13px;border-radius:30px;background:var(--deep-blue,#123b5d);color:#fff;font-size:.78rem;font-weight:800;letter-spacing:.08em;box-shadow:0 0 0 7px var(--surface,#f5f7f7)}.ges-history-milestone>div{background:#fff;border:1px solid rgba(18,59,93,.09);border-radius:16px;padding:24px 27px;box-shadow:0 8px 24px rgba(18,59,93,.045)}.ges-history-milestone .eyebrow,.ges-history-subheading .eyebrow,.ges-history-presence .eyebrow,.ges-history-office .eyebrow{margin:0 0 7px;color:var(--teal,#159a9c);font-size:.72rem;font-weight:800;letter-spacing:.1em}.ges-history-milestone h3,.ges-history-subheading h3,.ges-history-presence h3,.ges-history-office h3{margin:0 0 10px;color:var(--deep-blue,#123b5d)}.ges-history-milestone p:last-child,.ges-history-subheading p:last-child,.ges-history-presence p:not(.eyebrow){margin-bottom:0;color:var(--muted,#596875);line-height:1.8}.ges-history-leadership{margin:0 auto 54px;max-width:1000px}.ges-history-subheading{text-align:center;max-width:700px;margin:0 auto 24px}.ges-founder-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.ges-founder-card{padding:27px;border-radius:16px;background:#fff;border:1px solid rgba(18,59,93,.1);box-shadow:0 8px 24px rgba(18,59,93,.045)}.ges-founder-role{display:inline-block;color:var(--teal,#159a9c);font-size:.7rem;font-weight:800;letter-spacing:.08em;margin-bottom:12px}.ges-founder-card h4{font-size:1.15rem;color:var(--deep-blue,#123b5d);margin:0 0 9px}.ges-founder-card p{margin:0;color:var(--muted,#596875);line-height:1.75}.ges-history-presence{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;max-width:1000px;margin:0 auto 28px;padding:30px;border-radius:18px;background:#fff;border:1px solid rgba(18,59,93,.09)}.ges-province-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ges-province-list li{padding:12px 14px;border-radius:10px;background:#f1f6f6;color:var(--deep-blue,#123b5d);font-weight:700;text-align:center}.ges-history-office{max-width:1000px;margin:0 auto;display:flex;align-items:center;gap:25px;padding:27px 30px;border-radius:18px;background:var(--deep-blue,#123b5d);color:#fff}.ges-office-mark{width:76px;height:76px;flex:0 0 76px;border:1px solid rgba(255,255,255,.45);border-radius:50%;display:grid;place-items:center;color:var(--gold,#f2b84b);font-weight:900;font-size:1.4rem}.ges-history-office h3{color:#fff;margin-bottom:7px}.ges-history-office address{font-style:normal;line-height:1.7;color:rgba(255,255,255,.88);margin-bottom:8px}.ges-history-office .text-link{color:var(--gold,#f2b84b)}
+@media(max-width:700px){.ges-history-heading{text-align:left;margin-bottom:30px}.ges-history-timeline:before{left:23px}.ges-history-milestone{grid-template-columns:48px 1fr;gap:12px;padding-bottom:18px}.ges-history-year{min-width:43px;height:37px;padding:0 6px;font-size:.61rem;letter-spacing:0;box-shadow:0 0 0 5px var(--surface,#f5f7f7)}.ges-history-milestone>div{padding:18px}.ges-founder-grid,.ges-history-presence{grid-template-columns:1fr}.ges-history-presence{padding:22px;gap:20px}.ges-history-office{padding:22px;align-items:flex-start}.ges-office-mark{width:58px;height:58px;flex-basis:58px;font-size:1.1rem}}
+
+/* Illustrated Afghanistan coverage map and consistent RTL card outlines */
+.ges-afghanistan-map{max-width:1000px;margin:0 auto 30px;padding:30px;border:1px solid rgba(18,59,93,.11);border-radius:20px;background:#fff;box-shadow:0 10px 30px rgba(18,59,93,.055)}
+.ges-map-heading{max-width:720px;margin:0 auto 22px;text-align:center}.ges-map-heading .eyebrow{margin:0 0 7px;color:var(--teal,#159a9c);font-size:.72rem;font-weight:800;letter-spacing:.1em}.ges-map-heading h3{margin:0 0 9px;color:var(--deep-blue,#123b5d)}.ges-map-heading p:last-child{margin:0;color:var(--muted,#596875);line-height:1.75}
+.ges-map-frame{position:relative;overflow:hidden;border:1px solid #d9e5e7;border-radius:16px;background:#eaf2f2;isolation:isolate}.ges-map-frame>img{display:block;width:100%;height:auto;aspect-ratio:900/560;object-fit:cover}
+.ges-map-pin{position:absolute;z-index:2;display:flex;align-items:center;gap:7px;transform:translate(-50%,-50%);text-decoration:none!important;color:#123b5d!important;font-size:clamp(9px,1.2vw,13px);font-weight:800;white-space:nowrap;filter:drop-shadow(0 2px 3px rgba(8,35,52,.18));transition:transform .2s ease}
+.ges-map-pin:before{content:"";width:11px;height:11px;flex:0 0 11px;border:3px solid #fff;border-radius:50%;background:#f2b84b;box-shadow:0 0 0 2px #123b5d;animation:gesMapPulse 2.2s infinite}
+.ges-map-pin span{padding:5px 9px;border:1px solid rgba(18,59,93,.13);border-radius:999px;background:rgba(255,255,255,.94)}.ges-map-pin:hover,.ges-map-pin:focus-visible{z-index:4;transform:translate(-50%,-50%) scale(1.1);outline:0}.ges-map-pin:focus-visible span{outline:3px solid #f2b84b;outline-offset:2px}
+.pin-kabul{left:54%;top:56%}.pin-parwan{left:53%;top:47%}.pin-balkh{left:49%;top:32%}.pin-herat{left:31%;top:51%}.pin-kandahar{left:44%;top:74%}.pin-badakhshan{left:67%;top:29%}
+.ges-map-caption{position:absolute;right:14px;bottom:12px;padding:8px 12px;border-radius:8px;background:rgba(18,59,93,.9);color:#fff;font-size:10px;font-weight:800;letter-spacing:.12em}.ges-map-caption span{color:#f2b84b;padding:0 4px}.ges-map-note{margin:12px 2px 0;color:var(--muted,#596875);font-size:.82rem;line-height:1.7}
+@keyframes gesMapPulse{0%,100%{box-shadow:0 0 0 2px #123b5d,0 0 0 0 rgba(242,184,75,.5)}50%{box-shadow:0 0 0 2px #123b5d,0 0 0 8px rgba(242,184,75,0)}}
+/* The timeline and its outlined cards mirror cleanly in right-to-left languages. */
+html[dir="rtl"] .ges-history-section,body.rtl .ges-history-section{direction:rtl;text-align:right}
+html[dir="rtl"] .ges-history-milestone,body.rtl .ges-history-milestone{direction:rtl}
+html[dir="rtl"] .ges-history-timeline:before,body.rtl .ges-history-timeline:before{left:auto;right:79px}
+html[dir="rtl"] .ges-history-year,body.rtl .ges-history-year{grid-column:1;grid-row:1}
+html[dir="rtl"] .ges-history-milestone>div,body.rtl .ges-history-milestone>div,
+html[dir="rtl"] .ges-founder-card,body.rtl .ges-founder-card,
+html[dir="rtl"] .ges-history-office,body.rtl .ges-history-office,
+html[dir="rtl"] .ges-afghanistan-map,body.rtl .ges-afghanistan-map{direction:rtl;text-align:right}
+html[dir="rtl"] .ges-map-caption,body.rtl .ges-map-caption{right:auto;left:14px}
+html[dir="rtl"] .ges-map-pin,body.rtl .ges-map-pin{direction:ltr}
+@media(max-width:700px){.ges-afghanistan-map{padding:17px}.ges-map-heading{text-align:start}.ges-map-pin{font-size:8px;gap:4px}.ges-map-pin:before{width:8px;height:8px;flex-basis:8px;border-width:2px}.ges-map-pin span{padding:3px 5px}.ges-map-caption{font-size:8px;padding:6px 8px}.pin-kabul{left:54%;top:56%}.pin-parwan{left:53%;top:47%}.pin-balkh{left:49%;top:32%}.pin-herat{left:31%;top:51%}.pin-kandahar{left:44%;top:74%}.pin-badakhshan{left:67%;top:29%}html[dir="rtl"] .ges-history-timeline:before,body.rtl .ges-history-timeline:before{left:auto;right:23px}}
+
+
+/* Founding Leadership — refined profile cards */
+.ges-history-leadership{max-width:1040px;margin:0 auto 58px;padding-top:4px}
+.ges-history-subheading{max-width:760px;margin:0 auto 30px;text-align:center}
+.ges-history-subheading .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--teal,#159a9c);font-size:.7rem;font-weight:850;letter-spacing:.15em}
+.ges-history-subheading .eyebrow:before,.ges-history-subheading .eyebrow:after{content:"";width:24px;height:1px;background:var(--gold,#f2b84b)}
+.ges-history-subheading h3{font-size:clamp(1.55rem,2.6vw,2rem);margin:5px 0 10px;color:var(--deep-blue,#123b5d)}
+.ges-history-subheading>p:last-child{max-width:650px;margin:0 auto;color:var(--muted,#596875);line-height:1.8}
+.ges-founder-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:stretch}
+.ges-founder-card{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:238px;padding:27px 29px 30px;border:1px solid rgba(18,59,93,.11);border-radius:18px;background:linear-gradient(145deg,#fff 0%,#fbfdfd 100%);box-shadow:0 10px 28px rgba(18,59,93,.055);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.ges-founder-card:hover{transform:translateY(-5px);border-color:rgba(21,154,156,.34);box-shadow:0 17px 36px rgba(18,59,93,.11)}
+.ges-founder-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+.ges-founder-index{color:rgba(18,59,93,.42);font-size:.75rem;font-weight:850;letter-spacing:.13em}
+.ges-founder-monogram{width:48px;height:48px;display:grid;place-items:center;border:1px solid rgba(242,184,75,.75);border-radius:50%;background:rgba(242,184,75,.13);color:var(--deep-blue,#123b5d);font-size:.78rem;font-weight:900;letter-spacing:.04em}
+.ges-founder-role{align-self:flex-start;display:inline-flex;align-items:center;margin:0 0 10px;padding:6px 10px;border-radius:5px;background:rgba(21,154,156,.09);color:var(--teal,#159a9c);font-size:.67rem;font-weight:850;letter-spacing:.105em}
+.ges-founder-card h4{margin:0 0 10px;color:var(--deep-blue,#123b5d);font-size:clamp(1.08rem,1.7vw,1.28rem);line-height:1.4}
+.ges-founder-card p{max-width:58ch;margin:0;color:var(--muted,#596875);font-size:.94rem;line-height:1.8}
+.ges-founder-accent{position:absolute;z-index:-1;left:0;bottom:0;width:100%;height:3px;background:linear-gradient(90deg,var(--gold,#f2b84b),var(--teal,#159a9c));transform:scaleX(.28);transform-origin:left;transition:transform .25s ease}
+.ges-founder-card:hover .ges-founder-accent{transform:scaleX(1)}
+html[dir="rtl"] .ges-founder-card,body.rtl .ges-founder-card{ text-align:right}
+html[dir="rtl"] .ges-founder-role,body.rtl .ges-founder-role{align-self:flex-start;letter-spacing:0}
+html[dir="rtl"] .ges-founder-accent,body.rtl .ges-founder-accent{left:auto;right:0;transform-origin:right}
+@media(max-width:700px){.ges-history-leadership{margin-bottom:42px}.ges-history-subheading{text-align:start;margin:0 0 22px}.ges-history-subheading .eyebrow:after{display:none}.ges-history-subheading>p:last-child{margin:0}.ges-founder-grid{grid-template-columns:1fr;gap:15px}.ges-founder-card{min-height:0;padding:22px 21px 25px}.ges-founder-card-top{margin-bottom:15px}.ges-founder-card h4{font-size:1.12rem}.ges-founder-card p{font-size:.91rem}}
+@media(prefers-reduced-motion:reduce){.ges-founder-card,.ges-founder-accent{transition:none}.ges-founder-card:hover{transform:none}}
+
+/* GES coverage and live Afghanistan map — paired responsive cards */
+.ges-location-grid{max-width:1100px;margin:0 auto 34px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.ges-location-card{min-width:0;padding:26px;border:1px solid rgba(18,59,93,.11);border-radius:18px;background:#fff;box-shadow:0 10px 28px rgba(18,59,93,.055)}
+.ges-location-card>.eyebrow{margin:0 0 7px;color:var(--teal,#159a9c);font-size:.7rem;font-weight:850;letter-spacing:.12em}
+.ges-location-card h3{margin:0 0 18px;color:var(--deep-blue,#123b5d);font-size:1.25rem}
+.ges-coverage-office .ges-province-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.ges-coverage-office .ges-province-list li{padding:10px 12px;border:1px solid rgba(21,154,156,.1);font-size:.9rem}
+.ges-office-details{display:flex;align-items:center;gap:17px;margin-top:23px;padding-top:20px;border-top:1px solid rgba(18,59,93,.1)}
+.ges-office-mark{width:55px;height:55px;flex:0 0 55px;border:1px solid rgba(242,184,75,.8);border-radius:15px;display:grid;place-items:center;background:rgba(242,184,75,.12);color:var(--deep-blue,#123b5d);font-weight:900}
+.ges-office-details .eyebrow{margin:0 0 4px;color:var(--teal,#159a9c);font-size:.66rem;font-weight:850;letter-spacing:.12em}
+.ges-office-details h4{margin:0 0 5px;color:var(--deep-blue,#123b5d);font-size:1rem}
+.ges-office-details address{margin:0;color:var(--muted,#596875);font-size:.88rem;font-style:normal;line-height:1.65}
+.ges-live-map{display:flex;flex-direction:column}
+.ges-live-map .ges-map-frame{flex:1;min-height:340px;overflow:hidden;border:1px solid #d9e5e7;border-radius:13px;background:#eaf2f2}
+.ges-live-map .ges-map-frame iframe{display:block;width:100%;height:100%;min-height:340px;border:0}
+html[dir="rtl"] .ges-location-card,body.rtl .ges-location-card{text-align:right;direction:rtl}
+html[dir="rtl"] .ges-office-details,body.rtl .ges-office-details{direction:rtl}
+@media(max-width:760px){.ges-location-grid{grid-template-columns:1fr;gap:15px}.ges-location-card{padding:21px}.ges-live-map .ges-map-frame,.ges-live-map .ges-map-frame iframe{min-height:300px}}
+
+
+/* Dedicated Our Presence section — independent from Our Story */
+.ges-presence-section{position:relative;overflow:hidden;background:linear-gradient(180deg,#f5f7f7 0%,#eef4f4 100%)}
+.ges-presence-heading{max-width:780px;margin:0 auto 32px;text-align:center}
+.ges-presence-heading .eyebrow{display:inline-flex;align-items:center;gap:11px;margin:0 0 9px;color:var(--teal,#159a9c);font-size:.72rem;font-weight:850;letter-spacing:.14em}
+.ges-presence-heading .eyebrow:before,.ges-presence-heading .eyebrow:after{content:"";width:28px;height:1px;background:var(--gold,#f2b84b)}
+.ges-presence-heading h2{margin:0 0 10px;color:var(--deep-blue,#123b5d);font-size:clamp(1.65rem,3vw,2.25rem);line-height:1.2}
+.ges-presence-heading .lead{max-width:680px;margin:0 auto;color:var(--muted,#596875);line-height:1.8}
+.ges-presence-section .ges-location-grid{max-width:1120px;margin:0 auto;gap:24px}
+.ges-presence-section .ges-location-card{position:relative;padding:28px;border-color:rgba(18,59,93,.1);border-radius:20px;box-shadow:0 14px 34px rgba(18,59,93,.07)}
+.ges-location-card-heading{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.ges-location-card-heading .eyebrow{margin:0 0 4px}
+.ges-location-card-heading h3{margin:0}
+.ges-location-icon{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:13px;background:rgba(21,154,156,.1);border:1px solid rgba(21,154,156,.2);color:var(--deep-blue,#123b5d);font-size:.78rem;font-weight:900}
+.ges-presence-section .ges-province-list li{position:relative;border:1px solid rgba(21,154,156,.13);border-radius:11px;background:linear-gradient(135deg,#f4f9f9,#edf5f5);padding:12px 13px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.ges-presence-section .ges-province-list li:hover{transform:translateY(-2px);border-color:rgba(21,154,156,.4);box-shadow:0 7px 16px rgba(18,59,93,.07)}
+.ges-presence-section .ges-office-details{margin-top:24px;padding:20px;border:1px solid rgba(242,184,75,.28);border-radius:15px;background:linear-gradient(135deg,rgba(242,184,75,.09),rgba(21,154,156,.045))}
+.ges-presence-section .ges-office-mark{border-radius:14px;background:#fff;box-shadow:0 5px 14px rgba(18,59,93,.07)}
+.ges-presence-section .ges-live-map .ges-map-frame{min-height:350px;border-radius:15px;box-shadow:inset 0 0 0 1px rgba(18,59,93,.04)}
+.ges-presence-section .ges-live-map .ges-map-frame iframe{min-height:350px}
+html[dir="rtl"] .ges-presence-heading,body.rtl .ges-presence-heading{text-align:center}
+html[dir="rtl"] .ges-location-card-heading,body.rtl .ges-location-card-heading{direction:rtl}
+@media(max-width:760px){.ges-presence-heading{text-align:start;margin:0 0 23px}.ges-presence-heading .eyebrow:after{display:none}.ges-presence-heading .lead{margin:0}.ges-presence-section .ges-location-grid{gap:16px}.ges-presence-section .ges-location-card{padding:21px}.ges-presence-section .ges-live-map .ges-map-frame,.ges-presence-section .ges-live-map .ges-map-frame iframe{min-height:290px}.ges-presence-section .ges-office-details{padding:16px;gap:13px}}
+@media(prefers-reduced-motion:reduce){.ges-presence-section .ges-province-list li{transition:none}.ges-presence-section .ges-province-list li:hover{transform:none}}
+
+/* About Us internal section panel */
+.about-section-panel{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(18,59,93,.1);box-shadow:0 6px 20px rgba(18,59,93,.045)}
+.about-section-panel-inner{display:flex;align-items:center;gap:20px;padding-top:13px;padding-bottom:13px}
+.about-section-panel-label{flex:0 0 auto;color:var(--teal,#159a9c);font-size:.68rem;font-weight:900;letter-spacing:.12em;white-space:nowrap}
+.about-section-links{display:flex;align-items:center;gap:7px;overflow-x:auto;scrollbar-width:thin;padding:2px 0;white-space:nowrap}
+.about-section-links a{display:inline-flex;align-items:center;min-height:34px;padding:7px 11px;border-radius:999px;color:var(--deep-blue,#123b5d);font-size:.78rem;font-weight:700;text-decoration:none;transition:background .2s ease,color .2s ease,transform .2s ease}
+.about-section-links a:hover,.about-section-links a:focus-visible{background:var(--deep-blue,#123b5d);color:#fff;transform:translateY(-1px);outline:none}
+.ges-founding-section{background:#fff;scroll-margin-top:90px}
+.ges-founding-section .ges-history-leadership{margin-bottom:0}
+#who-we-are,#mission,#story,#founding-leadership,#whatWeDoHome,#how-we-work,#our-presence,#values{scroll-margin-top:90px}
+@media(max-width:760px){.about-section-panel-inner{display:block;padding-top:10px;padding-bottom:9px}.about-section-panel-label{display:block;margin:0 0 5px;font-size:.62rem}.about-section-links{gap:4px;margin-inline:-4px}.about-section-links a{font-size:.73rem;padding:7px 9px;min-height:32px}.ges-founding-section{padding-top:42px;padding-bottom:42px}}
+@media(prefers-reduced-motion:reduce){.about-section-links a{transition:none}}
+html[dir="rtl"] .about-section-panel-inner,body.rtl .about-section-panel-inner{direction:rtl}
+html[dir="rtl"] .about-section-panel-label,body.rtl .about-section-panel-label{letter-spacing:0}
