@@ -1,0 +1,54 @@
+/* GES icon reference alignment — one consistent outline system across all Get Involved surfaces. */
+:root {
+  --ges-involved-icon-frame: #fff4df;
+  --ges-involved-icon-border: #e5c98d;
+  --ges-involved-icon-ink: #123b5d;
+}
+header.header #nav .get-involved-menu-icon,
+body.home-page #get-involved .involved-grid-three .involved-icon,
+.gi-page .gi-path-card .gi-card-visual {
+  box-sizing: border-box !important;
+  display: grid !important;
+  place-items: center !important;
+  background: var(--ges-involved-icon-frame) !important;
+  border: 1.5px solid var(--ges-involved-icon-border) !important;
+  color: var(--ges-involved-icon-ink) !important;
+}
+header.header #nav .get-involved-menu-icon svg,
+body.home-page #get-involved .involved-grid-three .involved-icon svg,
+.gi-page .gi-path-card .gi-card-visual svg {
+  display: block !important;
+  flex: 0 0 auto !important;
+  width: 23px !important;
+  height: 23px !important;
+  max-width: none !important;
+  max-height: none !important;
+  overflow: visible !important;
+  fill: none !important;
+  stroke: var(--ges-involved-icon-ink) !important;
+  stroke-width: 1.85px !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+  vector-effect: none !important;
+}
+header.header #nav .get-involved-menu-icon { width: 40px !important; height: 40px !important; min-width: 40px !important; border-radius: 11px !important; }
+header.header #nav .get-involved-menu-grid > .get-involved-menu-card { grid-template-columns: 40px minmax(0,1fr) 13px !important; }
+body.home-page #get-involved .involved-grid-three .involved-icon { width: 58px !important; height: 58px !important; min-width: 58px !important; flex: 0 0 58px !important; border-radius: 15px !important; }
+body.home-page #get-involved .involved-grid-three .involved-icon svg { width: 34px !important; height: 34px !important; }
+.gi-page .gi-path-card .gi-card-visual { width: 68px !important; height: 68px !important; border-radius: 17px !important; }
+.gi-page .gi-path-card .gi-card-visual svg { width: 40px !important; height: 40px !important; }
+/* Every icon chip keeps the same fill, border and ink, including alternating cards. */
+body.home-page #get-involved .involved-grid-three .involved-card:nth-child(2n) .involved-icon,
+body.home-page #get-involved .involved-grid-three .involved-card:nth-child(2n) .involved-icon:hover {
+  background: var(--ges-involved-icon-frame) !important;
+  border: 1.5px solid var(--ges-involved-icon-border) !important;
+  color: var(--ges-involved-icon-ink) !important;
+}
+@media (max-width: 1100px) {
+  header.header #nav .get-involved-menu-icon { width: 38px !important; height: 38px !important; min-width: 38px !important; }
+  header.header #nav .get-involved-menu-grid > .get-involved-menu-card { grid-template-columns: 38px minmax(0,1fr) 13px !important; }
+}
+@media (max-width: 760px) {
+  header.header #nav .get-involved-menu-icon { width: 38px !important; height: 38px !important; min-width: 38px !important; border-radius: 10px !important; }
+  header.header #nav .get-involved-menu-grid > .get-involved-menu-card { grid-template-columns: 38px minmax(0,1fr) 13px !important; }
+}

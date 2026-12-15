@@ -1,0 +1,97 @@
+/* GES StudySpace — long-form launch page */
+.studyspace-page{background:#f5f7f7;color:#17202a}
+.studyspace-main{overflow:visible}
+.studyspace-hero{position:relative;isolation:isolate;min-height:690px;padding:112px 0 78px;display:flex;align-items:flex-start;overflow:hidden;background:radial-gradient(ellipse at 12% 10%,rgba(21,154,156,.22),transparent 34%),radial-gradient(ellipse at 88% 86%,rgba(242,184,75,.17),transparent 32%),linear-gradient(128deg,#0d263b 0%,#123b5d 56%,#0e344c 100%);color:#fff}
+.studyspace-hero:before,.studyspace-hero:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(255,255,255,.09);border-radius:50%;pointer-events:none}
+.studyspace-hero:before{width:580px;height:580px;right:-190px;top:-245px;box-shadow:0 0 0 42px rgba(255,255,255,.018),0 0 0 84px rgba(255,255,255,.014)}
+.studyspace-hero:after{width:410px;height:410px;left:-225px;bottom:-245px;box-shadow:0 0 0 38px rgba(255,255,255,.018),0 0 0 76px rgba(255,255,255,.012)}
+.studyspace-wrap{position:relative;z-index:1}
+.studyspace-breadcrumb{display:flex;justify-content:center;gap:10px;align-items:center;margin:0 auto 24px;color:rgba(255,255,255,.72);font-size:12px;font-weight:600}
+.studyspace-breadcrumb a{color:#f2b84b;text-decoration:none}
+.studyspace-breadcrumb a:hover{text-decoration:underline}
+.studyspace-content{width:min(100%,850px);margin:0 auto;text-align:center;padding:8px 25px 18px;position:relative;z-index:1}
+.studyspace-emblem{position:relative;z-index:2;width:100px;height:100px;margin:16px auto 26px;border:1px solid rgba(242,184,75,.72);border-radius:28px;display:grid;place-items:center;background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.055));box-shadow:0 18px 48px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.18);transform:rotate(-4deg);overflow:visible}
+.studyspace-emblem svg{display:block;width:60px;height:60px;fill:none;stroke:#f2b84b;stroke-width:2.25;stroke-linecap:round;stroke-linejoin:round;transform:rotate(4deg);overflow:visible}
+.studyspace-eyebrow{margin:0 0 14px;color:#8bd5d3;font-size:11px;letter-spacing:2.5px;font-weight:800}
+.studyspace-content h1{margin:0;color:#fff;font-family:Manrope,'DM Sans',sans-serif;font-size:clamp(42px,7vw,76px);line-height:1.12;letter-spacing:-2.5px;font-weight:800}
+.studyspace-content h1 span{color:#f2b84b}
+.studyspace-status{width:max-content;max-width:100%;min-height:46px;display:flex;align-items:center;justify-content:center;gap:10px;margin:26px auto 25px;padding:12px 21px;border:1px solid rgba(139,213,211,.46);border-radius:999px;background:rgba(21,154,156,.16);color:#c5f2ef;font-size:11px;font-weight:800;line-height:1.6;letter-spacing:1.8px;overflow:visible}
+.studyspace-status-dot{display:block;flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:#f2b84b;box-shadow:0 0 0 5px rgba(242,184,75,.15);animation:studyspace-status-pulse 1.8s ease-in-out infinite;transform-origin:center}
+.studyspace-lead{max-width:720px;margin:0 auto 11px;color:#fff;font-size:clamp(18px,2.2vw,23px);line-height:1.55;font-weight:700}
+.studyspace-description{max-width:650px;margin:0 auto;color:rgba(235,244,248,.82);font-size:15px;line-height:1.85}
+.studyspace-rule{display:flex;align-items:center;justify-content:center;gap:12px;width:210px;min-height:18px;margin:30px auto 15px;overflow:visible}
+.studyspace-rule span{display:block;height:2px;flex:1;background:linear-gradient(90deg,rgba(242,184,75,.15),rgba(242,184,75,.9))}
+.studyspace-rule span:last-child{transform:scaleX(-1)}
+.studyspace-rule i{display:block;flex:0 0 9px;width:9px;height:9px;border-radius:50%;background:#f2b84b;box-shadow:0 0 0 6px rgba(242,184,75,.16)}
+.studyspace-tagline{margin:0;color:#f2b84b;font-size:13px;font-weight:800;letter-spacing:2.1px}
+.studyspace-intro-section{position:relative;padding:82px 0 86px;background:#f5f7f7;text-align:center}
+.studyspace-section-wrap{max-width:850px}
+.studyspace-section-kicker{margin:0 0 14px;color:#159a9c;font-size:11px;font-weight:800;letter-spacing:2.5px}
+.studyspace-intro-section h2{margin:0 auto 18px;color:#123b5d;font-family:Manrope,'DM Sans',sans-serif;font-size:clamp(30px,4.4vw,46px);line-height:1.18;letter-spacing:-1.2px;font-weight:800}
+.studyspace-section-copy{max-width:760px;margin:0 auto;color:#5d6c78;font-size:17px;line-height:1.85}
+@keyframes studyspace-status-pulse{0%,100%{box-shadow:0 0 0 4px rgba(242,184,75,.14);opacity:1;transform:scale(1)}50%{box-shadow:0 0 0 9px rgba(242,184,75,0);opacity:.8;transform:scale(1.13)}}
+@media(max-width:760px){
+ .studyspace-hero{min-height:0;padding:88px 0 66px}
+ .studyspace-breadcrumb{margin-bottom:24px;font-size:11px}
+ .studyspace-content{padding:8px 5px 14px}
+ .studyspace-emblem{width:84px;height:84px;border-radius:24px;margin:12px auto 22px}
+ .studyspace-emblem svg{width:51px;height:51px}
+ .studyspace-content h1{letter-spacing:-1.7px}
+ .studyspace-status{margin:22px auto 21px;padding:11px 17px}
+ .studyspace-lead{font-size:18px}
+ .studyspace-description{font-size:14px;padding:0 5px}
+ .studyspace-rule{margin:25px auto 14px}
+ .studyspace-intro-section{padding:60px 0 64px}
+ .studyspace-section-copy{font-size:15px;padding:0 12px}
+}
+@media(prefers-reduced-motion:reduce){.studyspace-status-dot{animation:none}}
+
+/* Final refinements: fully visible emblem and a quiet gold footer divider. */
+.studyspace-hero{padding-top:124px!important;overflow:visible!important}
+.studyspace-content{padding-top:14px!important}
+.studyspace-emblem{margin-top:14px!important;flex-shrink:0}
+.studyspace-footer-divider{display:flex;align-items:center;justify-content:center;gap:12px;width:min(220px,55%);height:30px;margin:0 auto;background:#f5f7f7}
+.studyspace-footer-divider span{height:2px;flex:1;background:linear-gradient(90deg,rgba(242,184,75,.12),rgba(242,184,75,.9))}
+.studyspace-footer-divider span:last-child{transform:scaleX(-1)}
+.studyspace-footer-divider i{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#f2b84b;box-shadow:0 0 0 5px rgba(242,184,75,.14)}
+@media(max-width:760px){.studyspace-hero{padding-top:96px!important}.studyspace-content{padding-top:12px!important}}
+
+
+/* GES StudySpace — simplified launch page and dedicated announcement signup. */
+.studyspace-hero{min-height:590px;padding:132px 0 100px!important;align-items:center!important}
+.studyspace-content{width:min(100%,820px);padding:12px 24px 20px!important}
+.studyspace-content h1{margin-bottom:0}
+.studyspace-status{margin:25px auto 28px}
+.studyspace-lead{margin:0 auto 12px}
+.studyspace-description{max-width:700px}
+.studyspace-updates-section{position:relative;padding:64px 0 72px;background:#f5f7f7}
+.studyspace-updates-wrap{max-width:940px}
+.studyspace-updates-card{position:relative;overflow:hidden;padding:42px 44px 38px;border:1px solid #dce7e8;border-radius:22px;background:linear-gradient(135deg,#fff 0%,#f8fbfb 60%,#edf7f6 100%);box-shadow:0 16px 42px rgba(18,59,93,.08);text-align:center}
+.studyspace-updates-card:before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:linear-gradient(90deg,#159a9c,#f2b84b,#159a9c)}
+.studyspace-updates-kicker{margin:0 0 12px;color:#159a9c;font-size:11px;font-weight:850;letter-spacing:2.2px}
+.studyspace-updates-card h2{margin:0 0 12px;color:#123b5d;font-family:Manrope,'DM Sans',sans-serif;font-size:clamp(28px,4vw,39px);line-height:1.18;letter-spacing:-1px;font-weight:800}
+.studyspace-updates-copy{max-width:670px;margin:0 auto 24px;color:#5d6c78;font-size:16px;line-height:1.8}
+.studyspace-updates-form{max-width:640px;margin:0 auto;text-align:left}
+.studyspace-bot-field{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.studyspace-updates-input-row{display:flex;gap:10px;align-items:stretch}
+.studyspace-updates-input-row input{min-width:0;flex:1;height:50px;padding:0 16px;border:1px solid #cbd9dc;border-radius:11px;background:#fff;color:#17202a;font:inherit;outline:none}
+.studyspace-updates-input-row input:focus{border-color:#159a9c;box-shadow:0 0 0 3px rgba(21,154,156,.14)}
+.studyspace-updates-input-row .btn{min-width:132px;border:0;border-radius:11px;cursor:pointer}
+.studyspace-updates-consent{display:flex;align-items:center;gap:6px;margin:14px 0 7px;color:#5d6c78;font-size:12px;line-height:1.5}
+.studyspace-updates-consent input{accent-color:#159a9c}
+.studyspace-updates-consent a{color:#123b5d;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.studyspace-updates-note{display:block;color:#7a8790;font-size:11px;line-height:1.5}
+@media(max-width:760px){
+ .studyspace-hero{min-height:0;padding:104px 0 78px!important}
+ .studyspace-content{padding:10px 12px 12px!important}
+ .studyspace-content h1{font-size:clamp(38px,10vw,58px);letter-spacing:-1.8px}
+ .studyspace-status{margin:22px auto 24px}
+ .studyspace-lead{font-size:18px}
+ .studyspace-description{font-size:14px}
+ .studyspace-updates-section{padding:42px 0 50px}
+ .studyspace-updates-card{padding:34px 20px 28px;border-radius:18px}
+ .studyspace-updates-copy{font-size:14px}
+ .studyspace-updates-input-row{flex-direction:column}
+ .studyspace-updates-input-row .btn{width:100%;min-height:48px}
+}
+@media(prefers-reduced-motion:reduce){.studyspace-status-dot{animation:none}}

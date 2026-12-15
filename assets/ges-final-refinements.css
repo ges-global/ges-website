@@ -1,0 +1,260 @@
+/* GES final refinements — 11 December 2026 */
+/* 1/13: Navigation panel and submenu icons are intentionally removed sitewide. */
+.header #nav .nav-item-icon,.header #nav .get-involved-menu-arrow{display:none!important}
+.header #nav a,.header #nav .drop>button{gap:0!important}
+.header #nav .drop-menu a{display:flex;align-items:center;justify-content:space-between}
+
+/* 4: Flag-only language selector, sized and shaped to match the Join GES button. */
+.header .language-trigger{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:72px!important;min-width:72px!important;height:32px!important;min-height:32px!important;padding:0 14px!important;gap:0!important;border:0!important;border-radius:5px!important;background:var(--teal,#159a9c)!important;color:#fff!important;box-shadow:none!important}
+.header .language-trigger:hover,.header .language-trigger[aria-expanded="true"]{background:#107e80!important}
+.language-current-flag{display:flex;align-items:center;justify-content:center;width:24px;height:18px;line-height:1;font-size:18px}
+.language-current-flag img{display:block;width:23px;height:16px;object-fit:cover;border-radius:2px;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.header .nav-actions>.btn.btn-small{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:72px!important;min-width:72px!important;min-height:32px!important;padding:9px 8px!important;border-radius:5px!important}
+@media(max-width:760px){.header .language-trigger{width:62px!important;min-width:62px!important;height:32px!important;padding:0!important}.header .nav-actions>.btn.btn-small{width:62px!important;min-width:62px!important;padding:9px 6px!important}.language-current-flag img{width:22px;height:15px}}
+
+/* 6: Fixed founding-to-current copyright range. */
+.ges-footer-bottom #footerCopyright{white-space:normal}
+
+/* 8/9: Email and organization-profile symbols share the same clear visual size. */
+.ges-footer-email>span:first-child,.ges-profile-link>span:first-child{display:inline-grid;place-items:center;flex:0 0 22px;width:22px;height:22px;font-size:19px;line-height:1}
+
+/* 10: Homepage Get Involved cards are text-led; remove decorative picture glyphs. */
+.get-involved-home .involved-icon{display:none!important}
+.get-involved-home .involved-grid-nine .involved-card{padding-top:24px!important}
+
+/* 14/15: Three-line organizational summary and a visible, restrained gold identity dot. */
+#homeHero .hero-text{max-width:760px;line-height:1.75;white-space:pre-line}
+#homeHero #heroEyebrow:before{content:"";display:inline-block;flex:0 0 8px;width:8px;height:8px;margin-right:2px;border-radius:50%;background:#f2b84b;box-shadow:0 0 0 0 rgba(242,184,75,.5);animation:ges-identity-dot-pulse 1.9s ease-out infinite}
+@keyframes ges-identity-dot-pulse{0%{box-shadow:0 0 0 0 rgba(242,184,75,.55);transform:scale(.92)}55%{box-shadow:0 0 0 7px rgba(242,184,75,0);transform:scale(1.08)}100%{box-shadow:0 0 0 0 rgba(242,184,75,0);transform:scale(.92)}}
+
+/* 16/17: A modest size increase and legible rhythm for the purpose statement. */
+#homeHero~.purpose-section .purpose-heading h2{font-size:clamp(34px,4.15vw,50px)!important}
+#homeHero~.purpose-section .purpose-copy>p:not(.purpose-closing){margin:0 0 11px!important}
+#homeHero~.purpose-section #purposeBody3,#homeHero~.purpose-section #purposeBody4{max-width:620px;color:#33495a;font-size:clamp(14px,1.15vw,16px);line-height:1.8;margin:12px 0 0}
+
+/* 18: Medium-speed motion for the What We Do pictograms. */
+#whatWeDoHome .work-icon svg{transform-origin:50% 50%;animation:ges-work-icon-motion 1.75s ease-in-out infinite}
+#whatWeDoHome .work-card:nth-child(2n) .work-icon svg{animation-delay:.22s}
+#whatWeDoHome .work-card:nth-child(3n) .work-icon svg{animation-delay:.44s}
+@keyframes ges-work-icon-motion{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-4px) rotate(-3deg)}}
+
+/* 19: Keep each homepage program category visually distinct from its one program title. */
+.home-program-card .home-program-card-body>.tag{display:inline-flex;align-items:center;margin-bottom:10px;padding:6px 10px;border-radius:999px;background:#eaf5f3;color:#127f80;font-size:10px;font-weight:850;letter-spacing:.045em}
+.home-program-card .home-program-card-body h3{margin:0 0 8px;color:#123b5d;font-size:19px;line-height:1.35}
+
+/* 20: Refined Why Choose GES list presentation. */
+.why-benefits{gap:13px!important}
+.why-benefits li{padding-left:36px!important;font-size:13.5px!important;line-height:1.62!important}
+.why-benefits li:before{background:#eaf5f2!important;color:#118887!important}
+
+@media(prefers-reduced-motion:reduce){#homeHero #heroEyebrow:before,#whatWeDoHome .work-icon svg{animation:none!important}}
+
+
+/* 2026-12-11 follow-up: simplified Get Involved pathway introductions and rounded header controls. */
+.header .nav-actions{gap:12px!important;align-items:center!important}
+.header .nav-actions>.btn.btn-small{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:auto!important;min-width:104px!important;height:40px!important;min-height:40px!important;
+  padding:0 21px!important;border:1px solid #159a9c!important;border-radius:999px!important;
+  background:#159a9c!important;color:#fff!important;font-size:13px!important;font-weight:800!important;
+  line-height:1!important;white-space:nowrap!important;box-shadow:none!important;
+}
+.header .nav-actions>.btn.btn-small:hover{background:#117f82!important;border-color:#117f82!important;transform:translateY(-1px)!important}
+.header .language-control{display:flex!important;align-items:center!important;background:transparent!important;border:0!important;padding:0!important}
+.header .language-trigger{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:52px!important;min-width:52px!important;height:40px!important;min-height:40px!important;
+  padding:0!important;gap:0!important;border:1px solid rgba(18,59,93,.25)!important;
+  border-radius:999px!important;background:transparent!important;color:#123b5d!important;
+  box-shadow:none!important;
+}
+.header .language-trigger:hover,.header .language-trigger[aria-expanded="true"]{
+  background:transparent!important;border-color:#159a9c!important;color:#159a9c!important;
+}
+.header .language-current-flag{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:24px!important;height:24px!important;margin:0!important;padding:0!important;
+  border:0!important;border-radius:0!important;background:transparent!important;
+  color:inherit!important;font-size:19px!important;line-height:1!important;
+}
+@media(max-width:900px){
+  .header .nav-actions>.btn.btn-small{min-width:96px!important;padding:0 17px!important}
+  .header .language-trigger{width:48px!important;min-width:48px!important}
+}
+@media(max-width:760px){
+  .header .nav-actions{gap:7px!important}
+  .header .nav-actions>.btn.btn-small{width:auto!important;min-width:88px!important;height:38px!important;min-height:38px!important;padding:0 13px!important;font-size:12px!important}
+  .header .language-trigger{width:46px!important;min-width:46px!important;height:38px!important;min-height:38px!important;padding:0!important}
+  .header .language-current-flag{width:22px!important;height:22px!important;font-size:18px!important}
+}
+@media(max-width:420px){
+  .header .nav-actions{gap:6px!important}
+  .header .nav-actions>.btn.btn-small{min-width:82px!important;padding:0 10px!important}
+  .header .language-trigger{width:44px!important;min-width:44px!important}
+}
+
+/* All six Get Involved application pages use one clean, text-led hero layout. */
+.gid-page .gid-hero{padding:44px 0 46px!important}
+.gid-page .gid-hero-grid{display:block!important;grid-template-columns:minmax(0,1fr)!important;max-width:100%!important}
+.gid-page .gid-hero-grid>div:first-child{width:100%!important;max-width:860px!important;margin:0!important;justify-self:start!important;text-align:left!important}
+.gid-page .gid-crumb{margin:0 0 22px!important;font-size:13px!important;line-height:1.6!important}
+.gid-page .gid-hero h1{max-width:860px!important;margin:0!important;font-size:clamp(40px,4.4vw,52px)!important;line-height:1.12!important;letter-spacing:-.035em!important}
+.gid-page .gid-hero-copy{max-width:860px!important;margin:17px 0 0!important;font-size:16px!important;line-height:1.8!important}
+.gid-page .gid-hero .gid-eyebrow,
+.gid-page .gid-hero .gid-hero-actions,
+.gid-page .gid-hero .gid-visual{display:none!important}
+@media(max-width:700px){
+  .gid-page .gid-hero{padding:31px 0 35px!important}
+  .gid-page .gid-hero-grid>div:first-child{max-width:100%!important}
+  .gid-page .gid-crumb{margin-bottom:17px!important;font-size:12px!important}
+  .gid-page .gid-hero h1{font-size:clamp(34px,8.5vw,42px)!important;line-height:1.14!important}
+  .gid-page .gid-hero-copy{margin-top:13px!important;font-size:14px!important;line-height:1.75!important}
+}
+
+.header .language-current-flag svg{display:block!important;width:22px!important;height:22px!important;fill:none!important;stroke:currentColor!important;stroke-width:1.65!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+
+
+/* 2026-12-11: Keep all Get Involved pathway introductions left-aligned. */
+.gid-page .gid-hero-grid,
+.gid-page .gid-hero-grid>div:first-child,
+.gid-page .gid-crumb,
+.gid-page .gid-hero h1,
+.gid-page .gid-hero-copy{ text-align:left!important; }
+.gid-page .gid-hero-grid>div:first-child{ margin-left:0!important; margin-right:auto!important; }
+
+
+/* 2026-12-11 follow-up: final homepage and header refinements. */
+.header .language-trigger{
+  width:58px!important;min-width:58px!important;height:40px!important;min-height:40px!important;
+  padding:0!important;gap:0!important;border:1px solid rgba(18,59,93,.28)!important;
+  border-radius:999px!important;background:transparent!important;color:#123b5d!important;
+  box-shadow:none!important;
+}
+.header .language-trigger:hover,.header .language-trigger[aria-expanded="true"]{
+  background:transparent!important;border-color:#159a9c!important;color:#159a9c!important;
+}
+.header .language-current-flag{width:25px!important;height:25px!important;font-size:20px!important;background:transparent!important}
+.header .language-current-flag svg{width:24px!important;height:24px!important;fill:none!important;stroke:currentColor!important;stroke-width:1.7!important}
+@media(max-width:900px){
+  .header .language-trigger{width:56px!important;min-width:56px!important}
+}
+@media(max-width:760px){
+  .header .nav-actions>.btn.btn-small{display:none!important}
+  .header .language-trigger{width:54px!important;min-width:54px!important;height:38px!important;min-height:38px!important}
+  .header .language-current-flag{width:24px!important;height:24px!important;font-size:20px!important}
+  .header .language-current-flag svg{width:23px!important;height:23px!important}
+}
+@media(max-width:420px){
+  .header .language-trigger{width:52px!important;min-width:52px!important}
+}
+
+/* 1: Keep the single organizational sentence balanced in exactly four desktop lines. */
+#homeHero .hero-text{max-width:790px!important;white-space:pre-line!important;text-wrap:balance!important}
+@media(max-width:760px){
+  #homeHero .hero-text{white-space:normal!important;text-wrap:pretty!important}
+}
+
+/* 5-7: Small title increase, a slightly shorter purpose panel, and clear mobile separation. */
+.home-page .purpose-heading h2{font-size:clamp(35px,4.25vw,52px)!important}
+@media(min-width:761px){
+  body.home-page main>section.purpose-section{
+    min-height:465px!important;height:auto!important;padding:54px 0!important;
+  }
+}
+@media(max-width:760px){
+  body.home-page main>section.purpose-section{
+    min-height:0!important;height:auto!important;padding:44px 0 48px!important;
+    margin-bottom:18px!important;
+  }
+  body.home-page main>section.purpose-section>.wrap.purpose-layout{
+    padding:26px 9px!important;gap:18px!important;
+  }
+  body.home-page .purpose-heading h2{font-size:clamp(33px,8.6vw,41px)!important}
+}
+
+
+/* 2026-12-11 fifth follow-up: homepage mobile hero, impact tiles, stats and partner status. */
+@media(max-width:760px){
+  #homeHero.hero{
+    min-height:0!important;height:auto!important;overflow:visible!important;
+    align-items:stretch!important;
+  }
+  #homeHero .hero-content{
+    width:calc(100% - 34px)!important;max-width:560px!important;
+    margin:0 auto!important;padding:56px 0 48px!important;
+    height:auto!important;transform:none!important;box-sizing:border-box!important;
+  }
+  #homeHero .hero-buttons{
+    display:grid!important;grid-template-columns:minmax(0,1fr)!important;
+    width:100%!important;max-width:340px!important;gap:11px!important;
+    margin:20px 0 0!important;align-items:stretch!important;
+  }
+  #homeHero .hero-buttons>a.btn{
+    display:flex!important;box-sizing:border-box!important;width:100%!important;
+    max-width:100%!important;min-width:0!important;min-height:50px!important;
+    height:auto!important;max-height:none!important;flex:initial!important;
+    margin:0!important;padding:13px 18px!important;white-space:normal!important;
+  }
+}
+@media(max-width:360px){
+  #homeHero .hero-content{width:calc(100% - 28px)!important;padding-top:48px!important;padding-bottom:42px!important}
+  #homeHero .hero-buttons{max-width:100%!important}
+}
+
+/* Give the homepage Our Impact indicators a little more breathing room without changing the layout. */
+.home-page #impactStats.metrics-band .impact-metric{
+  min-height:146px!important;padding:6px 6px 10px!important;
+}
+.home-page #impactStats.metrics-band .impact-metric .metric-icon{
+  width:50px!important;height:50px!important;min-width:50px!important;
+  margin-bottom:13px!important;
+}
+.home-page #impactStats.metrics-band .impact-metric .metric-icon svg{width:24px!important;height:24px!important}
+@media(max-width:560px){
+  .home-page #impactStats.metrics-band .impact-metric{min-height:142px!important;padding:4px 5px 8px!important}
+  .home-page #impactStats.metrics-band .impact-metric .metric-icon{width:46px!important;height:46px!important;min-width:46px!important;margin-bottom:11px!important}
+}
+
+/* WHY CHOOSE GES: concise single-line desktop benefits and a four-up desktop / two-up phone metric grid. */
+@media(min-width:901px){
+  #why-ges .why-benefits li{
+    white-space:nowrap!important;font-size:clamp(11px,.92vw,12.5px)!important;
+    letter-spacing:-.12px!important;line-height:1.4!important;
+  }
+  #why-ges #whyMetrics.why-metrics{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}
+}
+#why-ges #whyMetrics .why-metric{min-width:0!important;padding:11px 7px!important;min-height:74px!important}
+#why-ges #whyMetrics .why-metric strong{font-size:clamp(18px,1.8vw,23px)!important;white-space:nowrap!important}
+#why-ges #whyMetrics .why-metric span{font-size:10px!important;line-height:1.3!important}
+#why-ges #whyMetrics .why-metric small{display:none!important}
+@media(max-width:900px){
+  #why-ges #whyMetrics.why-metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+}
+@media(max-width:560px){
+  #why-ges #whyMetrics .why-metric{min-height:74px!important;padding:10px 8px!important}
+  #why-ges #whyMetrics .why-metric strong{font-size:22px!important}
+  #why-ges #whyMetrics .why-metric span{font-size:11px!important}
+}
+
+/* OUR PARTNERS: show a single clear Coming Soon state until partner details are ready. */
+.partners-section .partner-category-title,
+.partners-section .partner-marquee{display:none!important}
+.partners-section .partners-coming-soon{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
+  max-width:780px;min-height:132px;margin:26px auto 0;padding:25px 30px;
+  border:1px solid rgba(18,59,93,.10);border-radius:18px;
+  background:linear-gradient(135deg,#fff 0%,#f5f8f8 100%);
+  box-shadow:0 12px 30px rgba(18,59,93,.055);text-align:center;
+}
+.partners-section .partners-coming-soon-label{
+  display:inline-flex;align-items:center;justify-content:center;padding:7px 13px;
+  border-radius:999px;background:rgba(242,184,75,.17);color:#8b6519;
+  font-size:10px;font-weight:850;letter-spacing:1.8px;
+}
+.partners-section .partners-coming-soon p{
+  max-width:620px;margin:0;color:#536575;font-size:14px;line-height:1.7;
+}
+@media(max-width:600px){
+  .partners-section .partners-coming-soon{min-height:118px;margin-top:20px;padding:22px 17px;border-radius:15px}
+  .partners-section .partners-coming-soon p{font-size:13px}
+}

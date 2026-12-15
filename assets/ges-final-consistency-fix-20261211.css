@@ -1,0 +1,207 @@
+/* GES FINAL CONSISTENCY FIX — icon clarity, clickable cards, impact CTA and purpose height. */
+:root {
+  --ges-involved-icon-frame: #fff4df;
+  --ges-involved-icon-border: #e5c98d;
+  --ges-involved-icon-ink: #123b5d;
+}
+
+/* One identical icon-frame colour and outline across the menu, homepage and pathway page. */
+header.header #nav .get-involved-menu-icon,
+body.home-page #get-involved .involved-grid-three .involved-icon,
+.gi-page .gi-path-card .gi-card-visual {
+  box-sizing: border-box !important;
+  display: grid !important;
+  place-items: center !important;
+  background: var(--ges-involved-icon-frame) !important;
+  border: 1.5px solid var(--ges-involved-icon-border) !important;
+  color: var(--ges-involved-icon-ink) !important;
+  box-shadow: 0 4px 12px rgba(18,59,93,.08) !important;
+}
+header.header #nav .get-involved-menu-icon svg,
+body.home-page #get-involved .involved-grid-three .involved-icon svg,
+.gi-page .gi-path-card .gi-card-visual svg {
+  display: block !important;
+  flex: 0 0 auto !important;
+  max-width: none !important;
+  max-height: none !important;
+  fill: none !important;
+  stroke: var(--ges-involved-icon-ink) !important;
+  stroke-width: 2.7 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+  vector-effect: non-scaling-stroke;
+}
+
+/* Bigger volunteer raised-hand, partnership single-hand and ambassador globe+pin symbols. */
+header.header #nav .get-involved-menu-icon { width: 40px !important; height: 40px !important; min-width: 40px !important; border-radius: 11px !important; }
+header.header #nav .get-involved-menu-icon svg { width: 31px !important; height: 31px !important; }
+header.header #nav .get-involved-menu-icon.icon-ambassador svg { width: 36px !important; height: 31px !important; }
+header.header #nav .get-involved-menu-grid > .get-involved-menu-card { grid-template-columns: 40px minmax(0,1fr) 13px !important; }
+body.home-page #get-involved .involved-grid-three .involved-icon { width: 58px !important; height: 58px !important; min-width: 58px !important; flex: 0 0 58px !important; border-radius: 15px !important; }
+body.home-page #get-involved .involved-grid-three .involved-icon svg { width: 41px !important; height: 41px !important; }
+body.home-page #get-involved .involved-grid-three .involved-icon.icon-ambassador svg { width: 49px !important; height: 41px !important; }
+.gi-page .gi-path-card .gi-card-visual { width: 68px !important; height: 68px !important; border-radius: 17px !important; }
+.gi-page .gi-path-card .gi-card-visual svg { width: 45px !important; height: 45px !important; }
+.gi-page .gi-path-card .gi-card-visual.icon-ambassador svg { width: 53px !important; height: 44px !important; }
+
+/* Keep the menu icon sizing consistent on medium and small screens. */
+@media (max-width: 1100px) {
+  header.header #nav .get-involved-menu-icon { width: 38px !important; height: 38px !important; min-width: 38px !important; }
+  header.header #nav .get-involved-menu-icon svg { width: 29px !important; height: 29px !important; }
+  header.header #nav .get-involved-menu-icon.icon-ambassador svg { width: 34px !important; height: 29px !important; }
+  header.header #nav .get-involved-menu-grid > .get-involved-menu-card { grid-template-columns: 38px minmax(0,1fr) 13px !important; }
+}
+@media (max-width: 760px) {
+  header.header #nav .get-involved-menu-icon { width: 38px !important; height: 38px !important; min-width: 38px !important; border-radius: 10px !important; }
+  header.header #nav .get-involved-menu-icon svg { width: 29px !important; height: 29px !important; }
+  header.header #nav .get-involved-menu-icon.icon-ambassador svg { width: 34px !important; height: 29px !important; }
+  header.header #nav .get-involved-menu-grid > .get-involved-menu-card { grid-template-columns: 38px minmax(0,1fr) 13px !important; }
+}
+
+/* Full homepage pathway cards are genuine links: clicking anywhere opens the destination. */
+body.home-page #get-involved .involved-grid-three > a.involved-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  color: #fff !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  -webkit-tap-highlight-color: rgba(21,154,156,.14);
+}
+body.home-page #get-involved .involved-grid-three > a.involved-card:visited { color: #fff !important; }
+body.home-page #get-involved .involved-grid-three > a.involved-card:hover,
+body.home-page #get-involved .involved-grid-three > a.involved-card:focus-visible {
+  color: #fff !important;
+  text-decoration: none !important;
+  background: linear-gradient(145deg,#203240 0%,#192b37 100%) !important;
+  border-color: #159a9c !important;
+  box-shadow: 0 16px 34px rgba(0,0,0,.24) !important;
+  transform: translateY(-3px) !important;
+  outline: none !important;
+}
+body.home-page #get-involved .involved-grid-three > a.involved-card:active {
+  color: #fff !important;
+  background: linear-gradient(145deg,#1a2d3a 0%,#142530 100%) !important;
+  border-color: #f2b84b !important;
+  box-shadow: 0 7px 16px rgba(0,0,0,.18) !important;
+  transform: translateY(0) scale(.995) !important;
+}
+body.home-page #get-involved .involved-grid-three > a.involved-card .involved-action {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  min-height: 24px !important;
+  margin: auto 0 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #f2b84b !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
+  pointer-events: none !important;
+}
+body.home-page #get-involved .involved-grid-three > a.involved-card:hover .involved-action,
+body.home-page #get-involved .involved-grid-three > a.involved-card:focus-visible .involved-action,
+body.home-page #get-involved .involved-grid-three > a.involved-card:active .involved-action {
+  color: #f2b84b !important;
+}
+
+/* Menu items remain readable on hover, focus and press; never flash white. */
+header.header #nav .get-involved-menu-grid > a.get-involved-menu-card,
+header.header #nav .get-involved-menu-grid > a.get-involved-menu-card:visited {
+  color: #123b5d !important;
+  text-decoration: none !important;
+  -webkit-tap-highlight-color: rgba(21,154,156,.12);
+}
+header.header #nav .get-involved-menu-grid > a.get-involved-menu-card:hover,
+header.header #nav .get-involved-menu-grid > a.get-involved-menu-card:focus-visible {
+  color: #123b5d !important;
+  background: #eef8f7 !important;
+  border-color: #8bc9c6 !important;
+  text-decoration: none !important;
+  outline: none !important;
+}
+header.header #nav .get-involved-menu-grid > a.get-involved-menu-card:active {
+  color: #123b5d !important;
+  background: #e2f2f0 !important;
+  border-color: #159a9c !important;
+}
+header.header #nav .get-involved-menu-action,
+header.header #nav .get-involved-menu-grid > a.get-involved-menu-card:hover .get-involved-menu-action,
+header.header #nav .get-involved-menu-grid > a.get-involved-menu-card:active .get-involved-menu-action {
+  color: #087f83 !important;
+}
+
+/* OUR PURPOSE: a very modest height increase, preserving the approved column layout. */
+@media (min-width: 761px) {
+  body.home-page main > section.purpose-section { padding-top: 92px !important; padding-bottom: 80px !important; }
+}
+@media (max-width: 760px) {
+  body.home-page main > section.purpose-section { padding-top: 42px !important; padding-bottom: 42px !important; }
+}
+
+/* OUR IMPACT: label is plain text; only the full-impact CTA is a link, with no fill or outline. */
+.home-page #impactStats.metrics-band #impactEyebrow {
+  display: block !important;
+  color: #159a9c !important;
+  text-decoration: none !important;
+  cursor: default !important;
+  pointer-events: none !important;
+}
+.home-page #impactStats.metrics-band #impactLinkText,
+.home-page #impactStats.metrics-band .impact-heading-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: fit-content !important;
+  min-height: 0 !important;
+  margin: 8px 0 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #f2b84b !important;
+  font-size: 14px !important;
+  font-weight: 750 !important;
+  line-height: 1.4 !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: 1px !important;
+  text-underline-offset: 4px !important;
+  cursor: pointer !important;
+}
+.home-page #impactStats.metrics-band #impactLinkText:hover,
+.home-page #impactStats.metrics-band #impactLinkText:focus-visible,
+.home-page #impactStats.metrics-band .impact-heading-link:hover,
+.home-page #impactStats.metrics-band .impact-heading-link:focus-visible {
+  color: #f7cd78 !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: 1.5px !important;
+  text-underline-offset: 4px !important;
+  background: transparent !important;
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+.home-page #impactStats.metrics-band #impactLinkText:active { color: #e1a52e !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  body.home-page #get-involved .involved-grid-three > a.involved-card,
+  header.header #nav .get-involved-menu-grid > a.get-involved-menu-card { transition: none !important; }
+}
+
+
+/* Explicitly neutralize the legacy alternating icon-chip colour on even homepage cards. */
+body.home-page #get-involved .involved-grid-three .involved-card:nth-child(2n) .involved-icon {
+  background: var(--ges-involved-icon-frame) !important;
+  border: 1.5px solid var(--ges-involved-icon-border) !important;
+  color: var(--ges-involved-icon-ink) !important;
+}
+body.home-page #get-involved .involved-grid-three .involved-card:nth-child(2n) .involved-icon svg {
+  stroke: var(--ges-involved-icon-ink) !important;
+  fill: none !important;
+}

@@ -1,0 +1,80 @@
+/* Single persistent 13-section directory on the About Us page only. */
+.ges-about-directory {
+  position: sticky;
+  top: 76px;
+  z-index: 2500;
+  display: block !important;
+  visibility: visible !important;
+  width: 100%;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  background: rgba(255, 255, 255, .98);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(18, 59, 93, .11);
+  box-shadow: 0 7px 22px rgba(18, 59, 93, .055);
+}
+.ges-about-directory-inner { padding-top: 10px; padding-bottom: 10px; }
+.ges-about-directory-links {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+  align-items: stretch;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+.ges-about-directory-link {
+  display: flex !important;
+  visibility: visible !important;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 38px;
+  height: auto !important;
+  padding: 7px 9px;
+  border: 1px solid rgba(18, 59, 93, .10);
+  border-radius: 9px;
+  background: #f7f9fa;
+  color: #123b5d;
+  font-size: .76rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  opacity: 1 !important;
+  transform: none;
+  transition: background .18s ease, color .18s ease, border-color .18s ease;
+}
+.ges-about-directory-link:hover,
+.ges-about-directory-link:focus-visible,
+.ges-about-directory-link.is-current {
+  color: #fff;
+  background: #123b5d;
+  border-color: #123b5d;
+  outline: none;
+}
+html[dir="rtl"] .ges-about-directory-links,
+body.rtl .ges-about-directory-links { direction: rtl; }
+html[dir="rtl"] .ges-about-directory-link,
+body.rtl .ges-about-directory-link { letter-spacing: 0; }
+#who-we-are, #mission, #story, #founding-leadership, #whatWeDoHome,
+#how-we-work, #our-presence, #values { scroll-margin-top: 190px; }
+@media (max-width: 1050px) {
+  .ges-about-directory-links { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .ges-about-directory { top: 70px; }
+  .ges-about-directory-inner { padding-top: 8px; padding-bottom: 8px; }
+  .ges-about-directory-links { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; }
+  .ges-about-directory-link { min-height: 38px; padding: 7px 5px; border-radius: 8px; font-size: .7rem; }
+  #who-we-are, #mission, #story, #founding-leadership, #whatWeDoHome,
+  #how-we-work, #our-presence, #values { scroll-margin-top: 250px; }
+}
+@media (max-width: 390px) {
+  .ges-about-directory-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) { .ges-about-directory-link { transition: none; } }

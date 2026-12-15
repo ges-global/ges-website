@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">Afghanistan and surrounding region</title><desc id="desc">Illustrated map highlighting Afghanistan within its surrounding region.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf5f4"/><stop offset="1" stop-color="#e4edf2"/></linearGradient><linearGradient id="af" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b6680"/><stop offset="1" stop-color="#123b5d"/></linearGradient><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9eb7bd" opacity=".35"/></pattern></defs>
+<rect width="900" height="560" rx="26" fill="url(#bg)"/><rect width="900" height="560" rx="26" fill="url(#dots)"/>
+<!-- surrounding country silhouettes, intentionally subdued -->
+<path d="M0 0H245L260 68 220 112 190 174 130 205 95 276 0 300Z" fill="#d5e2e4" stroke="#a8bdc2" stroke-width="2"/><path d="M245 0H900V120L830 150 760 138 700 180 640 160 590 190 530 170 480 205 420 180 365 205 310 160 260 68Z" fill="#dce8e8" stroke="#a8bdc2" stroke-width="2"/><path d="M0 300L95 276 130 205 190 174 220 112 260 68 310 160 365 205 420 180 480 205 530 170 590 190 640 160 700 180 760 138 830 150 900 120V560H0Z" fill="#e6eeee" opacity=".42"/>
+<path d="M0 300L95 276 130 205 190 174 220 112 260 68 310 160 365 205 420 180 480 205 530 170 590 190 640 160 700 180 760 138 830 150 900 120" fill="none" stroke="#a8bdc2" stroke-width="2" stroke-dasharray="7 7"/>
+<!-- Afghanistan silhouette -->
+<path d="M286 174L330 155 365 174 405 163 438 185 478 177 508 201 550 195 574 222 615 230 632 258 615 284 626 312 599 336 582 369 548 382 527 416 491 408 467 434 432 418 401 440 372 418 340 426 323 398 289 394 270 363 244 347 254 318 234 295 250 267 239 237 265 218Z" fill="url(#af)" stroke="#0d304c" stroke-width="4" stroke-linejoin="round"/>
+<path d="M286 174L330 155 365 174 405 163 438 185 478 177 508 201 550 195 574 222 615 230 632 258 615 284 626 312 599 336 582 369 548 382 527 416 491 408 467 434 432 418 401 440 372 418 340 426 323 398 289 394 270 363 244 347 254 318 234 295 250 267 239 237 265 218Z" fill="none" stroke="#f2b84b" stroke-width="2.5" stroke-linejoin="round"/>
+<g fill="#78939a" font-family="Arial,sans-serif" font-size="19" font-weight="700" opacity=".8"><text x="78" y="135">IRAN</text><text x="415" y="80">TURKMENISTAN</text><text x="690" y="210">TAJIKISTAN</text><text x="745" y="350">CHINA</text><text x="80" y="440">PAKISTAN</text><text x="450" y="500">SOUTH ASIA</text></g>
+<text x="420" y="300" fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="800" letter-spacing="5">AFGHANISTAN</text>
+<g fill="none" stroke="#fff" stroke-width="2" opacity=".65"><path d="M290 240L350 260 400 230 460 250 520 235 580 270"/><path d="M270 320L330 340 390 310 450 345 520 320 600 340"/></g>
+</svg>
