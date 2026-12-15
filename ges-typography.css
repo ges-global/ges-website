@@ -1,0 +1,215 @@
+/*
+  GES Global Typography System
+  Applies one consistent, accessible type scale across every GES page.
+  This file intentionally loads after page-specific styling so legacy page
+  rules cannot leave headings, paragraphs, labels, or controls at tiny sizes.
+  Existing font families, colors, layouts, and component styling are preserved.
+*/
+:root {
+  --ges-type-h1: 36px;
+  --ges-type-h2: 28px;
+  --ges-type-h3: 21px;
+  --ges-type-h4: 18px;
+  --ges-type-h5: 16px;
+  --ges-type-body: 16px;
+  --ges-type-small: 14px;
+  --ges-type-button: 15px;
+}
+
+/* Restrained, consistent reading scale inspired by ANAFAE's clear text sizing.
+   The same values apply to LTR and RTL languages; direction changes alignment,
+   not font size. The two-ID selector outranks legacy page-specific overrides. */
+html body {
+  font-size: var(--ges-type-body) !important;
+  line-height: 1.7 !important;
+}
+html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, p),
+html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, li),
+html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, dd),
+html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, blockquote) {
+  font-size: var(--ges-type-body) !important;
+  line-height: 1.7 !important;
+}
+
+/* Headings: the high-specificity :is() keeps older page-level overrides from
+   silently shrinking a heading after this shared system is loaded. */
+html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, h1) {
+  font-size: var(--ges-type-h1) !important;
+  line-height: 1.16 !important;
+  text-wrap: balance;
+}
+html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, h2) {
+  font-size: var(--ges-type-h2) !important;
+  line-height: 1.22 !important;
+  text-wrap: balance;
+}
+html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, h3) {
+  font-size: var(--ges-type-h3) !important;
+  line-height: 1.28 !important;
+  text-wrap: balance;
+}
+html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, h4) {
+  font-size: var(--ges-type-h4) !important;
+  line-height: 1.32 !important;
+  text-wrap: balance;
+}
+html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, h5),
+html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, h6),
+html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, .el-empty-copy strong),
+html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, .op-category-group-title) {
+  font-size: var(--ges-type-h5) !important;
+  line-height: 1.35 !important;
+}
+html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, .el-subject-title) {
+  font-size: var(--ges-type-h4) !important;
+  line-height: 1.32 !important;
+}
+
+/* Readable supporting copy and small informational text */
+html body :is(
+  #ges-type-small-priority-a#ges-type-small-priority-b#ges-type-small-priority-c,
+  .eyebrow, .tag, .crumb, .breadcrumb, .breadcrumbs,
+  .meta, .card-foot, .small-note, .article-meta, .image-caption,
+  .topline, .strip-grid, .footer-links, .footer-bottom, .socials,
+  .gid-crumb, .gid-eyebrow, .gi-breadcrumb, .gi-kicker,
+  .el-breadcrumb, .el-eyebrow, .el-footer-note,
+  .form-card label, .form-card small, .form-hint,
+  .metric-label, .social-mark, .social-label, .social-status,
+  .team-role, .team-department, .team-location, .team-headline,
+  .team-expertise span, .team-social, .team-featured,
+  .partner-logo span, .about-link-card span, .newsletter-consent,
+  .el-subject-chip, .el-subject-desc, .el-shelf-desc,
+  .el-subject-label, .el-subject-summary-meta, .el-shelf-title-group p,
+  .el-book-author, .el-view-all, .el-subject-footer,
+  .el-subject-footer a, .el-subject-content-meta, .el-art-caption,
+  .el-collection-status, .el-shelf-number,
+  .gi-motion-label, .gi-motion-number, .gi-card-link,
+  .op-category-heading-label, .op-category-main-label,
+  .op-category-main-count, .op-category-group-count,
+  .op-card-provider, .op-card-stats, .op-deadline,
+  .op-read-more, .op-back-to-category, .op-breadcrumb,
+  .op-form-note, .ges-cta-note, .ges-network-caption,
+  .ges-submit-note, .gid-progress-step, .gid-field-help,
+  .gid-age-output, .gid-form-status,
+  .purpose-card-label, .program-card-meta, .program-breadcrumb,
+  .program-learn-more, .work-focus, .work-number,
+  .ges-recognition-label, .ges-status, .ges-footer-email,
+  .ges-profile-link, .ges-footer-nav a,
+  .op-category-card, .ges-cta-copy small, label, small, figcaption, caption,
+  [class*="meta"], [class*="note"], [class*="label"],
+  [class*="caption"], [class*="badge"], [class*="status"],
+  [class*="role"], [class*="date"], [class*="tag"],
+  [class*="crumb"], [class*="kicker"], [class*="eyebrow"],
+  [class*="hint"], [class*="help"], [class*="focus"], [class*="department"],
+  [class*="location"], [class*="social"], [class*="expertise"],
+  [class*="feature-num"], [class*="work-number"], [class*="foot"],
+  [class*="breadcrumb"], [class*="headline"], [class*="provider"],
+  [class*="chip"], [class*="link"]
+) {
+  font-size: var(--ges-type-small) !important;
+  line-height: 1.55 !important;
+}
+
+/* Paragraphs retain readable measure and spacing throughout cards, heroes,
+   forms, articles, values, and all other content sections. */
+html body :is(
+  #ges-type-scale-priority-a#ges-type-scale-priority-b,
+  .hero-text, .page-hero p, .lead, .section-head p,
+  .article-body, .team-bio, .gid-hero-copy, .gi-hero-copy, .el-hero-copy
+) {
+  font-size: var(--ges-type-body) !important;
+  line-height: 1.7 !important;
+}
+
+/* Navigation and secondary navigation labels */
+html body :is(
+  #ges-type-small-priority-a#ges-type-small-priority-b#ges-type-small-priority-c,
+  nav, nav a, .drop > button, .drop-menu a,
+  .nav-actions select, .footer-links a, .footer-nav-col a,
+  .ges-footer-nav a
+) {
+  font-size: 14px !important;
+  line-height: 1.45 !important;
+}
+
+/* Buttons and interactive text controls */
+html body :is(
+  #ges-type-scale-priority-a#ges-type-scale-priority-b,
+  .btn, .profile-download-btn, .el-book-action, .ges-op-hero-btn,
+  .op-apply-button, .ges-cta-copy strong, button:not(.menu-toggle), input[type="button"],
+  input[type="submit"], input[type="reset"], a[role="button"]
+) {
+  font-size: var(--ges-type-button) !important;
+  line-height: 1.35 !important;
+}
+
+html body :is(
+  #ges-type-scale-priority-a#ges-type-scale-priority-b,
+  input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]),
+  textarea, select
+) {
+  font-size: 16px !important;
+  line-height: 1.5 !important;
+}
+
+/* Keep the approved What We Do call-to-action on one line. */
+html body #whatWeDoHome .section-head > a.btn {
+  white-space: nowrap !important;
+}
+
+/* Prevent long translated words from pushing cards and page layouts wider. */
+html body p,
+html body li,
+html body h1,
+html body h2,
+html body h3,
+html body h4 {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --ges-type-h1: 30px;
+    --ges-type-h2: 24px;
+    --ges-type-h3: 20px;
+    --ges-type-h4: 17px;
+    --ges-type-h5: 15px;
+    --ges-type-body: 16px;
+    --ges-type-small: 13px;
+    --ges-type-button: 15px;
+  }
+
+  html body { font-size: 16px !important; line-height: 1.7 !important; }
+  html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, p),
+  html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, li),
+  html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, dd),
+  html body :is(#ges-type-scale-priority-a#ges-type-scale-priority-b, blockquote) {
+    font-size: 16px !important;
+    line-height: 1.7 !important;
+  }
+
+  html body :is(
+    #ges-type-small-priority-a#ges-type-small-priority-b#ges-type-small-priority-c,
+    .hero-text, .page-hero p, .lead, .section-head p,
+    .article-body, .team-bio, .gid-hero-copy, .gi-hero-copy, .el-hero-copy
+  ) {
+    font-size: 16px !important;
+    line-height: 1.7 !important;
+  }
+
+  html body :is(
+    #ges-type-scale-priority-a#ges-type-scale-priority-b,
+    .btn, button:not(.menu-toggle), input[type="button"],
+    input[type="submit"], input[type="reset"], a[role="button"]
+  ) {
+    font-size: 15px !important;
+  }
+
+  html body :is(
+    #ges-type-scale-priority-a#ges-type-scale-priority-b,
+    input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]),
+    textarea, select
+  ) {
+    font-size: 16px !important;
+  }
+}

@@ -1,0 +1,546 @@
+[
+  {
+    "title": "English Language Program",
+    "category": "Language & Communication",
+    "summary": "Build English skills from foundational to advanced levels through practical learning in speaking, listening, reading, writing, grammar and vocabulary.",
+    "activities": "Levels: Beginner; Elementary; Pre-Intermediate; Intermediate; Upper-Intermediate; Advanced. Learning areas: Grammar; Speaking; Listening; Reading; Writing; Vocabulary; Pronunciation; Exam Preparation. Assessment after each level; certificates for successful learners.",
+    "audience": "Learners grouped according to their English level.",
+    "format": "Online",
+    "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=85",
+    "imageCaption": "",
+    "link": "",
+    "published": true,
+    "tagline": "Developing English proficiency and confidence through structured, level-based language learning.",
+    "focusAreas": "Grammar and vocabulary · Speaking, listening and pronunciation · Reading, writing and exam preparation",
+    "since": "",
+    "slug": "english-language-program",
+    "gallery": [],
+    "story": "Developing English proficiency through structured classes across different learning levels and core language skills.",
+    "whatSetsApart": "",
+    "approach": "",
+    "platform": "Google Meet or Zoom",
+    "cost": "Free",
+    "focusPoints": [
+      "Grammar and vocabulary",
+      "Speaking and pronunciation",
+      "Listening comprehension",
+      "Reading skills",
+      "Writing and communication",
+      "Exam preparation and level assessment"
+    ],
+    "certificateInfo": "Certificates are available to learners who successfully complete the required level assessment.",
+    "storyTitle": "Building confidence through language learning",
+    "storyParagraphs": [
+      "The English Language Program supports learners at different stages, from beginner to advanced, through guided lessons and practice across the core language skills.",
+      "GES teachers and partner instructors support learners as they strengthen their communication, expand vocabulary and build the skills needed for study, work and everyday interaction."
+    ],
+    "closingNote": "Learners are grouped according to their English level. Certificates are available to those who successfully complete the relevant level assessment.",
+    "relatedSlugs": [
+      "career-guidance-mentorship",
+      "leadership-personal-development"
+    ],
+    "storyEyebrow": "BUILDING CONFIDENCE THROUGH ENGLISH",
+    "focusCards": [
+      {
+        "title": "Grammar and vocabulary",
+        "description": "Study grammar structures and build vocabulary across the six learning levels, from Beginner to Advanced."
+      },
+      {
+        "title": "Speaking and pronunciation",
+        "description": "Practise spoken English, pronunciation and everyday communication to develop greater clarity and confidence."
+      },
+      {
+        "title": "Listening comprehension",
+        "description": "Develop the ability to understand spoken English through listening practice suited to the learner’s proficiency level."
+      },
+      {
+        "title": "Reading skills",
+        "description": "Strengthen reading comprehension and fluency through texts and learning activities appropriate to each level."
+      },
+      {
+        "title": "Writing and communication",
+        "description": "Improve written expression and practical communication, applying language skills in structured learning activities."
+      },
+      {
+        "title": "Exam preparation and level assessment",
+        "description": "Prepare for level assessments and review progress after each level; successful learners receive certificates according to program arrangements."
+      }
+    ]
+  },
+  {
+    "title": "Computer & Digital Skills",
+    "category": "Digital Skills & Technology",
+    "summary": "Develop practical computer and digital skills, including computer basics, office applications, digital literacy and creative technology tools.",
+    "activities": "Computer Basics; Microsoft Word; Microsoft Excel; Microsoft PowerPoint; Internet and Digital Literacy; Graphic Design; Artificial Intelligence (AI). Assessment includes final examinations and practical projects.",
+    "audience": "Learners interested in building computer and digital skills; course requirements may vary.",
+    "format": "Online",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85",
+    "imageCaption": "",
+    "link": "",
+    "published": true,
+    "tagline": "Building practical computer knowledge and digital skills for learning, creativity and everyday life.",
+    "focusAreas": "Computer fundamentals and digital literacy · Microsoft Office and productivity tools · Graphic design and AI awareness",
+    "since": "",
+    "slug": "computer-digital-skills",
+    "gallery": [],
+    "story": "Building essential computer knowledge and practical digital abilities through courses, classes and workshops.",
+    "whatSetsApart": "",
+    "approach": "",
+    "platform": "Google Meet or Zoom",
+    "cost": "Free",
+    "focusPoints": [
+      "Computer fundamentals",
+      "Internet and digital literacy",
+      "Microsoft Word, Excel and PowerPoint",
+      "Graphic design and creative tools",
+      "Digital productivity",
+      "Introduction to artificial intelligence"
+    ],
+    "certificateInfo": "Certificates may be issued by GES, a partner organization, or jointly, depending on the course.",
+    "storyTitle": "Developing practical skills for a digital world",
+    "storyParagraphs": [
+      "The Computer & Digital Skills program helps learners build confidence with essential computer applications and useful digital tools.",
+      "Learning opportunities may include foundational computer use, productivity software, graphic design and introductory AI awareness, with course content shaped around the subject and learners’ needs."
+    ],
+    "closingNote": "Relevant courses may include practical tasks or projects. Certificate arrangements depend on the course and its issuing organization.",
+    "relatedSlugs": [
+      "english-language-program",
+      "career-guidance-mentorship"
+    ],
+    "storyEyebrow": "PRACTICAL SKILLS FOR A DIGITAL WORLD",
+    "focusCards": [
+      {
+        "title": "Computer Basics",
+        "description": "Get familiar with computer hardware, operating a Windows computer, desktop settings, files and folders, typing, and essential everyday computer tasks."
+      },
+      {
+        "title": "Internet & Digital Literacy",
+        "description": "Learn to use web browsers and search engines, work with email and online resources, manage digital information and recognize basic online safety risks."
+      },
+      {
+        "title": "Microsoft Office Suite & Productivity",
+        "description": "Develop practical skills across the Microsoft Office suite, including Word, Excel, PowerPoint, Outlook, Access and other available Office applications."
+      },
+      {
+        "title": "Graphic Design",
+        "description": "Explore visual design principles and Adobe applications such as Photoshop, Illustrator and InDesign to create, edit and prepare graphic materials."
+      },
+      {
+        "title": "Digital Productivity",
+        "description": "Use computer and digital tools to organize files, prepare documents and presentations, manage information and complete learning-related tasks efficiently."
+      },
+      {
+        "title": "Introduction to Artificial Intelligence",
+        "description": "Become familiar with foundational AI concepts and introductory tools, including responsible ways these technologies can support learning and creative work."
+      }
+    ]
+  },
+  {
+    "title": "Islamic Education",
+    "category": "Islamic Learning",
+    "summary": "Explore Quran reading, recitation, Tajweed, selected memorization, translation and foundational Islamic knowledge.",
+    "activities": "Quran reading and recitation; Tajweed; memorization of surahs and verses; translation and basic Quranic concepts; basic Islamic rulings; Islamic beliefs and ethics; Seerah of Prophet Muhammad ﷺ",
+    "audience": "Children and teenagers.",
+    "format": "Online",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=85",
+    "imageCaption": "",
+    "link": "",
+    "published": true,
+    "tagline": "Supporting children and teenagers in Quranic learning, Islamic knowledge, values and understanding.",
+    "focusAreas": "Quranic reading and recitation · Tajweed and memorization · Islamic knowledge and Seerah",
+    "since": "",
+    "slug": "islamic-education",
+    "gallery": [],
+    "story": "Supporting children and teenagers in Quranic learning, Islamic knowledge, values, and understanding.",
+    "whatSetsApart": "",
+    "approach": "",
+    "platform": "Google Meet or Zoom",
+    "cost": "Free",
+    "focusPoints": [
+      "Quran reading and recitation",
+      "Tajweed and correct pronunciation",
+      "Memorization of selected surahs and verses",
+      "Translation and basic Quranic concepts",
+      "Islamic beliefs, values and ethics",
+      "Seerah of Prophet Muhammad ﷺ"
+    ],
+    "certificateInfo": "",
+    "storyTitle": "Learning that creates opportunity",
+    "storyParagraphs": [
+      "The Islamic Education program introduces young learners to the Quran and foundational Islamic knowledge in an accessible, supportive learning environment.",
+      "Learning areas include Quran reading and recitation, Tajweed, memorization, basic Quranic concepts, Islamic beliefs and ethics, and the Seerah of Prophet Muhammad ﷺ."
+    ],
+    "closingNote": "Learning is delivered online, with language and learning arrangements adapted to participants’ needs.",
+    "relatedSlugs": [
+      "english-language-program",
+      "girls-education-empowerment"
+    ],
+    "storyEyebrow": "BUILDING KNOWLEDGE AND VALUES",
+    "focusCards": [
+      {
+        "title": "Quran reading and recitation",
+        "description": "Build familiarity with reading the Quran and practise recitation with attention to clarity, fluency and respectful delivery."
+      },
+      {
+        "title": "Tajweed and correct pronunciation",
+        "description": "Learn foundational Tajweed rules and practise the pronunciation of Arabic letters and sounds during Quranic recitation."
+      },
+      {
+        "title": "Memorization of selected surahs and verses",
+        "description": "Work on memorizing selected surahs and verses through repetition, practice and review appropriate to the learning level."
+      },
+      {
+        "title": "Translation and basic Quranic concepts",
+        "description": "Explore translations and introductory Quranic concepts to develop a clearer understanding of the passages being studied."
+      },
+      {
+        "title": "Islamic beliefs, values and ethics",
+        "description": "Study foundational Islamic beliefs and values, with attention to ethical conduct and their relevance to everyday life."
+      },
+      {
+        "title": "Seerah of Prophet Muhammad ﷺ",
+        "description": "Learn about the Seerah of Prophet Muhammad ﷺ and reflect on key events, values and examples from his life."
+      }
+    ]
+  },
+  {
+    "title": "Reading & Literature Program",
+    "category": "Reading & Literary Development",
+    "summary": "Build reading habits, strengthen comprehension and explore books, poetry and literature through reading clubs, discussions and friendly competitions.",
+    "activities": "Reading Club; guided reading lists; book discussions; reading comprehension; literary appreciation; poetry sessions; creative reading activities; reading competitions and participant recognition.",
+    "audience": "Children, teenagers and young people interested in reading, books and literature.",
+    "format": "Online",
+    "image": "assets/ges-reading-literature-program.webp",
+    "imageCaption": "Girls and young women exploring books at a GES reading and literature activity.",
+    "link": "",
+    "published": true,
+    "tagline": "Building a love of reading and literature through shared learning, thoughtful discussion and creative expression.",
+    "focusAreas": "Reading habits and comprehension · Book discussions and literary appreciation · Reading challenges and competitions",
+    "since": "",
+    "slug": "reading-literature-program",
+    "gallery": [],
+    "story": "The Reading & Literature Program encourages consistent reading, thoughtful engagement with books and appreciation of literary works through guided activities and shared learning.",
+    "whatSetsApart": "",
+    "approach": "",
+    "platform": "Google Meet or Zoom",
+    "cost": "Free",
+    "focusPoints": [
+      "Reading habits and guided reading",
+      "Reading comprehension and critical reflection",
+      "Book discussions and knowledge sharing",
+      "Poetry and literary appreciation",
+      "Creative reading and storytelling activities",
+      "Reading competitions and recognition"
+    ],
+    "certificateInfo": "Certificates or other recognition may be offered for selected activities and competitions, according to the program arrangements.",
+    "storyTitle": "Building a lasting love of reading",
+    "storyParagraphs": [
+      "The Reading & Literature Program gives learners opportunities to explore books, develop regular reading habits and strengthen their understanding of written texts.",
+      "Through reading clubs, guided book discussions, poetry sessions and friendly competitions, participants can share ideas, discover literature and learn from one another."
+    ],
+    "closingNote": "Reading selections, session formats and competition details are shared with participants before each activity.",
+    "relatedSlugs": [
+      "english-language-program",
+      "islamic-education",
+      "leadership-personal-development"
+    ],
+    "storyEyebrow": "READ · EXPLORE · REFLECT",
+    "focusCards": [
+      {
+        "title": "Reading Club",
+        "description": "Join guided reading activities and build a regular habit of exploring books and other selected texts."
+      },
+      {
+        "title": "Reading Comprehension",
+        "description": "Strengthen understanding by identifying main ideas, interpreting information and reflecting on what you read."
+      },
+      {
+        "title": "Book Discussions",
+        "description": "Share thoughts, ask questions and exchange perspectives about selected books in a supportive learning environment."
+      },
+      {
+        "title": "Poetry & Literary Appreciation",
+        "description": "Discover poetry and literary works, explore their ideas and develop appreciation for language and expression."
+      },
+      {
+        "title": "Creative Reading Activities",
+        "description": "Take part in storytelling, reading reflections and other activities that connect reading with creativity."
+      },
+      {
+        "title": "Reading Competitions",
+        "description": "Participate in friendly reading challenges that encourage commitment, understanding and positive recognition."
+      }
+    ]
+  },
+  {
+    "title": "Leadership & Personal Development",
+    "category": "Leadership & Life Skills",
+    "summary": "Strengthen communication, teamwork, critical thinking, confidence and the personal skills needed to take initiative.",
+    "activities": "Leadership Skills; Communication Skills; Public Speaking; Teamwork and Collaboration; Critical Thinking and Problem-Solving; Time Management and Goal Setting; Personal Growth and Confidence Building.",
+    "audience": "Participants selected according to each workshop or seminar topic.",
+    "format": "Online",
+    "image": "assets/ges-leadership-life-skills-program.webp",
+    "imageCaption": "Students taking part in a GES leadership and personal development gathering.",
+    "link": "",
+    "published": true,
+    "tagline": "Strengthening communication, confidence, critical thinking and the skills to lead with purpose.",
+    "focusAreas": "Leadership and teamwork · Communication and public speaking · Critical thinking and personal growth",
+    "since": "",
+    "slug": "leadership-personal-development",
+    "gallery": [],
+    "story": "Strengthening leadership, communication, confidence, critical thinking and personal effectiveness.",
+    "whatSetsApart": "",
+    "approach": "",
+    "platform": "Google Meet or Zoom",
+    "cost": "Free",
+    "focusPoints": [
+      "Leadership and responsibility",
+      "Communication and public speaking",
+      "Teamwork and collaboration",
+      "Critical thinking and problem-solving",
+      "Time management and goal setting",
+      "Confidence and personal growth"
+    ],
+    "certificateInfo": "Certificates are available in connection with the relevant assessment.",
+    "storyTitle": "Developing skills to lead and grow",
+    "storyParagraphs": [
+      "The Leadership & Personal Development program creates opportunities for young people to strengthen the personal and interpersonal skills that support effective leadership.",
+      "Through workshops and seminars, participants explore practical ways to communicate, collaborate, set goals and approach challenges with confidence and responsibility."
+    ],
+    "closingNote": "Sessions are led by GES instructors, invited speakers and partner contributors, depending on the topic. Certificates may be linked to relevant assessments.",
+    "relatedSlugs": [
+      "career-guidance-mentorship"
+    ],
+    "storyEyebrow": "DEVELOPING SKILLS TO LEAD AND GROW",
+    "focusCards": [
+      {
+        "title": "Leadership and responsibility",
+        "description": "Explore the qualities of responsible leadership, including initiative, accountability, decision-making and constructive participation."
+      },
+      {
+        "title": "Communication and public speaking",
+        "description": "Strengthen verbal communication and public-speaking abilities through practice, presentations and guided learning activities."
+      },
+      {
+        "title": "Teamwork and collaboration",
+        "description": "Develop the ability to work with others, contribute to shared tasks, listen to different perspectives and collaborate toward common goals."
+      },
+      {
+        "title": "Critical thinking and problem-solving",
+        "description": "Practise analyzing information, asking useful questions and considering practical approaches to everyday challenges."
+      },
+      {
+        "title": "Time management and goal setting",
+        "description": "Learn to organize time, prioritize responsibilities and set clear, achievable goals for personal and educational development."
+      },
+      {
+        "title": "Confidence and personal growth",
+        "description": "Build self-confidence, recognize personal strengths and develop a growth-oriented approach to learning and new challenges."
+      }
+    ]
+  },
+  {
+    "title": "Career Guidance & Mentorship",
+    "category": "Academic & Career Guidance",
+    "summary": "Get support with study planning, career exploration, CV preparation, interview readiness and mentorship.",
+    "activities": "Academic and educational guidance; career planning; scholarship and study opportunity guidance; CV development and LinkedIn profile guidance; mentorship and networking; interview preparation; application guidance.",
+    "audience": "Individuals seeking academic, career or application guidance.",
+    "format": "Online",
+    "image": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85",
+    "imageCaption": "",
+    "link": "",
+    "published": true,
+    "tagline": "Helping learners make informed academic and career choices through practical guidance and mentorship.",
+    "focusAreas": "Academic and career planning · CV, LinkedIn and interview preparation · Mentorship and application guidance",
+    "since": "",
+    "slug": "career-guidance-mentorship",
+    "gallery": [],
+    "story": "Supporting informed educational choices, career planning, professional preparation and mentorship connections.",
+    "whatSetsApart": "",
+    "approach": "",
+    "platform": "Google Meet or Zoom",
+    "cost": "Free",
+    "focusPoints": [
+      "Academic and career planning",
+      "Scholarship and study pathway guidance",
+      "CV and application preparation",
+      "LinkedIn profile development",
+      "Interview preparation",
+      "Mentorship and professional connections"
+    ],
+    "certificateInfo": "",
+    "storyTitle": "Making informed steps toward the future",
+    "storyParagraphs": [
+      "Career Guidance & Mentorship supports individuals as they explore education pathways, career interests and professional development goals.",
+      "Guidance may cover study planning, scholarship applications, CV preparation, LinkedIn profiles, interview readiness and connections with mentors or experienced professionals."
+    ],
+    "closingNote": "Support may be provided through individual or group guidance, workshops and online discussions, according to the subject and availability.",
+    "relatedSlugs": [
+      "english-language-program",
+      "leadership-personal-development"
+    ],
+    "storyEyebrow": "GUIDANCE FOR THE NEXT STEP",
+    "focusCards": [
+      {
+        "title": "Academic and career planning",
+        "description": "Reflect on educational interests, personal strengths and possible career directions to make more informed plans."
+      },
+      {
+        "title": "Scholarship and study pathway guidance",
+        "description": "Explore study options and scholarship information, and learn to review eligibility criteria and application requirements."
+      },
+      {
+        "title": "CV and application preparation",
+        "description": "Learn how to organize education, skills and experience into a clear CV and prepare supporting application materials."
+      },
+      {
+        "title": "LinkedIn profile development",
+        "description": "Develop a clear LinkedIn profile that presents education, skills, interests and experience in a professional way."
+      },
+      {
+        "title": "Interview preparation",
+        "description": "Prepare for interviews by practising how to introduce yourself, explain your experience and respond thoughtfully to questions."
+      },
+      {
+        "title": "Mentorship and professional connections",
+        "description": "Learn from mentors and experienced contributors, and explore ways to build constructive academic and professional connections."
+      }
+    ]
+  },
+  {
+    "title": "Girls' Education & Empowerment",
+    "category": "Education & Empowerment",
+    "summary": "Support girls’ learning, skill development, academic guidance and access to meaningful educational opportunities.",
+    "activities": "Access to educational opportunities; scholarship and free course information; digital skills and technology education; leadership development and confidence building; academic and career guidance; empowerment workshops and educational programs; participation and leadership opportunities for young women.",
+    "audience": "Girls and young women.",
+    "format": "Online",
+    "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=85",
+    "imageCaption": "",
+    "link": "",
+    "published": true,
+    "tagline": "Supporting girls and young women to access learning, develop skills and shape their futures.",
+    "focusAreas": "Access to education and learning opportunities · Digital skills and leadership development · Academic guidance and meaningful participation",
+    "since": "",
+    "slug": "girls-education-empowerment",
+    "gallery": [],
+    "story": "Expanding educational access, strengthening capabilities and encouraging the participation and leadership of girls and young women.",
+    "whatSetsApart": "",
+    "approach": "",
+    "platform": "Google Meet or Zoom",
+    "cost": "Free",
+    "focusPoints": [
+      "Access to educational opportunities",
+      "Scholarship and free-course information",
+      "Digital skills and technology learning",
+      "Leadership and confidence development",
+      "Academic and career guidance",
+      "Participation and leadership opportunities"
+    ],
+    "certificateInfo": "",
+    "storyTitle": "Expanding pathways for girls and young women",
+    "storyParagraphs": [
+      "Girls’ Education & Empowerment focuses on learning access, personal development and meaningful participation for girls and young women.",
+      "The program brings together educational guidance, digital learning, leadership development and information about opportunities that can support learners in pursuing their goals."
+    ],
+    "closingNote": "Learning activities and guidance are offered online and are designed around the needs and interests of girls and young women.",
+    "relatedSlugs": [
+      "english-language-program",
+      "leadership-personal-development"
+    ],
+    "storyEyebrow": "EXPANDING LEARNING PATHWAYS FOR GIRLS",
+    "focusCards": [
+      {
+        "title": "Access to educational opportunities",
+        "description": "Connect girls and young women with information about learning pathways and educational activities relevant to their interests and goals."
+      },
+      {
+        "title": "Scholarship and free-course information",
+        "description": "Explore information about scholarships and free online courses, including where to find provider details and eligibility requirements."
+      },
+      {
+        "title": "Digital skills and technology learning",
+        "description": "Build practical digital knowledge and technology awareness that can support learning, communication and future development."
+      },
+      {
+        "title": "Leadership and confidence development",
+        "description": "Strengthen confidence, communication and leadership abilities through educational activities and personal-development opportunities."
+      },
+      {
+        "title": "Academic and career guidance",
+        "description": "Explore academic choices and career directions with guidance that helps learners consider their interests and possible next steps."
+      },
+      {
+        "title": "Participation and leadership opportunities",
+        "description": "Learn about ways to participate in educational initiatives and take on constructive roles in youth and community activities."
+      }
+    ]
+  },
+  {
+    "title": "Community Support & Humanitarian Programs",
+    "category": "Community Support & Humanitarian Assistance",
+    "summary": "Providing practical support to learners and communities through school supplies, student discounts and shared-payment assistance, 50% barber-service support, Eid gifts and humanitarian relief for people affected by emergencies.",
+    "activities": "Distribution of pens, notebooks, books and essential learning supplies; student discounts for school and university learners; 50% shared-payment arrangements for university students; 50% barber-service cost support; Eid allowances and gifts; humanitarian assistance for earthquake-affected people and other communities facing emergencies.",
+    "audience": "School students, university students, families and community members who meet the needs and conditions of each support initiative.",
+    "format": "Community-based support coordinated with relevant service providers, local collaborators and volunteers.",
+    "image": "assets/ges-community-support-program-collage.webp",
+    "imageCaption": "GES community support through learning supplies, an education-center partnership and student barber-service assistance.",
+    "link": "",
+    "published": true,
+    "tagline": "Practical support for education, student needs, seasonal giving and communities facing hardship.",
+    "focusAreas": "Educational supplies · Student discounts and shared payments · Personal-care support · Eid giving · Humanitarian relief",
+    "since": "",
+    "slug": "community-support-humanitarian-programs",
+    "gallery": [],
+    "story": "This program brings together educational assistance, student-focused discounts and payment support, seasonal giving and emergency relief under one community-support program.",
+    "whatSetsApart": "",
+    "approach": "Each support activity is organized according to its agreed terms, confirmed needs, available resources and appropriate coordination with service providers or local collaborators.",
+    "platform": "Community-based / In person / Coordinated with local service providers",
+    "cost": "Support is provided according to the specific discount, 50% cost-sharing or assistance arrangement for each activity.",
+    "focusPoints": [
+      "Distribution of pens, notebooks, books and other essential learning supplies",
+      "Discounts for school students and university students",
+      "50% shared-payment arrangements for university students",
+      "50% support toward agreed barber-service costs for students",
+      "Eid allowances and gifts during Eid celebrations and seasonal occasions",
+      "Humanitarian assistance for earthquake-affected people and communities facing emergencies"
+    ],
+    "certificateInfo": "Not applicable.",
+    "storyTitle": "One program, several ways to support learners and communities",
+    "storyEyebrow": "COMMUNITY SUPPORT & HUMANITARIAN ACTION",
+    "storyParagraphs": [
+      "GES community support brings several practical forms of assistance together in one program. These include distributing pens, notebooks, books and other learning supplies, as well as offering discounts for school students and university students.",
+      "Student support may also include 50% shared-payment arrangements for university students and 50% support toward agreed barber-service costs. The program also includes Eid allowances and gifts, alongside humanitarian assistance for people affected by earthquakes and other emergencies."
+    ],
+    "closingNote": "The stated 50% arrangements apply to the relevant student payment and barber-service support activities. Participation and delivery are coordinated according to the agreed terms of each arrangement.",
+    "relatedSlugs": [
+      "girls-education-empowerment",
+      "reading-literature-program",
+      "leadership-personal-development"
+    ],
+    "focusEyebrow": "HOW GES SUPPORTS LEARNERS & COMMUNITIES",
+    "focusTitle": "Areas of Support",
+    "statsVisible": false,
+    "focusCards": [
+      {
+        "title": "Educational Supplies & Learning Materials",
+        "description": "Provide pens, notebooks, books and other essential learning materials to support school students and learners."
+      },
+      {
+        "title": "Student Discounts & Shared-Payment Support",
+        "description": "Offer discounts for school students and university students, including 50% shared-payment arrangements for university students."
+      },
+      {
+        "title": "Barber-Service Support",
+        "description": "Provide 50% support toward agreed barber-service costs for students through the relevant arrangement."
+      },
+      {
+        "title": "Eid Allowances & Seasonal Gifts",
+        "description": "Share Eid allowances and gifts with students and community members during Eid celebrations and selected seasonal occasions."
+      },
+      {
+        "title": "Emergency & Humanitarian Relief",
+        "description": "Support people and families affected by earthquakes and other emergencies through coordinated humanitarian assistance."
+      }
+    ]
+  }
+]

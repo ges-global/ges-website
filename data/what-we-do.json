@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "education-learning",
+    "title": "Education & Learning Access",
+    "summary": "Expanding access to learning resources, academic support, study guidance and educational development opportunities.",
+    "focus": "Learning access · Academic support · Educational resources",
+    "icon": "book-open",
+    "published": true,
+    "details": "GES supports learners through accessible educational activities, academic learning resources, study guidance and learning initiatives that strengthen knowledge and build foundations for continued study."
+  },
+  {
+    "slug": "english-communication-skills",
+    "title": "English & Communication Skills",
+    "summary": "Strengthening English and communication through language learning, reading, writing, speaking practice and peer learning.",
+    "focus": "English learning · Speaking · Reading & writing",
+    "icon": "message-circle",
+    "published": true,
+    "details": "GES encourages English-language development and confident communication through vocabulary building, pronunciation, reading fluency, writing, speaking practice, presentations and peer learning."
+  },
+  {
+    "slug": "technology-digital-development",
+    "title": "Digital Skills & Artificial Intelligence",
+    "summary": "Building digital literacy through computer skills, online tools, creative technology and responsible AI learning.",
+    "focus": "Computer skills · Digital literacy · AI awareness",
+    "icon": "cpu",
+    "published": true,
+    "details": "Learning activities may include computer fundamentals, Microsoft Office, internet and digital literacy, graphic design, practical technology skills, artificial intelligence awareness and responsible technology use."
+  },
+  {
+    "slug": "opportunities-global-engagement",
+    "title": "Scholarships & Global Opportunities",
+    "summary": "Connecting young people with scholarship guidance, international courses, fellowships, webinars and global opportunities.",
+    "focus": "Scholarships · Fellowships · Global learning",
+    "icon": "globe",
+    "published": true,
+    "details": "GES helps young people discover and understand scholarships, online courses, admissions, internships, fellowships, webinars, mentorship and other learning opportunities offered by external providers."
+  },
+  {
+    "slug": "leadership-personal-development",
+    "title": "Youth Leadership & Development",
+    "summary": "Developing leadership, teamwork, critical thinking, confidence and practical skills through youth-led learning and activities.",
+    "focus": "Youth leadership · Personal growth · Teamwork",
+    "icon": "users",
+    "published": true,
+    "details": "GES encourages young people to strengthen leadership, communication, teamwork, critical thinking, problem-solving, confidence and personal growth through youth-led initiatives, learning activities and workshops."
+  },
+  {
+    "slug": "arts-culture-communication",
+    "title": "Arts, Literature & Cultural Expression",
+    "summary": "Encouraging reading, poetry, literature, creative writing, public speaking, calligraphy and cultural expression.",
+    "focus": "Reading · Literature · Creative arts",
+    "icon": "palette",
+    "published": true,
+    "details": "Activities may include reading initiatives, book discussions, poetry, creative writing, storytelling, declamation, essay writing, public speaking, calligraphy, drawing, painting and cultural expression."
+  },
+  {
+    "slug": "community-support-humanitarian-assistance",
+    "title": "Community Support & Humanitarian Assistance",
+    "summary": "Supporting communities through school supplies, educational assistance, Eid and seasonal giving, and needs-based humanitarian relief.",
+    "focus": "Educational supplies · Community care · Humanitarian support",
+    "icon": "community-support",
+    "published": true,
+    "details": "GES supports community-focused activities that respond to practical needs. Initiatives may include providing pens, notebooks, books and other school supplies; educational assistance; Eid gifts and seasonal giving; and needs-based humanitarian support, including assistance following natural disasters. Each activity depends on verified needs, available resources and appropriate local coordination."
+  }
+]

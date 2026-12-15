@@ -1,0 +1,114 @@
+[
+  {
+    "heroTitle": "Who We Are",
+    "heroLead": "An Afghan-founded, youth-led organization bringing people together through education, skills development, leadership, and community service.",
+    "introEyebrow": "YOUTH-LED · VOLUNTEER-POWERED · WORLDWIDE",
+    "introTitle": "Meet Global Elite Students",
+    "introLead": "Global Elite Students (GES) is a youth-led organization founded in Afghanistan in 2016 to expand equitable education, build practical skills, and connect young people and women with learning, leadership, and community opportunities.",
+    "introBody": "Founded as Afghan Elite Students by Muhammad Samim Ghairat, Founder and President, and Mohammad Rustam Shiwa Abdullah, Co-Founder, Co-Executive Director, and Director of Media and Communications, it adopted the name Global Elite Students as its work and vision expanded. Today, active young people contribute across GES departments, programs, and volunteer-led initiatives.\n\nGES advances free and accessible education, English language learning, digital skills and artificial intelligence, mathematics and science, Islamic education, youth leadership, arts and cultural expression, scholarship information, and international opportunities. It also supports students and communities through learning resources, educational discounts and free services, partnerships, and humanitarian assistance. Local activities and online engagement bring students, volunteers, educators, and partners together to respond to community needs.\n\nRooted in Afghanistan, GES grows through youth initiative, volunteer commitment, and collective action.",
+    "missionIntro": "Expanding equitable access to education and helping young people build practical skills, confidence, and knowledge.",
+    "missionTitle": "Expanding equitable access to education and supporting young people’s development.",
+    "missionBody": "Our mission is to expand equitable access to education for girls and boys and help young people develop practical skills, confidence, and knowledge. We support learning, creativity, leadership, and community engagement, encouraging learners to recognize their potential, pursue meaningful opportunities, and use their abilities to contribute to their communities.",
+    "visionTitle": "Equal opportunities to learn, grow, and shape the future.",
+    "visionBody": "We envision a world where girls and boys have equal opportunities to access education, develop practical skills, and shape their futures—regardless of background or location. We aspire to see confident, capable young people connected to their communities and to global learning opportunities, contributing to inclusive, innovative, and sustainable societies.",
+    "identityTitle": "How We Work Together",
+    "identityLead": "GES is led by active young people, strengthened by volunteers, rooted in Afghanistan, and guided by a worldwide outlook.",
+    "identityBody": "We bring learners, educators, volunteers, and collaborators together around shared learning and community goals. Through participation, inclusion, shared responsibility, and collaboration, young people are encouraged to gain knowledge, exchange ideas, support one another, and contribute to their communities. Our approach brings together community engagement, online learning, and international connections.",
+    "focusTitle": "Creating pathways for learning and growth",
+    "focusIntro": "GES connects young people with education, English and communication, digital and AI skills, scholarships, youth leadership, creative expression and community support.",
+    "focusAreas": [
+      {
+        "number": "01",
+        "title": "Education & Learning Access",
+        "summary": "Expanding access to learning resources, academic support, study guidance and educational development opportunities."
+      },
+      {
+        "number": "02",
+        "title": "English & Communication Skills",
+        "summary": "Strengthening English and communication through language learning, reading, writing, speaking practice and peer learning."
+      },
+      {
+        "number": "03",
+        "title": "Digital Skills & Artificial Intelligence",
+        "summary": "Building digital literacy through computer skills, online tools, creative technology and responsible AI learning."
+      },
+      {
+        "number": "04",
+        "title": "Scholarships & Global Opportunities",
+        "summary": "Connecting young people with scholarship guidance, international courses, fellowships, webinars and global opportunities."
+      },
+      {
+        "number": "05",
+        "title": "Youth Leadership & Development",
+        "summary": "Developing leadership, teamwork, critical thinking, confidence and practical skills through youth-led learning and activities."
+      },
+      {
+        "number": "06",
+        "title": "Arts, Literature & Cultural Expression",
+        "summary": "Encouraging reading, poetry, literature, creative writing, public speaking, calligraphy and cultural expression."
+      },
+      {
+        "number": "07",
+        "title": "Community Support & Humanitarian Assistance",
+        "summary": "Supporting communities through school supplies, educational assistance, Eid and seasonal giving, and needs-based humanitarian relief."
+      }
+    ],
+    "storyTitle": "From Afghan Elite Students to Global Elite Students",
+    "storyLead": "Founded in 2016, GES began as a youth-led initiative in Afghanistan under the name Afghan Elite Students.",
+    "storyBody": "Initially focused on Afghanistan and activities across its provinces, the initiative brought young people together around education, learning, and development. As its activities, departments, and ambitions grew, the organization broadened its scope beyond Afghanistan and adopted the name Global Elite Students (GES) to reflect its expanding reach and international outlook. This was the evolution of the same organization, not the creation of a separate entity.",
+    "storyClosing": "GES was founded in 2016 by Muhammad Samim Ghairat, Founder and President, together with Mohammad Rustam Shiwa Abdullah, Co-Founder, Co-Executive Director, and Director of Media and Communications. Their shared commitment helped establish the initiative, which continues to develop through the contributions of active young people, volunteers, and collaborators across different fields.",
+    "valuesIntro": "Ten guiding values shape how we learn, lead, collaborate and serve communities.",
+    "published": true,
+    "storyTraits": [
+      "A youth-led organization with roots in Afghanistan and a worldwide outlook",
+      "A commitment to free, accessible education and equal learning opportunities",
+      "A volunteer-powered community for knowledge-sharing and student support",
+      "Learning pathways in English, digital skills and AI, leadership, and personal development",
+      "Connections to scholarship information and international learning opportunities",
+      "Community engagement, creative development, and educational and social support"
+    ],
+    "storyImages": [
+      {
+        "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=85",
+        "alt": "Temporary stock image for the GES website preview"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1200&q=85",
+        "alt": "Temporary stock image for the GES website preview"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85",
+        "alt": "Temporary stock image for the GES website preview"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85",
+        "alt": "Temporary stock image for the GES website preview"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=85",
+        "alt": "Temporary stock image for the GES website preview"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=85",
+        "alt": "Temporary stock image for the GES website preview"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=85",
+        "alt": "Temporary stock image for the GES website preview"
+      }
+    ],
+    "headOfficeTitle": "HEAD OFFICE",
+    "headOfficeCity": "Kabul, Afghanistan",
+    "headOfficeAddress": "Shahr-e Naw, Charahi Ansari, Kabul, Afghanistan",
+    "coverageTitle": "CURRENT AREAS OF COVERAGE",
+    "coverageProvinces": [
+      "Kabul",
+      "Parwan",
+      "Balkh",
+      "Herat",
+      "Kandahar",
+      "Badakhshan"
+    ],
+    "coverageNote": "GES began with a focus on Afghanistan and its provinces. Its scope now also extends toward international engagement and opportunities beyond Afghanistan. Map markers indicate approximate provincial administrative-centre locations, not province boundaries or the exact street-level head-office position. The headquarters address is available through the Google Maps link."
+  }
+]

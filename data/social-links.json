@@ -1,0 +1,65 @@
+[
+  {
+    "platform": "LinkedIn",
+    "code": "li",
+    "url": "",
+    "enabled": false,
+    "visible": true
+  },
+  {
+    "platform": "Instagram",
+    "code": "ig",
+    "url": "https://www.instagram.com/global_elite_students/",
+    "enabled": true,
+    "visible": true
+  },
+  {
+    "platform": "YouTube",
+    "code": "yt",
+    "url": "",
+    "enabled": false,
+    "visible": true
+  },
+  {
+    "platform": "Facebook",
+    "code": "fb",
+    "url": "https://www.facebook.com/profile.php?id=61595766973449",
+    "enabled": true,
+    "visible": true
+  },
+  {
+    "platform": "WhatsApp Channel 1",
+    "code": "wa",
+    "url": "https://whatsapp.com/channel/0029VbDTDpNHgZWYbuDprQ3Z",
+    "enabled": true,
+    "visible": true
+  },
+  {
+    "platform": "WhatsApp Channel 2",
+    "code": "wa",
+    "url": "",
+    "enabled": false,
+    "visible": false
+  },
+  {
+    "platform": "TikTok",
+    "code": "tt",
+    "url": "",
+    "enabled": false,
+    "visible": true
+  },
+  {
+    "platform": "Telegram",
+    "code": "tg",
+    "url": "",
+    "enabled": false,
+    "visible": true
+  },
+  {
+    "platform": "Email",
+    "code": "email",
+    "url": "globalelitestudents@gmail.com",
+    "enabled": true,
+    "visible": true
+  }
+]

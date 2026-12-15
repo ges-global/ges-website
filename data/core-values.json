@@ -1,0 +1,62 @@
+[
+  {
+    "number": "01",
+    "title": "Integrity & Accountability",
+    "summary": "We act honestly, keep commitments, and take responsibility for our decisions.",
+    "published": true
+  },
+  {
+    "number": "02",
+    "title": "Equity & Inclusion",
+    "summary": "We promote fair educational access and welcome every young person.",
+    "published": true
+  },
+  {
+    "number": "03",
+    "title": "Youth Empowerment",
+    "summary": "We build confidence, develop leadership, and strengthen young people's participation.",
+    "published": true
+  },
+  {
+    "number": "04",
+    "title": "Excellence & Growth",
+    "summary": "We maintain high standards and encourage continuous personal and professional growth.",
+    "published": true
+  },
+  {
+    "number": "05",
+    "title": "Cultural Respect",
+    "summary": "We respect human dignity, value diversity, and foster mutual understanding.",
+    "published": true
+  },
+  {
+    "number": "06",
+    "title": "Collaboration & Partnership",
+    "summary": "We share knowledge and work together toward common educational goals.",
+    "published": true
+  },
+  {
+    "number": "07",
+    "title": "Innovation & Creativity",
+    "summary": "We welcome fresh ideas and creative solutions to shared challenges.",
+    "published": true
+  },
+  {
+    "number": "08",
+    "title": "Transparency & Trust",
+    "summary": "We communicate openly and build trust through fairness and honesty.",
+    "published": true
+  },
+  {
+    "number": "09",
+    "title": "Lifelong Learning",
+    "summary": "We encourage continuous learning and knowledge sharing throughout life.",
+    "published": true
+  },
+  {
+    "number": "10",
+    "title": "Sustainable Impact",
+    "summary": "We support communities through responsible initiatives with lasting positive impact.",
+    "published": true
+  }
+]

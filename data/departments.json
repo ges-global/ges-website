@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "homeland-heroes-foundation",
+    "number": "01",
+    "title": "Homeland Heroes Foundation",
+    "localTitle": "بنیاد قهرمانان میهن",
+    "summary": "Coordinates student and community support, including stationery and booklets, assistance during natural disasters, and the planning and coordination of free courses.",
+    "focus": "Student support · Community assistance · Free courses",
+    "icon": "foundation",
+    "published": true
+  },
+  {
+    "slug": "molana-academy",
+    "number": "02",
+    "title": "Molana Academy",
+    "localTitle": "آکادمی مولانا",
+    "summary": "Currently focuses on the poetry of Jalal al-Din Muhammad Rumi, including poetry recitation and sharing his literary works.",
+    "focus": "Rumi’s poetry · Declamation · Literature",
+    "icon": "book-pen",
+    "published": true
+  },
+  {
+    "slug": "english-language",
+    "number": "03",
+    "title": "English Language Department",
+    "localTitle": "دیپارتمنت زبان انگلیسی",
+    "summary": "Supports English-language learning and communication through educational activities, guided practice and accessible learning resources.",
+    "focus": "English learning · Communication · Language practice",
+    "icon": "languages",
+    "published": true
+  },
+  {
+    "slug": "artificial-intelligence-digital-technology",
+    "number": "04",
+    "title": "Artificial Intelligence & Digital Technology Department",
+    "localTitle": "دیپارتمنت هوش مصنوعی و فناوری دیجیتال",
+    "summary": "Promotes practical digital skills and understanding of artificial intelligence, with an emphasis on accessible learning and responsible use of technology.",
+    "focus": "Artificial intelligence · Digital skills · Technology",
+    "icon": "cpu",
+    "published": true
+  },
+  {
+    "slug": "arts-culture-creative-education",
+    "number": "05",
+    "title": "Arts, Culture & Creative Education Department",
+    "localTitle": "دیپارتمنت هنر، فرهنگ و آموزش خلاق",
+    "summary": "Encourages artistic expression and creativity through drawing, painting and cultural and creative learning activities.",
+    "focus": "Arts · Painting · Creative expression",
+    "icon": "palette",
+    "published": true
+  },
+  {
+    "slug": "islamic-education",
+    "number": "06",
+    "title": "Islamic Education Department",
+    "localTitle": "دیپارتمنت آموزش اسلامی",
+    "summary": "Supports Islamic learning and educational activities that help learners deepen their knowledge of Islamic teachings and values.",
+    "focus": "Islamic learning · Religious knowledge · Values",
+    "icon": "crescent",
+    "published": true
+  },
+  {
+    "slug": "youth-leadership-development",
+    "number": "07",
+    "title": "Youth Leadership & Development Department",
+    "localTitle": "دیپارتمنت رهبری و توسعه جوانان",
+    "summary": "Strengthens young people’s leadership, teamwork, communication, critical thinking and personal development through learning and engagement.",
+    "focus": "Youth leadership · Personal growth · Teamwork",
+    "icon": "users-star",
+    "published": true
+  },
+  {
+    "slug": "scholarships-global-opportunities",
+    "number": "08",
+    "title": "Scholarships & Global Opportunities Department",
+    "localTitle": "دیپارتمنت بورسیه‌ها و فرصت‌های جهانی",
+    "summary": "Connects young people with scholarship information, international learning programs, fellowships and other educational opportunities.",
+    "focus": "Scholarships · International programs · Opportunities",
+    "icon": "globe-cap",
+    "published": true
+  },
+  {
+    "slug": "mathematics-science-education",
+    "number": "09",
+    "title": "Mathematics & Science Education Department",
+    "localTitle": "دیپارتمنت آموزش ریاضیات و علوم",
+    "summary": "Promotes learning in mathematics and science through educational support, learning resources and subject-focused activities.",
+    "focus": "Mathematics · Science · Academic learning",
+    "icon": "atom",
+    "published": true
+  },
+  {
+    "slug": "communications-media",
+    "number": "10",
+    "title": "Communications & Media Department",
+    "localTitle": "دیپارتمنت ارتباطات و رسانه",
+    "summary": "Supports GES communications, public relations, media activities, content creation and the presentation of the organization’s work.",
+    "focus": "Communications · Media · Public relations",
+    "icon": "megaphone",
+    "published": true
+  },
+  {
+    "slug": "partnerships-external-relations",
+    "number": "11",
+    "title": "Partnerships & External Relations Department",
+    "localTitle": "دیپارتمنت همکاری‌ها و روابط خارجی",
+    "summary": "Develops and supports relationships with educational institutions, organizations, community partners and international collaborators.",
+    "focus": "Partnerships · Institutional relations · Collaboration",
+    "icon": "handshake",
+    "published": true
+  },
+  {
+    "slug": "sports-development-athlete-support",
+    "number": "12",
+    "title": "Sports Development & Athlete Support Department",
+    "localTitle": "دیپارتمنت توسعه ورزش و حمایت از ورزشکاران",
+    "summary": "Encourages young athletes and sports teams through motivational activities, recognition celebrations, media coverage and promotion, and limited support for sports clothing and essential equipment according to GES resources.",
+    "focus": "Athlete encouragement · Recognition events · Media support · Limited sportswear assistance",
+    "icon": "sports",
+    "published": true
+  }
+]

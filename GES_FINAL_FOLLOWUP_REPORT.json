@@ -1,0 +1,25 @@
+{
+  "html_pages": 32,
+  "json_files_parsed": 27,
+  "navigation_pages_with_get_involved_panel": 29,
+  "six_menu_actions_checked_on_each_page": true,
+  "menu_href_targets_verified": true,
+  "impact_eyebrow_and_cta_links": "./impact.html",
+  "impact_page_exists": true,
+  "purpose_copy_updated_to_user_text": true,
+  "purpose_desktop_offsets_px": {
+    "heading_left": 14,
+    "copy_right": 14
+  },
+  "purpose_mobile_offset_reset": true,
+  "requested_icons": "Volunteer single person with raised hand; Ambassador globe+location pin; Partnership single hand",
+  "icon_color": "#123B5D across homepage cards, navigation panel and Get Involved page cards",
+  "get_involved_menu_panel": "light white/soft panel style, consistent with other dropdowns",
+  "menu_actions": "six clear CTA labels, whole cards remain anchors to their corresponding pages",
+  "homepage_get_involved_mobile": "one card per row",
+  "javascript_syntax": "passed (node --check)",
+  "json_syntax": "passed",
+  "html_tree_parse": "passed (BeautifulSoup parser; structural targets checked)",
+  "css_top_level_parse": "passed (0 top-level parse errors)",
+  "live_browser_visual_test": "not performed; local page navigation was blocked by the execution environment"
+}

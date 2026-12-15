@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Kabul",
+    "status": "GES coverage area · Head office",
+    "description": "Head office: Shahr-e Naw, Charahi Ansari, Kabul, Afghanistan.",
+    "published": true
+  },
+  {
+    "title": "Parwan",
+    "status": "GES coverage area",
+    "description": "Listed among the current GES coverage provinces.",
+    "published": true
+  },
+  {
+    "title": "Balkh",
+    "status": "GES coverage area",
+    "description": "Listed among the current GES coverage provinces.",
+    "published": true
+  },
+  {
+    "title": "Herat",
+    "status": "GES coverage area",
+    "description": "Listed among the current GES coverage provinces.",
+    "published": true
+  },
+  {
+    "title": "Kandahar",
+    "status": "GES coverage area",
+    "description": "Listed among the current GES coverage provinces.",
+    "published": true
+  },
+  {
+    "title": "Badakhshan",
+    "status": "GES coverage area",
+    "description": "Listed among the current GES coverage provinces.",
+    "published": true
+  },
+  {
+    "title": "Online & Digital Reach",
+    "status": "Online",
+    "description": "Learning, information and collaboration can connect with participants online, beyond the provinces shown on the map.",
+    "published": true
+  }
+]

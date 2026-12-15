@@ -1,0 +1,7 @@
+GES Afghanistan coverage map — source and attribution
+
+Province boundary geometry: geoBoundaries gbOpen, Afghanistan ADM1 (34 provinces), Boundary ID AFG-ADM1-12653393. Source boundary reference year: 2007. The boundaries were simplified for display in the website’s interactive SVG map.
+
+Attribution: Boundary data: geoBoundaries (https://www.geoboundaries.org).
+
+Limitations: this is a generalised cartographic reference and should not be used as a legal, cadastral, survey-grade, or navigation map. The highlighted provinces represent the coverage locations listed by GES on this page; they do not imply a separate office in each province.

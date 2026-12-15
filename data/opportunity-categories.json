@@ -1,0 +1,542 @@
+[
+  {
+    "id": "online-courses",
+    "name": "Online Courses",
+    "subcategories": [
+      {
+        "id": "free-online-courses",
+        "name": "Free Online Courses"
+      },
+      {
+        "id": "paid-online-courses",
+        "name": "Paid Online Courses"
+      },
+      {
+        "id": "certificate-courses",
+        "name": "Certificate Courses"
+      },
+      {
+        "id": "professional-courses",
+        "name": "Professional Courses"
+      },
+      {
+        "id": "self-paced-courses",
+        "name": "Self-Paced Courses"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "scholarships",
+    "name": "Scholarships",
+    "subcategories": [
+      {
+        "id": "fully-funded-scholarships",
+        "name": "Fully Funded Scholarships"
+      },
+      {
+        "id": "partially-funded-scholarships",
+        "name": "Partially Funded Scholarships"
+      },
+      {
+        "id": "undergraduate-scholarships",
+        "name": "Undergraduate Scholarships"
+      },
+      {
+        "id": "graduate-scholarships",
+        "name": "Graduate Scholarships"
+      },
+      {
+        "id": "school-scholarships",
+        "name": "School Scholarships"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "admissions-study-programs",
+    "name": "Admissions & Study Programs",
+    "subcategories": [
+      {
+        "id": "university-admissions",
+        "name": "University Admissions"
+      },
+      {
+        "id": "school-admissions",
+        "name": "School Admissions"
+      },
+      {
+        "id": "summer-schools",
+        "name": "Summer Schools"
+      },
+      {
+        "id": "short-term-study-programs",
+        "name": "Short-Term Study Programs"
+      },
+      {
+        "id": "preparatory-programs",
+        "name": "Preparatory Programs"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "internships",
+    "name": "Internships",
+    "subcategories": [
+      {
+        "id": "remote-internships",
+        "name": "Remote Internships"
+      },
+      {
+        "id": "on-site-internships",
+        "name": "On-Site Internships"
+      },
+      {
+        "id": "paid-internships",
+        "name": "Paid Internships"
+      },
+      {
+        "id": "unpaid-internships",
+        "name": "Unpaid Internships"
+      },
+      {
+        "id": "student-internships",
+        "name": "Student Internships"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "fellowships",
+    "name": "Fellowships",
+    "subcategories": [
+      {
+        "id": "academic-fellowships",
+        "name": "Academic Fellowships"
+      },
+      {
+        "id": "professional-fellowships",
+        "name": "Professional Fellowships"
+      },
+      {
+        "id": "research-fellowships",
+        "name": "Research Fellowships"
+      },
+      {
+        "id": "youth-fellowships",
+        "name": "Youth Fellowships"
+      },
+      {
+        "id": "leadership-fellowships",
+        "name": "Leadership Fellowships"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "jobs-employment",
+    "name": "Jobs & Employment",
+    "subcategories": [
+      {
+        "id": "remote-jobs",
+        "name": "Remote Jobs"
+      },
+      {
+        "id": "part-time-jobs",
+        "name": "Part-Time Jobs"
+      },
+      {
+        "id": "full-time-jobs",
+        "name": "Full-Time Jobs"
+      },
+      {
+        "id": "student-jobs",
+        "name": "Student Jobs"
+      },
+      {
+        "id": "entry-level-jobs",
+        "name": "Entry-Level Jobs"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "events-webinars-conferences",
+    "name": "Events, Webinars & Conferences",
+    "subcategories": [
+      {
+        "id": "webinars",
+        "name": "Webinars"
+      },
+      {
+        "id": "online-sessions",
+        "name": "Online Sessions"
+      },
+      {
+        "id": "conferences",
+        "name": "Conferences"
+      },
+      {
+        "id": "seminars",
+        "name": "Seminars"
+      },
+      {
+        "id": "workshops-summits",
+        "name": "Workshops & Summits"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "study-materials-resources",
+    "name": "Study Materials & Resources",
+    "subcategories": [
+      {
+        "id": "books-e-books",
+        "name": "Books & E-books"
+      },
+      {
+        "id": "pdfs-notes",
+        "name": "PDFs & Notes"
+      },
+      {
+        "id": "textbooks",
+        "name": "Textbooks"
+      },
+      {
+        "id": "learning-guides",
+        "name": "Learning Guides"
+      },
+      {
+        "id": "open-educational-resources",
+        "name": "Open Educational Resources"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "exam-preparation",
+    "name": "Exam Preparation",
+    "subcategories": [
+      {
+        "id": "ielts-preparation",
+        "name": "IELTS Preparation"
+      },
+      {
+        "id": "toefl-preparation",
+        "name": "TOEFL Preparation"
+      },
+      {
+        "id": "university-entrance-exams",
+        "name": "University Entrance Exams"
+      },
+      {
+        "id": "scholarship-exams",
+        "name": "Scholarship Exams"
+      },
+      {
+        "id": "practice-tests",
+        "name": "Practice Tests"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "digital-educational-tools",
+    "name": "Digital & Educational Tools",
+    "subcategories": [
+      {
+        "id": "ai-tools",
+        "name": "AI Tools"
+      },
+      {
+        "id": "design-tools",
+        "name": "Design Tools"
+      },
+      {
+        "id": "programming-tools",
+        "name": "Programming Tools"
+      },
+      {
+        "id": "productivity-tools",
+        "name": "Productivity Tools"
+      },
+      {
+        "id": "learning-platforms",
+        "name": "Learning Platforms"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "competitions-awards",
+    "name": "Competitions & Awards",
+    "subcategories": [
+      {
+        "id": "academic-competitions",
+        "name": "Academic Competitions"
+      },
+      {
+        "id": "essay-writing-contests",
+        "name": "Essay & Writing Contests"
+      },
+      {
+        "id": "design-competitions",
+        "name": "Design Competitions"
+      },
+      {
+        "id": "technology-coding-competitions",
+        "name": "Technology & Coding Competitions"
+      },
+      {
+        "id": "awards-recognition",
+        "name": "Awards & Recognition"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "grants-funding",
+    "name": "Grants & Funding",
+    "subcategories": [
+      {
+        "id": "project-grants",
+        "name": "Project Grants"
+      },
+      {
+        "id": "research-grants",
+        "name": "Research Grants"
+      },
+      {
+        "id": "travel-grants",
+        "name": "Travel Grants"
+      },
+      {
+        "id": "community-grants",
+        "name": "Community Grants"
+      },
+      {
+        "id": "startup-funding",
+        "name": "Startup Funding"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "exchange-international-programs",
+    "name": "Exchange & International Programs",
+    "subcategories": [
+      {
+        "id": "student-exchange",
+        "name": "Student Exchange"
+      },
+      {
+        "id": "cultural-exchange",
+        "name": "Cultural Exchange"
+      },
+      {
+        "id": "international-visits",
+        "name": "International Visits"
+      },
+      {
+        "id": "global-study-programs",
+        "name": "Global Study Programs"
+      },
+      {
+        "id": "international-delegations",
+        "name": "International Delegations"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "volunteering-community-engagement",
+    "name": "Volunteering & Community Engagement",
+    "subcategories": [
+      {
+        "id": "online-volunteering",
+        "name": "Online Volunteering"
+      },
+      {
+        "id": "on-site-volunteering",
+        "name": "On-Site Volunteering"
+      },
+      {
+        "id": "community-projects",
+        "name": "Community Projects"
+      },
+      {
+        "id": "youth-service",
+        "name": "Youth Service"
+      },
+      {
+        "id": "social-impact-initiatives",
+        "name": "Social Impact Initiatives"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "research-opportunities",
+    "name": "Research Opportunities",
+    "subcategories": [
+      {
+        "id": "research-projects",
+        "name": "Research Projects"
+      },
+      {
+        "id": "research-assistantships",
+        "name": "Research Assistantships"
+      },
+      {
+        "id": "research-collaboration",
+        "name": "Research Collaboration"
+      },
+      {
+        "id": "academic-publications",
+        "name": "Academic Publications"
+      },
+      {
+        "id": "research-training",
+        "name": "Research Training"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "youth-leadership-ambassador-programs",
+    "name": "Youth, Leadership & Ambassador Programs",
+    "subcategories": [
+      {
+        "id": "youth-leadership",
+        "name": "Youth Leadership"
+      },
+      {
+        "id": "global-ambassador-programs",
+        "name": "Global Ambassador Programs"
+      },
+      {
+        "id": "youth-networks",
+        "name": "Youth Networks"
+      },
+      {
+        "id": "youth-summits",
+        "name": "Youth Summits"
+      },
+      {
+        "id": "model-united-nations-mun",
+        "name": "Model United Nations (MUN)"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "entrepreneurship-startups",
+    "name": "Entrepreneurship & Startups",
+    "subcategories": [
+      {
+        "id": "startup-programs",
+        "name": "Startup Programs"
+      },
+      {
+        "id": "entrepreneurship-training",
+        "name": "Entrepreneurship Training"
+      },
+      {
+        "id": "business-incubators",
+        "name": "Business Incubators"
+      },
+      {
+        "id": "innovation-challenges",
+        "name": "Innovation Challenges"
+      },
+      {
+        "id": "business-mentorship",
+        "name": "Business Mentorship"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "career-development-mentorship",
+    "name": "Career Development & Mentorship",
+    "subcategories": [
+      {
+        "id": "career-guidance",
+        "name": "Career Guidance"
+      },
+      {
+        "id": "cv-resume-resources",
+        "name": "CV & Resume Resources"
+      },
+      {
+        "id": "interview-preparation",
+        "name": "Interview Preparation"
+      },
+      {
+        "id": "professional-mentorship",
+        "name": "Professional Mentorship"
+      },
+      {
+        "id": "career-skills",
+        "name": "Career Skills"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "language-learning",
+    "name": "Language Learning",
+    "subcategories": [
+      {
+        "id": "english-learning",
+        "name": "English Learning"
+      },
+      {
+        "id": "other-language-courses",
+        "name": "Other Language Courses"
+      },
+      {
+        "id": "language-exchange",
+        "name": "Language Exchange"
+      },
+      {
+        "id": "conversation-clubs",
+        "name": "Conversation Clubs"
+      },
+      {
+        "id": "language-certificates",
+        "name": "Language Certificates"
+      }
+    ],
+    "published": true
+  },
+  {
+    "id": "other-opportunities-resources",
+    "name": "Other Opportunities & Resources",
+    "subcategories": [
+      {
+        "id": "general-opportunities",
+        "name": "General Opportunities"
+      },
+      {
+        "id": "useful-websites",
+        "name": "Useful Websites"
+      },
+      {
+        "id": "educational-announcements",
+        "name": "Educational Announcements"
+      },
+      {
+        "id": "community-resources",
+        "name": "Community Resources"
+      },
+      {
+        "id": "uncategorized-resources",
+        "name": "Uncategorized Resources"
+      }
+    ],
+    "published": true
+  }
+]

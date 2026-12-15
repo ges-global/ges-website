@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Explore six ways to join, learn, volunteer, represent, partner with and support Global Elite Students." name="description"/><title>Get Involved | Global Elite Students</title><link href="assets/favicon.svg" rel="icon"/><link href="styles.css?v=ges-home-programs-images-getinvolved-20261213-v1" rel="stylesheet"/>
+<style>
+/* GES Get Involved — dedicated page design */
+.gi-page{--gi-navy:#123B5D;--gi-teal:#159A9C;--gi-gold:#F2B84B;--gi-ink:#17202A;--gi-muted:#617482;--gi-line:#e4ebee;--gi-soft:#f4f8f8;color:var(--gi-ink)}
+.gi-page .gi-wrap{width:min(1160px,calc(100% - 44px));margin-inline:auto}
+.gi-hero{position:relative;overflow:hidden;padding:54px 0 48px;background:radial-gradient(circle at 82% 25%,rgba(21,154,156,.12),transparent 30%),linear-gradient(135deg,#f5f8f8 0%,#fff 55%,#f7f5ef 100%);border-bottom:1px solid var(--gi-line)}
+.gi-hero:before,.gi-hero:after{content:"";position:absolute;border-radius:50%;pointer-events:none;filter:blur(1px)}
+.gi-hero:before{width:320px;height:320px;right:-140px;top:-170px;border:1px solid rgba(21,154,156,.16)}
+.gi-hero:after{width:230px;height:230px;left:-120px;bottom:-160px;border:1px solid rgba(242,184,75,.24)}
+.gi-hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(420px,.98fr);align-items:center;gap:42px}
+.gi-breadcrumb{font-size:12px;color:#71818b;margin:0 0 22px}.gi-breadcrumb a{color:var(--gi-teal);font-weight:700}
+.gi-kicker{display:inline-flex;align-items:center;gap:9px;margin:0 0 14px;color:var(--gi-teal);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.gi-kicker:before{content:"";width:25px;height:2px;background:var(--gi-gold);border-radius:2px}
+.gi-hero h1{max-width:650px;margin:0;color:var(--gi-navy);font:800 clamp(38px,4.8vw,62px)/1.04 Manrope,'DM Sans',Arial,sans-serif;letter-spacing:-.045em}
+.gi-hero h1 span{color:var(--gi-teal)}
+.gi-hero-copy{max-width:570px;margin:20px 0 0;color:#536875;font-size:16px;line-height:1.85}
+.gi-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}
+.gi-hero-actions .btn{min-height:46px;display:inline-flex;align-items:center;justify-content:center;padding:11px 19px;border-radius:10px;font-weight:800}
+.gi-btn-outline{border:1px solid #c9d9dc;background:#fff;color:var(--gi-navy)}.gi-btn-outline:hover{border-color:var(--gi-teal);color:var(--gi-teal)}
+.gi-hero-note{margin:18px 0 0;font-size:12px;color:#788791}
+.gi-motion-board{position:relative;min-height:340px;padding:18px;border:1px solid rgba(18,59,93,.09);border-radius:26px;background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(242,247,247,.88));box-shadow:0 24px 60px rgba(18,59,93,.10);isolation:isolate}
+.gi-motion-board:before{content:"";position:absolute;inset:14% 12%;border:1px dashed rgba(21,154,156,.24);border-radius:50%;z-index:-1}
+.gi-motion-board:after{content:"";position:absolute;width:175px;height:175px;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(21,154,156,.10),rgba(242,184,75,.06) 62%,transparent 70%);z-index:-1}
+.gi-motion-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,1fr);gap:15px;height:100%;min-height:300px;align-items:center}
+.gi-motion-item{min-height:130px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;border:1px solid rgba(18,59,93,.08);border-radius:17px;background:rgba(255,255,255,.88);box-shadow:0 9px 24px rgba(18,59,93,.06);}
+.gi-motion-item:nth-child(even){}.gi-motion-item:hover{border-color:rgba(21,154,156,.38);box-shadow:0 14px 28px rgba(18,59,93,.11)}
+.gi-motion-item svg{width:54px;height:54px;overflow:visible}.gi-motion-item span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:var(--gi-navy)}
+.gi-svg-line{fill:none;stroke:var(--gi-teal);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.gi-svg-gold{fill:none;stroke:var(--gi-gold);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.gi-svg-fill{fill:rgba(21,154,156,.12);stroke:var(--gi-teal);stroke-width:2}
+.gi-book-page{transform-origin:27px 28px;}.gi-heart-pulse{transform-origin:27px 29px;}.gi-coin{}.gi-globe{transform-origin:28px 28px;}.gi-people-dot{}.gi-link-pulse{}
+
+
+
+
+
+
+
+
+.gi-paths{padding:62px 0 58px;background:#fff}
+.gi-section-head{max-width:760px;margin:0 auto 30px;text-align:center}
+.gi-section-head .gi-kicker{justify-content:center}.gi-section-head h2{margin:0;color:var(--gi-navy);font:800 clamp(28px,3vw,38px)/1.2 Manrope,'DM Sans',Arial,sans-serif;letter-spacing:-.025em}
+.gi-section-head p{margin:12px auto 0;color:var(--gi-muted);font-size:15px;line-height:1.75;max-width:680px}
+.gi-path-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.gi-path-card{--accent:var(--gi-teal);position:relative;display:flex;flex-direction:column;min-width:0;min-height:326px;padding:22px 22px 20px;border:1px solid var(--gi-line);border-radius:18px;background:linear-gradient(180deg,#fff 0%,#fcfefe 100%);box-shadow:0 7px 22px rgba(18,59,93,.045);text-decoration:none;overflow:hidden;}
+.gi-path-card:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--accent),rgba(242,184,75,.88));transform:scaleX(.38);transform-origin:left;}
+.gi-path-card:after{content:"";position:absolute;width:140px;height:140px;right:-74px;top:-78px;border-radius:50%;background:var(--accent);opacity:.045;}
+.gi-path-card:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--accent) 32%,white);box-shadow:0 18px 38px rgba(18,59,93,.11)}.gi-path-card:hover:before{transform:scaleX(1)}.gi-path-card:hover:after{transform:scale(1.35);opacity:.08}
+.gi-path-card:focus-visible{outline:3px solid rgba(21,154,156,.35);outline-offset:3px}
+.gi-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.gi-card-index{font:800 11px/1 Manrope,Arial,sans-serif;letter-spacing:.12em;color:#91a1aa}
+.gi-card-visual{width:68px;height:68px;display:grid;place-items:center;border-radius:17px;background:color-mix(in srgb,var(--accent) 10%,white);color:var(--accent)}
+.gi-card-visual svg{width:39px;height:39px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.gi-path-card:hover .gi-card-visual svg{transform:translateY(-3px) scale(1.06)}
+.gi-card-tag{margin:0 0 7px;color:var(--accent);font-size:10px;line-height:1.4;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.gi-path-card h3{margin:0;color:var(--gi-navy);font:800 20px/1.3 Manrope,'DM Sans',Arial,sans-serif;letter-spacing:-.02em}
+.gi-path-card p{margin:10px 0 18px;color:#5d6f7a;font-size:14px;line-height:1.75}
+.gi-card-link{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid #edf1f2;color:var(--gi-navy);font-size:13px;font-weight:800}
+.gi-card-arrow{width:30px;height:30px;flex:0 0 30px;display:grid;place-items:center;border-radius:50%;background:color-mix(in srgb,var(--accent) 11%,white);color:var(--accent);}
+.gi-path-card:hover .gi-card-arrow{transform:translateX(4px);background:color-mix(in srgb,var(--accent) 18%,white)}
+.gi-path-card.member{--accent:#159a9c}.gi-path-card.student{--accent:#3d83b8}.gi-path-card.volunteer{--accent:#d39b35}.gi-path-card.ambassador{--accent:#5c80aa}.gi-path-card.partner{--accent:#288b75}.gi-path-card.support{--accent:#c47b54}
+.gi-steps{padding:48px 0 52px;background:var(--gi-soft);border-block:1px solid #e8eeee}
+.gi-steps-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.gi-step{display:flex;gap:14px;align-items:flex-start;padding:18px 18px;background:#fff;border:1px solid #e3ebed;border-radius:15px}
+.gi-step-num{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border-radius:12px;background:#eaf5f4;color:var(--gi-teal);font:800 13px Manrope,Arial,sans-serif}
+.gi-step h3{margin:1px 0 5px;color:var(--gi-navy);font-size:15px}.gi-step p{margin:0;color:var(--gi-muted);font-size:13px;line-height:1.65}
+.gi-bottom-cta{padding:46px 0 52px}.gi-cta-panel{position:relative;overflow:hidden;padding:35px 38px;border-radius:22px;background:linear-gradient(120deg,#123B5D,#174c69 68%,#176d70);color:#fff;box-shadow:0 18px 42px rgba(18,59,93,.16)}
+.gi-cta-panel:after{content:"";position:absolute;width:230px;height:230px;right:-65px;top:-130px;border:1px solid rgba(255,255,255,.2);border-radius:50%;box-shadow:0 0 0 24px rgba(255,255,255,.035),0 0 0 48px rgba(255,255,255,.025)}
+.gi-cta-panel h2{position:relative;z-index:1;margin:0;color:#fff;font:800 clamp(24px,3vw,34px)/1.2 Manrope,'DM Sans',Arial,sans-serif}.gi-cta-panel p{position:relative;z-index:1;max-width:690px;margin:11px 0 0;color:rgba(255,255,255,.82);line-height:1.75;font-size:14px}.gi-cta-panel .btn{position:relative;z-index:1;margin-top:20px}
+.gi-reveal{opacity:1;transform:none;}
+.gi-motion-ready .gi-reveal:not(.is-visible){opacity:0;transform:translateY(18px)}.gi-reveal.is-visible{opacity:1;transform:translateY(0)}
+@media(max-width:980px){.gi-hero-grid{grid-template-columns:1fr;gap:30px}.gi-hero-copy{max-width:740px}.gi-motion-board{max-width:720px;width:100%;margin:auto}.gi-path-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gi-steps-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.gi-page .gi-wrap{width:min(100% - 30px,560px)}.gi-hero{padding:32px 0 34px}.gi-hero-grid{gap:24px}.gi-breadcrumb{margin-bottom:16px}.gi-hero h1{font-size:clamp(34px,10vw,44px)}.gi-hero-copy{font-size:14px;line-height:1.75;margin-top:14px}.gi-hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:20px}.gi-hero-actions .btn{font-size:12px;padding:10px 9px;min-height:43px}.gi-motion-board{min-height:260px;padding:11px;border-radius:19px}.gi-motion-grid{min-height:236px;gap:9px}.gi-motion-item{min-height:108px;border-radius:13px;gap:6px}.gi-motion-item svg{width:43px;height:43px}.gi-motion-item span{font-size:9px}.gi-paths{padding:42px 0}.gi-section-head{margin-bottom:23px;text-align:left}.gi-section-head .gi-kicker{justify-content:flex-start}.gi-section-head h2{font-size:27px}.gi-section-head p{font-size:13px;margin-top:8px}.gi-path-grid{grid-template-columns:1fr;gap:13px}.gi-path-card{min-height:0;padding:17px 17px 15px;border-radius:15px}.gi-card-top{margin-bottom:11px}.gi-card-visual{width:57px;height:57px;border-radius:14px}.gi-card-visual svg{width:34px;height:34px}.gi-path-card h3{font-size:18px}.gi-path-card p{font-size:13px;line-height:1.65;margin:8px 0 12px}.gi-card-link{padding-top:11px;font-size:12px}.gi-steps{padding:36px 0}.gi-steps-grid{grid-template-columns:1fr;gap:10px}.gi-step{padding:15px}.gi-bottom-cta{padding:34px 0 40px}.gi-cta-panel{padding:25px 21px;border-radius:17px}.gi-cta-panel p{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.gi-motion-board:before,.gi-motion-item,.gi-book-page,.gi-heart-pulse,.gi-coin,.gi-globe,.gi-people-dot,.gi-link-pulse{}.gi-reveal,.gi-motion-ready .gi-reveal:not(.is-visible){opacity:1;transform:none;}.gi-path-card,.gi-card-visual svg,.gi-card-arrow{}}
+
+/* Refined six-pathway animated showcase — Get Involved hero */
+.gi-motion-board.gi-showcase{min-height:430px;padding:42px 20px 18px;border:1px solid rgba(18,59,93,.10);border-radius:28px;background:radial-gradient(circle at 50% 45%,rgba(21,154,156,.11),transparent 45%),linear-gradient(145deg,#ffffff 0%,#f3f8f8 56%,#fffaf0 100%);box-shadow:0 26px 64px rgba(18,59,93,.12);isolation:isolate}
+.gi-motion-board.gi-showcase:before{inset:10% 8%;border:1px dashed rgba(21,154,156,.23);border-radius:48%;}
+.gi-motion-board.gi-showcase:after{width:225px;height:225px;opacity:.85;background:radial-gradient(circle,rgba(21,154,156,.12),rgba(242,184,75,.075) 56%,transparent 72%)}
+.gi-showcase-orbit{position:absolute;z-index:-1;pointer-events:none;border:1px solid rgba(242,184,75,.18);border-radius:50%;left:50%;top:51%;transform:translate(-50%,-50%)}
+.gi-showcase-orbit-one{width:74%;height:70%;}
+.gi-showcase-orbit-two{width:48%;height:48%;border-style:dotted;border-color:rgba(21,154,156,.17);}
+.gi-showcase-heading{position:absolute;z-index:2;top:16px;left:22px;right:22px;display:flex;align-items:center;gap:8px;color:#72858e;font-size:9px;font-weight:900;letter-spacing:.17em}
+.gi-showcase-heading b{margin-left:auto;color:#c29a4a;font:900 10px Manrope,Arial,sans-serif;letter-spacing:.2em}
+.gi-showcase-live-dot{width:7px;height:7px;border-radius:50%;background:#159a9c;box-shadow:0 0 0 4px rgba(21,154,156,.10);}
+.gi-motion-board.gi-showcase .gi-motion-grid{position:relative;z-index:1;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(150px,1fr));gap:12px;min-height:345px;padding-top:5px;align-items:stretch}
+.gi-motion-board.gi-showcase .gi-motion-item{position:relative;min-width:0;min-height:150px;padding:14px 8px 11px;gap:5px;border:1px solid rgba(18,59,93,.09);border-radius:19px;background:linear-gradient(160deg,rgba(255,255,255,.98),rgba(249,252,252,.90));box-shadow:0 10px 25px rgba(18,59,93,.065);overflow:hidden;backdrop-filter:blur(6px)}
+.gi-motion-board.gi-showcase .gi-motion-item:nth-child(even){}
+.gi-motion-board.gi-showcase .gi-motion-item:before{content:"";position:absolute;width:94px;height:94px;top:-52px;right:-40px;border-radius:50%;background:var(--show-accent,rgba(21,154,156,.18));opacity:.22;filter:blur(2px);}
+.gi-motion-board.gi-showcase .gi-motion-item:after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:2px;border-radius:3px;background:linear-gradient(90deg,transparent,var(--show-accent,#159a9c),transparent);opacity:.55}
+.gi-motion-board.gi-showcase .gi-motion-item:hover{transform:translateY(-5px);border-color:color-mix(in srgb,var(--show-accent,#159a9c) 38%,white);box-shadow:0 16px 30px rgba(18,59,93,.12)}
+.gi-motion-board.gi-showcase .gi-motion-item:hover:before{transform:scale(1.45);opacity:.35}
+.gi-motion-member{--show-accent:rgba(21,154,156,.7)}.gi-motion-learning{--show-accent:rgba(61,131,184,.72)}.gi-motion-volunteer{--show-accent:rgba(211,155,53,.78)}.gi-motion-ambassador{--show-accent:rgba(92,128,170,.75)}.gi-motion-partner{--show-accent:rgba(40,139,117,.75)}.gi-motion-support{--show-accent:rgba(196,123,84,.78)}
+.gi-motion-number{position:absolute;top:10px;left:11px;color:#9aabb2;font:800 9px/1 Manrope,Arial,sans-serif;letter-spacing:.1em}
+.gi-motion-icon{position:relative;z-index:1;width:68px;height:68px;display:grid;place-items:center;margin:4px auto 2px;border-radius:22px;background:color-mix(in srgb,var(--show-accent,#159a9c) 10%,white);box-shadow:inset 0 0 0 1px rgba(255,255,255,.7)}
+.gi-motion-icon svg{width:62px;height:62px;overflow:visible}
+.gi-motion-label{position:relative;z-index:1;font-size:11px!important;line-height:1.2;letter-spacing:.045em!important;color:#123b5d!important;font-weight:900!important}
+.gi-motion-item small{position:relative;z-index:1;color:#81919a;font-size:8px;line-height:1.3;font-weight:800;letter-spacing:.10em;text-align:center}
+.gi-showcase-footer{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:10px;margin:11px 0 0;color:#84949a;font-size:8px;font-weight:900;letter-spacing:.18em}
+.gi-showcase-footer i{width:4px;height:4px;border-radius:50%;background:#f2b84b;box-shadow:0 0 0 3px rgba(242,184,75,.12)}
+.gi-member-main{transform-origin:36px 21px;}.gi-member-side{transform-origin:center;}.gi-member-right{}.gi-member-left{}.gi-member-spark{}.gi-member-orbit-dot{transform-origin:36px 36px;}
+.gi-page-right{transform-origin:36px 39px;}.gi-learning-spark{}
+.gi-volunteer-heart{transform-origin:36px 34px;}.gi-volunteer-ray{}
+.gi-ambassador-globe{transform-origin:34px 37px;}.gi-ambassador-pin{transform-origin:55px 19px;}.gi-ambassador-pulse{}
+.gi-partner-grip{transform-origin:36px 38px;}.gi-partner-spark{}
+.gi-support-coin-stack{}.gi-support-heart{transform-origin:17px 23px;}
+
+
+
+
+
+
+
+
+@media(max-width:980px){.gi-motion-board.gi-showcase{max-width:760px;min-height:420px}.gi-motion-board.gi-showcase .gi-motion-grid{min-height:340px}}
+@media(max-width:620px){.gi-motion-board.gi-showcase{min-height:0;padding:39px 11px 13px;border-radius:20px}.gi-motion-board.gi-showcase:before{inset:14% 7%}.gi-motion-board.gi-showcase:after{width:160px;height:160px}.gi-showcase-orbit-one{width:88%;height:72%}.gi-showcase-orbit-two{width:56%;height:45%}.gi-showcase-heading{top:14px;left:15px;right:15px;font-size:8px}.gi-motion-board.gi-showcase .gi-motion-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(112px,1fr));gap:9px;min-height:0;padding-top:2px}.gi-motion-board.gi-showcase .gi-motion-item{min-height:112px;padding:11px 7px 9px;border-radius:15px;gap:4px}.gi-motion-icon{width:55px;height:55px;border-radius:17px;margin:2px auto 1px}.gi-motion-icon svg{width:51px;height:51px}.gi-motion-label{font-size:10px!important}.gi-motion-item small{font-size:7px}.gi-motion-number{top:8px;left:9px;font-size:8px}.gi-showcase-footer{margin-top:10px;font-size:7px;gap:8px}}
+@media(prefers-reduced-motion:reduce){.gi-motion-board.gi-showcase:before,.gi-showcase-orbit,.gi-showcase-live-dot,.gi-motion-board.gi-showcase .gi-motion-item,.gi-motion-board.gi-showcase .gi-motion-icon svg *{}.gi-motion-board.gi-showcase .gi-motion-item,.gi-motion-board.gi-showcase .gi-motion-item:hover{transform:none!important;}}
+
+</style>
+<style>
+/* Final Get Involved refinements */
+.gi-hero{padding:38px 0 34px}.gi-hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:34px}.gi-hero h1{font-size:clamp(36px,4.2vw,55px)}.gi-hero-copy{font-size:14px;line-height:1.75;margin-top:14px}.gi-hero-actions{margin-top:21px}.gi-motion-board.gi-showcase{min-height:315px;padding:34px 15px 13px;border-radius:22px;box-shadow:0 17px 40px rgba(18,59,93,.09)}.gi-motion-board.gi-showcase:after{width:160px;height:160px}.gi-showcase-heading{top:12px;left:16px;right:16px;font-size:8px}.gi-motion-board.gi-showcase .gi-motion-grid{grid-template-rows:repeat(2,minmax(102px,1fr));gap:9px;min-height:218px;padding-top:0}.gi-motion-board.gi-showcase .gi-motion-item{min-height:100px;padding:7px 5px 6px;border-radius:14px;gap:3px}.gi-motion-number{top:7px;left:8px;font-size:8px}.gi-motion-icon{width:49px;height:49px;margin:2px auto 0;border-radius:15px}.gi-motion-icon svg{width:45px;height:45px}.gi-motion-label{font-size:10px!important}.gi-motion-item small{font-size:7px}.gi-showcase-footer{margin-top:7px;font-size:7px;gap:8px}
+.gi-section-head p{font-size:13px}.gi-paths{padding:48px 0 54px}.gi-path-grid{gap:16px}.gi-path-card{min-height:300px;padding:19px 20px 17px}.gi-card-visual{width:62px;height:62px}.gi-card-visual svg{width:36px;height:36px}.gi-card-animated svg{}.gi-path-card:nth-child(2n) .gi-card-animated svg{}.gi-path-card:nth-child(3n) .gi-card-animated svg{}
+.gi-process-flow{padding:43px 0 46px}.gi-process-flow .gi-section-head{margin-bottom:22px}.gi-process-flow .gi-steps-grid{gap:16px;align-items:stretch}.gi-process-flow .gi-step-visual-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:0;min-height:335px;padding:18px 19px 17px;border:1px solid #e1e9ea;border-radius:17px;background:#fff;box-shadow:0 8px 24px rgba(18,59,93,.055);overflow:hidden}.gi-process-flow .gi-step-visual-card:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#159a9c,#f2b84b)}.gi-step-art{width:100%;height:112px;display:grid;place-items:center;margin:1px 0 8px;border-radius:13px;background:linear-gradient(145deg,#f5f9f9,#fffaf1)}.gi-step-art svg{width:145px;height:104px;overflow:visible}.gi-step-num{position:absolute;top:16px;right:17px;width:31px;height:31px;border-radius:10px;font-size:11px}.gi-process-flow .gi-step-visual-card h3{margin:4px 0 7px;color:#123b5d;font-size:17px}.gi-process-flow .gi-step-visual-card p{margin:0 0 12px;color:#637783;font-size:12px;line-height:1.65}.gi-step-actions{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 11px}.gi-step-actions a{padding:6px 9px;border:1px solid #dceaea;border-radius:99px;background:#f6fbfa;color:#277d7e;font-size:10px;font-weight:800;text-decoration:none;}.gi-step-actions a:hover{background:#e8f5f2;transform:translateY(-2px)}.gi-step-more{margin-top:auto;display:inline-flex;align-items:center;gap:8px;color:#123b5d;font-size:11px;font-weight:900;text-decoration:none}.gi-step-more span{color:#159a9c;font-size:15px}.gi-mini-list{display:grid;gap:5px;margin:0 0 11px}.gi-mini-list span{position:relative;padding-left:15px;color:#617680;font-size:10px;line-height:1.5}.gi-mini-list span:before{content:"✓";position:absolute;left:0;color:#159a9c;font-weight:900}.gi-flow-dot{}.gi-form-check{stroke-dasharray:30;stroke-dashoffset:30;}.gi-form-spark{}.gi-review-check{stroke-dasharray:30;stroke-dashoffset:30;}.gi-review-mail{transform-origin:128px 93px;}
+@media(max-width:980px){.gi-hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,.9fr)}.gi-motion-board.gi-showcase{min-height:300px}.gi-motion-board.gi-showcase .gi-motion-grid{min-height:208px;grid-template-rows:repeat(2,minmax(96px,1fr))}.gi-process-flow .gi-steps-grid{grid-template-columns:1fr 1fr}.gi-process-flow .gi-step-visual-card:last-child{grid-column:1/-1;min-height:290px}}
+@media(max-width:700px){.gi-hero{padding:31px 0}.gi-hero-grid{grid-template-columns:1fr;gap:20px}.gi-hero h1{font-size:clamp(34px,9vw,44px)}.gi-hero-copy{font-size:13px}.gi-motion-board.gi-showcase{min-height:252px;padding:30px 10px 10px;border-radius:17px}.gi-showcase-heading{top:10px;left:12px;right:12px;font-size:7px}.gi-motion-board.gi-showcase .gi-motion-grid{min-height:185px;grid-template-rows:repeat(2,minmax(82px,1fr));gap:7px}.gi-motion-board.gi-showcase .gi-motion-item{min-height:82px;padding:5px 3px 4px;border-radius:11px}.gi-motion-icon{width:39px;height:39px;border-radius:12px}.gi-motion-icon svg{width:36px;height:36px}.gi-motion-label{font-size:9px!important}.gi-motion-item small{font-size:6px}.gi-motion-number{top:6px;left:6px;font-size:7px}.gi-showcase-footer{font-size:6px;margin-top:5px}.gi-process-flow{padding:34px 0}.gi-process-flow .gi-steps-grid{grid-template-columns:1fr;gap:11px}.gi-process-flow .gi-step-visual-card,.gi-process-flow .gi-step-visual-card:last-child{min-height:0;padding:15px 16px}.gi-step-art{height:95px}.gi-step-art svg{width:132px;height:92px}.gi-process-flow .gi-step-visual-card:last-child{grid-column:auto}.gi-paths{padding:38px 0}.gi-path-card{min-height:0}}
+@media(prefers-reduced-motion:reduce){.gi-card-animated svg,.gi-flow-dot,.gi-form-check,.gi-form-spark,.gi-review-check,.gi-review-mail,.gi-review-signature{}.gi-form-check,.gi-review-check,.gi-review-signature{stroke-dashoffset:0}}.gi-review-signature{stroke-dashoffset:38;}
+</style>
+<style id="ges-get-involved-final-refinements">
+/* Six pathways: open, unboxed layout with outline illustrations. */
+.gi-motion-board.gi-showcase{min-height:0;padding:42px 18px 10px;border:0;border-radius:0;background:transparent;box-shadow:none}
+.gi-motion-board.gi-showcase:after{display:none}
+.gi-motion-board.gi-showcase:before{inset:12% 8%;border:1px dashed rgba(21,154,156,.18);background:none}
+.gi-motion-board.gi-showcase .gi-motion-item{min-height:145px;padding:9px 6px 7px;border:0;border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none;overflow:visible}
+.gi-motion-board.gi-showcase .gi-motion-item:before,.gi-motion-board.gi-showcase .gi-motion-item:after{display:none}
+.gi-motion-board.gi-showcase .gi-motion-item:hover{border:0;box-shadow:none;transform:translateY(-4px)}
+.gi-motion-icon{width:76px;height:76px;margin:3px auto 4px;border-radius:0;background:transparent;box-shadow:none}
+.gi-motion-icon svg{width:72px;height:72px}
+.gi-motion-board.gi-showcase .gi-svg-fill{fill:none!important;stroke:#159a9c!important;stroke-width:2.15;stroke-linecap:round;stroke-linejoin:round}
+.gi-motion-board.gi-showcase .gi-svg-line{fill:none!important;stroke:#123b5d!important;stroke-width:2.15;stroke-linecap:round;stroke-linejoin:round}
+.gi-motion-board.gi-showcase .gi-svg-gold{fill:none!important;stroke:#d39b35!important;stroke-width:2.15;stroke-linecap:round;stroke-linejoin:round}
+.gi-motion-number{top:3px;left:6px;font-size:11px;color:#71858d}
+.gi-motion-label{font-size:16px!important;line-height:1.25;letter-spacing:.015em!important;color:#123b5d!important;font-weight:900!important;text-transform:none!important}
+.gi-motion-item small{font-size:11px;line-height:1.4;color:#657985;letter-spacing:.08em}
+.gi-showcase-heading{font-size:11px;letter-spacing:.14em}
+.gi-showcase-heading b{font-size:11px}
+@media(max-width:620px){
+ .gi-motion-board.gi-showcase{padding:35px 4px 4px;border:0;border-radius:0;background:transparent;box-shadow:none}
+ .gi-motion-board.gi-showcase:before{inset:13% 4%}
+ .gi-motion-board.gi-showcase .gi-motion-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(100px,1fr));gap:5px;min-height:0}
+ .gi-motion-board.gi-showcase .gi-motion-item{min-height:100px;padding:7px 3px 5px}
+ .gi-motion-icon{width:58px;height:58px;margin:1px auto 2px}
+ .gi-motion-icon svg{width:56px;height:56px}
+ .gi-motion-label{font-size:13px!important;text-transform:none!important}
+ .gi-motion-item small{font-size:9px}
+ .gi-motion-number{top:3px;left:4px;font-size:9px}
+ .gi-showcase-heading{font-size:8px}
+}
+/* Process illustrations use the same outline-only visual language. */
+.gi-step-art svg [fill]:not([fill="none"]){fill:none!important}
+.gi-step-art svg [fill]:not([fill="none"]):not([stroke]){stroke:#159a9c!important;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* Step 02 is a visual-only example with two animated fields: name and signature. */
+.gi-step-art.gi-demo-art{height:112px;padding:5px 8px;background:linear-gradient(145deg,#f3f9f8,#fff);box-sizing:border-box}
+.gi-name-sign-demo{width:min(100%,245px);display:grid;gap:6px;padding:8px 10px;border:1px solid #b8d8d6;border-radius:11px;background:#fff;box-shadow:0 5px 13px rgba(18,59,93,.07);font-family:Inter,'DM Sans',Arial,sans-serif;text-align:left}
+.gi-demo-field{display:grid;gap:3px;min-width:0}
+.gi-demo-label{color:#123b5d;font-size:8px;font-weight:900;letter-spacing:.03em}
+.gi-demo-input{height:19px;display:flex;align-items:center;padding:0 6px;border:1px solid #cbdedd;border-radius:5px;background:#fbfdfd;color:#294f5b;font:600 9px Inter,Arial,sans-serif;overflow:hidden}
+.gi-typewriter-name{display:inline-block;width:0;max-width:100%;overflow:hidden;white-space:nowrap;border-right:1px solid #159a9c;font-family:monospace;font-size:9px;}
+.gi-demo-signature{height:24px;display:flex;align-items:center;padding:0 4px;border-bottom:1px solid #9db9b8}
+.gi-demo-signature svg{width:100%;height:24px;overflow:visible}
+.gi-signature-stroke{fill:none;stroke:#159a9c;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:100;}
+
+
+.gi-step-choice .gi-choice-core{fill:#e7f4f1!important;stroke:#159a9c!important}
+.gi-step-choice .gi-choice-center{fill:#b77916!important;stroke:#b77916!important}
+.gi-step-choice svg .gi-flow-dot{stroke:#b77916!important}
+.gi-step-review svg .gi-review-person,.gi-step-review svg .gi-review-screen,.gi-step-review svg .gi-review-lines{fill:none;stroke:#123b5d;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.gi-step-review svg .gi-review-check{fill:none;stroke:#159a9c;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28;stroke-dashoffset:28;}
+.gi-step-review svg .gi-review-flight{fill:none;stroke:#b77916;stroke-width:1.5;stroke-dasharray:3 4;stroke-linecap:round;opacity:.8;}
+.gi-step-review svg .gi-review-plane{fill:none;stroke:#b77916;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transform-box:fill-box;transform-origin:center;}
+
+
+@media(max-width:700px){.gi-step-art.gi-demo-art{height:112px}.gi-name-sign-demo{width:min(100%,280px)}}
+@media(prefers-reduced-motion:reduce){.gi-motion-board.gi-showcase .gi-motion-item,.gi-typewriter-name,.gi-signature-stroke,.gi-step-review svg .gi-review-check,.gi-step-review svg .gi-review-flight,.gi-step-review svg .gi-review-plane{}.gi-typewriter-name{width:11ch}.gi-signature-stroke,.gi-step-review svg .gi-review-check{stroke-dashoffset:0}}
+
+</style>
+<style id="ges-get-involved-visibility-refinements">
+/* Improve the six-path heading, labels and outlines without adding filled cards. */
+.gi-showcase-heading{font-size:14px!important;line-height:1.4;color:#123b5d;font-weight:900;letter-spacing:.12em}
+.gi-showcase-heading b{font-size:13px!important;color:#159a9c;letter-spacing:.12em}
+.gi-showcase-live-dot{background:#159a9c;box-shadow:0 0 0 4px rgba(21,154,156,.17)}
+.gi-motion-board.gi-showcase .gi-motion-icon{width:82px;height:82px;background:transparent!important;box-shadow:none!important;border-radius:0}
+.gi-motion-board.gi-showcase .gi-motion-icon svg{width:78px;height:78px}
+.gi-motion-board.gi-showcase .gi-svg-fill{fill:none!important;stroke:#159a9c!important;stroke-width:2.6!important;stroke-linecap:round;stroke-linejoin:round}
+.gi-motion-board.gi-showcase .gi-svg-line{fill:none!important;stroke:#123b5d!important;stroke-width:2.6!important;stroke-linecap:round;stroke-linejoin:round}
+.gi-motion-board.gi-showcase .gi-svg-gold{fill:none!important;stroke:#b77916!important;stroke-width:2.6!important;stroke-linecap:round;stroke-linejoin:round}
+.gi-motion-number{color:#526b78!important;font-size:12px!important}
+.gi-motion-label{font-size:17px!important;line-height:1.3;color:#123b5d!important;font-weight:900!important}
+.gi-motion-item small{font-size:10px!important;line-height:1.45;color:#526b78!important;font-weight:800;letter-spacing:.06em}
+.gi-showcase-footer{font-size:9px;color:#526b78}
+@media(max-width:620px){.gi-showcase-heading{font-size:11px!important;letter-spacing:.08em!important}.gi-showcase-heading b{font-size:10px!important}.gi-motion-board.gi-showcase .gi-motion-icon{width:62px;height:62px}.gi-motion-board.gi-showcase .gi-motion-icon svg{width:60px;height:60px}.gi-motion-label{font-size:14.5px!important}.gi-motion-item small{font-size:10px!important}.gi-motion-number{font-size:10px!important}}
+</style>
+<link data-ges-global-typography="true" href="ges-typography.css?v=ges-anafae-balanced-scale-20261205" rel="stylesheet"/>
+<style id="ges-single-page-application-note">
+.gi-application-note{padding:34px 0 42px;background:linear-gradient(135deg,#f4f8f8,#fff 60%,#fbf7ef);border-top:1px solid #e4ebee;border-bottom:1px solid #e4ebee}
+.gi-application-note-inner{display:grid;grid-template-columns:68px minmax(0,1fr) auto;align-items:center;gap:22px;padding:24px 26px;border:1px solid rgba(18,59,93,.10);border-radius:20px;background:#fff;box-shadow:0 12px 34px rgba(18,59,93,.06)}
+.gi-application-note-icon{width:62px;height:62px;display:grid;place-items:center;border-radius:17px;background:#eaf5f4;color:#159a9c}
+.gi-application-note-icon svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.gi-application-note-copy .gi-kicker{margin-bottom:7px}.gi-application-note-copy h2{margin:0;color:#123b5d;font:800 clamp(22px,2.7vw,30px)/1.2 Manrope,'DM Sans',Arial,sans-serif;letter-spacing:-.025em}.gi-application-note-copy>p:last-child{max-width:770px;margin:9px 0 0;color:#617482;font-size:13px;line-height:1.75}.gi-application-note-inner>.btn{white-space:nowrap}
+@media(max-width:760px){.gi-application-note{padding:25px 0 30px}.gi-application-note-inner{grid-template-columns:52px minmax(0,1fr);gap:14px;padding:18px;border-radius:16px}.gi-application-note-icon{width:50px;height:50px;border-radius:14px}.gi-application-note-icon svg{width:28px;height:28px}.gi-application-note-copy h2{font-size:22px}.gi-application-note-copy>p:last-child{font-size:12px}.gi-application-note-inner>.btn{grid-column:1/-1;width:100%;justify-content:center}}
+</style>
+<link href="assets/ges-get-involved-polish.css?v=ges-polish-20261210" rel="stylesheet"/>
+<style id="ges-get-involved-visible-motion">
+/* Bring the six animated pathways back to filled, colorful illustrated tiles. */
+.gi-motion-board.gi-showcase{min-height:420px!important;padding:42px 18px 16px!important;border:1px solid rgba(18,59,93,.10)!important;border-radius:26px!important;background:radial-gradient(circle at 50% 44%,rgba(21,154,156,.13),transparent 48%),linear-gradient(145deg,#fff 0%,#f2f8f8 58%,#fff9eb 100%)!important;box-shadow:0 22px 52px rgba(18,59,93,.11)!important;}
+.gi-motion-board.gi-showcase:after{display:block!important;width:210px!important;height:210px!important;opacity:1!important;background:radial-gradient(circle,rgba(21,154,156,.13),rgba(242,184,75,.09) 58%,transparent 74%)!important;}
+.gi-motion-board.gi-showcase:before{inset:10% 8%!important;border:1px solid rgba(21,154,156,.15)!important;background:radial-gradient(ellipse,rgba(21,154,156,.035),transparent 70%)!important;}
+.gi-motion-board.gi-showcase .gi-motion-item{min-height:145px!important;padding:10px 7px 9px!important;border:1px solid rgba(18,59,93,.09)!important;border-radius:17px!important;background:linear-gradient(155deg,rgba(255,255,255,.98),rgba(245,250,249,.94))!important;box-shadow:0 9px 23px rgba(18,59,93,.07)!important;}
+.gi-motion-board.gi-showcase .gi-motion-item:nth-child(even){}
+.gi-motion-board.gi-showcase .gi-motion-item:before{display:block!important;content:"";position:absolute;width:90px;height:90px;right:-42px;top:-48px;border-radius:50%;background:var(--show-accent,rgba(21,154,156,.18));opacity:.2;filter:blur(1px);}
+.gi-motion-board.gi-showcase .gi-motion-item:after{display:block!important;content:"";position:absolute;left:12px;right:12px;bottom:0;height:2px;background:linear-gradient(90deg,transparent,var(--show-accent,#159a9c),transparent);opacity:.6;}
+.gi-motion-icon{width:76px!important;height:76px!important;margin:3px auto 4px!important;border:1px solid color-mix(in srgb,var(--show-accent,#159a9c) 25%,white)!important;border-radius:22px!important;background:color-mix(in srgb,var(--show-accent,#159a9c) 13%,white)!important;box-shadow:0 5px 13px rgba(18,59,93,.06),inset 0 1px 0 rgba(255,255,255,.9)!important;}
+.gi-motion-icon svg{width:68px!important;height:68px!important;}
+.gi-motion-board.gi-showcase .gi-svg-fill{fill:rgba(21,154,156,.17)!important;stroke:#159a9c!important;stroke-width:2.35!important;stroke-linecap:round;stroke-linejoin:round;}
+.gi-motion-board.gi-showcase .gi-svg-line{fill:none!important;stroke:#123b5d!important;stroke-width:2.35!important;stroke-linecap:round;stroke-linejoin:round;}
+.gi-motion-board.gi-showcase .gi-svg-gold{fill:rgba(242,184,75,.24)!important;stroke:#b77b16!important;stroke-width:2.35!important;stroke-linecap:round;stroke-linejoin:round;}
+.gi-motion-member .gi-motion-icon{background:linear-gradient(145deg,#e8f6f4,#fff)!important}.gi-motion-learning .gi-motion-icon{background:linear-gradient(145deg,#eaf3fb,#fff)!important}.gi-motion-volunteer .gi-motion-icon{background:linear-gradient(145deg,#fff5df,#fff)!important}.gi-motion-ambassador .gi-motion-icon{background:linear-gradient(145deg,#edf2fa,#fff)!important}.gi-motion-partner .gi-motion-icon{background:linear-gradient(145deg,#e9f6f0,#fff)!important}.gi-motion-support .gi-motion-icon{background:linear-gradient(145deg,#fff0e7,#fff)!important}
+.gi-motion-board.gi-showcase .gi-motion-item:hover{transform:translateY(-5px)!important;box-shadow:0 15px 30px rgba(18,59,93,.12)!important;}
+.gi-path-card .gi-card-visual{border:1px solid color-mix(in srgb,var(--accent) 18%,white);background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 15%,white),#fff)!important;box-shadow:0 7px 16px rgba(18,59,93,.055);}
+.gi-path-card .gi-card-visual svg{fill:color-mix(in srgb,var(--accent) 13%,white)!important;stroke:var(--accent)!important;stroke-width:2.1!important;}
+.gi-path-card:hover .gi-card-visual{transform:translateY(-4px) rotate(-2deg);box-shadow:0 11px 22px rgba(18,59,93,.10);}
+.gi-path-card .gi-card-arrow{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 14%,white);}
+.gi-path-card,.gi-section-head,.gi-cta-panel{will-change:transform,opacity;}
+.gi-cta-panel{box-shadow:0 22px 48px rgba(18,59,93,.19);}
+@media(max-width:980px){.gi-motion-board.gi-showcase{min-height:360px!important;}.gi-motion-board.gi-showcase .gi-motion-grid{min-height:290px!important;}}
+@media(max-width:700px){.gi-motion-board.gi-showcase{min-height:0!important;padding:38px 10px 12px!important;border-radius:19px!important;}.gi-motion-board.gi-showcase .gi-motion-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:repeat(3,minmax(100px,1fr))!important;min-height:0!important;gap:8px!important;}.gi-motion-board.gi-showcase .gi-motion-item{min-height:100px!important;padding:8px 4px 7px!important;border-radius:13px!important;}.gi-motion-icon{width:57px!important;height:57px!important;border-radius:16px!important;}.gi-motion-icon svg{width:51px!important;height:51px!important;}.gi-motion-label{font-size:13px!important;}.gi-motion-item small{font-size:8px!important;}.gi-motion-number{font-size:9px!important;}}
+@media(max-width:390px){.gi-motion-board.gi-showcase .gi-motion-grid{gap:6px!important;}.gi-motion-board.gi-showcase .gi-motion-item{min-height:94px!important;}.gi-motion-label{font-size:12px!important;}.gi-motion-item small{font-size:7px!important;}}
+@media(prefers-reduced-motion:reduce){.gi-motion-board.gi-showcase .gi-motion-item,.gi-motion-board.gi-showcase .gi-motion-item:nth-child(even),.gi-path-card .gi-card-visual svg{transform:none!important;}.gi-motion-board.gi-showcase:before,.gi-showcase-orbit,.gi-showcase-live-dot{}}
+</style>
+<style id="ges-get-involved-static-hero">.gi-page .gi-hero-grid { grid-template-columns: minmax(0, 1fr) !important; }
+.gi-page .gi-hero-copy { max-width: 760px !important; }
+.gi-page .gi-hero { padding-bottom: 38px !important; }
+.gi-page *, .gi-page *::before, .gi-page *::after {   }
+.gi-page .gi-reveal, .gi-page .gi-motion-ready .gi-reveal:not(.is-visible) { opacity: 1 !important; transform: none !important; }
+</style><style id="ges-static-pathway-presentation">.gi-page *, .gi-page *::before, .gi-page *::after, .gid-page *, .gid-page *::before, .gid-page *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.gi-page .gi-reveal,.gi-page .gi-motion-ready .gi-reveal:not(.is-visible),.gid-page .gid-reveal,.gid-page .gid-motion-ready .gid-reveal:not(.is-visible){opacity:1!important;transform:none!important}.gi-page .gi-path-card:hover,.gi-page .gi-card-arrow,.gi-page .gi-card-visual svg,.gid-page .gid-visual:hover{transform:none!important}</style><link href="assets/ges-final-refinements.css?v=ges-final-20261211e" rel="stylesheet"/><link href="assets/ges-stage3-get-involved.css?v=ges-stage3-light-panel-icons-20261211c" rel="stylesheet"/>
+<link href="assets/ges-final-consistency-fix-20261211.css?v=1" rel="stylesheet"/><link href="assets/ges-core-values-and-icons-final-20261211.css?v=ges-final-values-icons-v5" rel="stylesheet"/>
+<link href="assets/ges-get-involved-icon-reference-20261211.css?v=reference-icons-20261211" rel="stylesheet"/><link href="assets/ges-global-adaptive-language-layout-20261213.css?v=ges-global-adaptive-language-layout-20261213-v1" rel="stylesheet"/></head><body><header class="header"><div class="wrap nav-wrap"><a class="brand" href="index.html"><span class="brand-mark" id="headerBrandMark">GES</span><span class="brand-name" translate="no">GLOBAL ELITE<br/><b>STUDENTS</b></span></a><button aria-expanded="false" aria-label="Open navigation" class="menu-toggle" id="menuToggle">☰</button><nav id="nav">
+<div class="drop about-nav"><a class="drop-main-link" href="about.html"><span>About Us</span></a><button aria-expanded="false" aria-label="Show About Us pages" class="drop-toggle" type="button">▾</button><div class="drop-menu"><a href="about.html">Who We Are</a><a href="about.html#mission">Our Mission &amp; Vision</a><a href="about.html#story">Our Story</a><a href="about.html#founding-leadership">Founding Leadership</a><a href="about.html#whatWeDoHome">What We Do</a><a href="about.html#how-we-work">How We Work</a><a href="about.html#our-presence">Our Presence</a><a href="about.html#values">Core Values</a><a href="programs.html">Our Programs</a><a href="team.html">Meet Our Team</a><a href="impact.html">Our Impact</a><a href="stories.html">Impact Stories</a><a href="faqs.html">FAQs</a></div></div><a data-page="departments" href="departments.html">Departments</a>
+<a data-page="opportunities" href="opportunities.html">Opportunities</a>
+<a data-page="library" href="library.html">GES Library</a><a data-page="gallery" href="gallery.html">GES Gallery</a><a data-page="studyspace" href="studyspace.html">GES StudySpace</a>
+<div class="drop get-involved-nav">
+<a class="drop-main-link" href="get-involved.html"><span>Get Involved</span></a>
+<button aria-expanded="false" aria-label="Show Get Involved pages" class="drop-toggle" type="button">▾</button>
+<div class="drop-menu">
+<a href="membership.html">Become a Member</a>
+<a href="student-registration.html">Become a GES Student</a>
+<a href="volunteer.html">Volunteer With Us</a>
+<a href="ambassador-application.html">Become a GES Ambassador</a>
+<a href="partner.html">Partner With GES</a>
+<a href="support.html">Donate to GES</a>
+</div>
+</div>
+</nav><div class="nav-actions"><div class="language-control" id="gesLanguageControl" title="Choose website language"><button aria-expanded="false" aria-haspopup="dialog" aria-label="Choose website language" class="language-trigger" id="languageTrigger" type="button"><span aria-hidden="true" class="language-current-flag" id="languageCurrentFlag"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9M12 3c-2.5 2.6-3.8 5.6-3.8 9s1.3 6.4 3.8 9"></path></svg></span></button><div aria-labelledby="languagePanelTitle" aria-modal="true" class="language-panel" hidden="" id="languagePanel" role="dialog"><div class="language-panel-head"><strong id="languagePanelTitle">Choose Language</strong><button aria-label="Close" class="language-close" id="languageClose" type="button">×</button></div><label class="language-search-wrap"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input autocomplete="off" id="languageSearch" placeholder="Search languages..." type="search"/></label><div aria-label="Available languages" class="language-list" id="languageList" role="listbox"></div><p class="language-powered">Translations provided by Google Translate</p></div><select aria-label="Choose language" class="language-native-select" id="language"><option value="en">English</option></select></div><a class="btn btn-small" href="get-involved.html">Join GES</a></div></div></header><div aria-label="Optional announcement space" class="top-space" id="topSpace"></div><main class="gi-page">
+<section class="gi-hero">
+<div class="gi-wrap gi-hero-grid">
+<div class="gi-hero-content is-visible">
+<p class="gi-breadcrumb"><a href="index.html">Home</a> / Get Involved</p>
+<p class="gi-kicker">GLOBAL ELITE STUDENTS · GET INVOLVED</p>
+<h1>Be part of the <span>movement.</span></h1>
+<p class="gi-hero-copy">Join GES as a member or online student, volunteer your skills, represent our work as an ambassador, collaborate through a partnership, or support learners with resources, services and expertise.</p>
+<div class="gi-hero-actions"><a class="btn btn-primary" href="#participation-paths">Explore the Six Paths</a><a class="btn gi-btn-outline" href="contact.html">Contact GES</a></div>
+</div>
+</div>
+</section>
+<section class="gi-paths" id="participation-paths">
+<div class="gi-wrap">
+<div class="gi-section-head"><p class="gi-kicker">CHOOSE YOUR PATH</p><h2>Six ways to get involved</h2><p>Choose a path to learn, contribute, represent GES, collaborate or support our work.</p></div>
+<div class="gi-path-grid">
+<a aria-label="Explore GES membership" class="gi-path-card member" href="membership.html">
+<div class="gi-card-top"><span class="gi-card-index">01 / MEMBERSHIP</span><span class="gi-card-visual gi-card-animated icon-membership"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2"/><circle cx="8.5" cy="10" r="2"/><path d="M5.8 16c.5-1.6 1.4-2.5 2.7-2.5s2.2.9 2.7 2.5M14 9h4.5M14 13h4.5"/></svg></span></div>
+<p class="gi-card-tag">JOIN THE COMMUNITY</p><h3>Become a Member</h3><p>Join the GES community and take part in learning and community activities.</p><span class="gi-card-link">Apply for Membership <span class="gi-card-arrow">→</span></span>
+</a>
+<a aria-label="Explore GES learning programs" class="gi-path-card student" href="student-registration.html">
+<div class="gi-card-top"><span class="gi-card-index">02 / LEARNING</span><span class="gi-card-visual gi-card-animated"><svg aria-hidden="true" viewbox="0 0 48 48"><path d="M4 10c7-2 14 0 20 5v27c-6-5-13-7-20-5zM44 10c-7-2-14 0-20 5v27c6-5 13-7 20-5zM24 15v27"></path><path d="M9 17h9M9 23h9M30 17h9M30 23h9"></path></svg></span></div>
+<p class="gi-card-tag">GROW YOUR KNOWLEDGE</p><h3>Become a GES Student</h3><p>Choose a GES learning program that fits your interests and goals.</p><span class="gi-card-link">Register as a Student <span class="gi-card-arrow">→</span></span>
+</a>
+<a aria-label="Explore volunteering with GES" class="gi-path-card volunteer" href="volunteer.html">
+<div class="gi-card-top"><span class="gi-card-index">03 / VOLUNTEER</span><span class="gi-card-visual icon-volunteer"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="9" cy="7.2" r="3"/><path d="M3.5 20v-1.3c0-3.1 2.2-5.2 5.5-5.2s5.5 2.1 5.5 5.2V20M16 4.9a2.8 2.8 0 0 1 0 5.4M17 13.7c2.2.5 3.5 2.1 3.5 4.4V20"/></svg></span></div>
+<p class="gi-card-tag">SHARE YOUR SKILLS</p><h3>Volunteer With Us</h3><p>Contribute your time and skills to GES learning and community activities.</p><span class="gi-card-link">Apply to Volunteer <span class="gi-card-arrow">→</span></span>
+</a>
+<a aria-label="Explore the GES ambassador network" class="gi-path-card ambassador" href="ambassador-application.html">
+<div class="gi-card-top"><span class="gi-card-index">04 / AMBASSADORS</span><span class="gi-card-visual icon-ambassador"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9M12 3c-2.5 2.6-3.8 5.6-3.8 9s1.3 6.4 3.8 9"/></svg></span></div>
+<p class="gi-card-tag">CONNECT COMMUNITIES</p><h3>Become a GES Ambassador</h3><p>Introduce verified GES activities and connect with learners in your community.</p><span class="gi-card-link">Apply to Become an Ambassador <span class="gi-card-arrow">→</span></span>
+</a>
+<a aria-label="Explore partnership with GES" class="gi-path-card partner" href="partner.html">
+<div class="gi-card-top"><span class="gi-card-index">05 / PARTNERSHIP</span><span class="gi-card-visual icon-partner"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3M3 4h8"/></svg></span></div>
+<p class="gi-card-tag">BUILD TOGETHER</p><h3>Partner With GES</h3><p>Explore a collaboration with GES around shared goals.</p><span class="gi-card-link">Submit a Partnership Proposal <span class="gi-card-arrow">→</span></span>
+</a>
+<a aria-label="Donate to GES" class="gi-path-card support" href="support.html">
+<div class="gi-card-top"><span class="gi-card-index">06 / DONATE</span><span class="gi-card-visual gi-card-animated icon-donate"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.3-8.8 11-8.8 11s-8.8-5.7-8.8-11A4.6 4.6 0 0 1 12 6.1a4.6 4.6 0 0 1 8.8 2.7Z"/></svg></span></div>
+<p class="gi-card-tag">MAKE AN IMPACT</p><h3>Donate to GES</h3><p>Contribute to learning resources, student support and community initiatives through donations coordinated with GES.</p><span class="gi-card-link">Donate to GES <span class="gi-card-arrow">→</span></span>
+</a>
+</div>
+</div>
+</section>
+<section class="gi-bottom-cta">
+<div class="gi-wrap"><div class="gi-cta-panel"><p class="gi-kicker" style="color:#f2c568">ONE COMMUNITY · MANY WAYS TO CONTRIBUTE</p><h2>Your contribution can help create opportunity.</h2><p>Choose a way to learn, contribute or collaborate with GES.</p><a class="btn btn-gold" href="contact.html">Talk to the GES Team</a></div></div>
+</section>
+</main>
+<footer class="footer ges-footer">
+<div class="wrap ges-footer-grid">
+<section class="ges-footer-brand">
+<a aria-label="Global Elite Students home" class="brand brand-footer" href="index.html"><span class="brand-mark" id="footerBrandMark">GES</span><span class="brand-name" translate="no"><b id="footerBrandName">GLOBAL ELITE<br/>STUDENTS</b></span></a>
+<p id="footerDescription">Connecting young people and women to equitable education, practical skills, leadership, and global opportunities through youth-led learning and community action — from Afghanistan to the world.</p>
+<a class="ges-footer-email" href="mailto:globalelitestudents@gmail.com" id="footerEmailLink"><span aria-hidden="true">✉</span> <span id="footerEmail">globalelitestudents@gmail.com</span></a>
+<a aria-disabled="true" aria-label="Organization Profile PDF" class="ges-profile-link" href="#" id="footerProfileLink"><span aria-hidden="true">⇩</span> <span id="footerProfileText">Organization profile will be available soon.</span></a>
+<div class="ges-recognition"><span class="ges-recognition-label" id="footerAccreditationTitle">Organizational recognition</span><span class="ges-status" id="footerAccreditationStatus">In progress</span><p id="footerAccreditationNote">GES is working toward formal recognition and accreditation.</p></div>
+</section>
+<nav aria-label="About GES" class="ges-footer-nav"><h3 id="footerAboutTitle">About Us</h3><a href="about.html">Who We Are</a><a href="about.html#mission">Our Mission &amp; Vision</a><a href="about.html#story">Our Story</a><a href="team.html">Meet Our Team</a><a href="about.html#whatWeDoHome">What We Do</a><a href="programs.html">Our Programs</a><a href="departments.html">Our Departments</a><a href="impact.html">Our Impact</a><a href="stories.html">Impact Stories</a><a href="faqs.html">FAQs</a><a href="contact.html">Contact</a></nav>
+<nav aria-label="Get Involved" class="ges-footer-nav"><h3 id="footerGetInvolvedTitle">Get Involved</h3><a href="membership.html">Become a Member</a><a href="student-registration.html">Become a GES Student</a><a href="volunteer.html">Volunteer With Us</a><a href="ambassador-application.html">Become a GES Ambassador</a><a href="partner.html">Partner With GES</a><a href="support.html">Donate to GES</a><a href="donate.html">Donation Information</a><a href="ambassadors.html">Global Ambassadors</a><a href="events.html">Events &amp; Webinars</a><a href="verify.html">Verify a GES ID</a></nav>
+<section class="ges-footer-subscribe"><h3 id="footerSubscribeTitle">Stay in the loop</h3><p id="footerSubscribeDescription">Get occasional updates about GES programs, events, learning resources and opportunities.</p>
+<form class="newsletter-form ges-footer-form" data-netlify="true" method="POST" name="newsletter"><input name="form-name" type="hidden" value="newsletter"/><label class="sr-only" for="footerNewsletterEmail">Email address</label><input id="footerNewsletterEmail" name="email" placeholder="Your email address" required="" type="email"/><label class="newsletter-consent"><input name="privacy-consent" required="" type="checkbox"/> <span id="newsletterConsent">I agree to the</span> <a href="privacy-policy.html">Privacy Policy</a>.</label><button class="btn btn-gold" id="footerSubscribeButton" type="submit">Subscribe</button><small id="newsletterNote">Your email will only be used for GES updates.</small></form>
+</section>
+</div>
+<div class="wrap ges-footer-social-row"><h3 id="footerSocialTitle">Connect with us</h3><div class="social-links" id="aesSocialLinks"><span class="social-loading">Social media links</span></div></div>
+<div class="wrap footer-bottom ges-footer-bottom"><span id="footerCopyright">© 2016–2026 Global Elite Students (GES). All rights reserved.</span><span id="footerDisclaimer"></span><a href="privacy-policy.html">Privacy Policy</a></div>
+</footer>
+<script src="site.js?v=ges-global-adaptive-l10n-20261213-v1"></script><div aria-hidden="true" class="google-translate-hidden" id="google_translate_element"></div><script async="" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body></html>

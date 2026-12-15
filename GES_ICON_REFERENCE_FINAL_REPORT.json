@@ -1,0 +1,17 @@
+{
+  "html_pages": 32,
+  "stylesheet_linked_pages": 32,
+  "icon_svg_counts_by_type": {
+    "membership.html": 31,
+    "volunteer.html": 31,
+    "support.html": 31,
+    "ambassador-application.html": 31,
+    "partner.html": 31
+  },
+  "javascript_files_checked": 4,
+  "json_files_checked": 27,
+  "css_rules_parsed": 12,
+  "zip_entries": 106,
+  "zip_crc": "passed",
+  "errors": []
+}

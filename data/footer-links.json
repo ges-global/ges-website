@@ -1,0 +1,42 @@
+[
+  {
+    "label": "Who We Are",
+    "url": "about.html",
+    "published": true
+  },
+  {
+    "label": "Our Mission & Vision",
+    "url": "about.html#mission",
+    "published": true
+  },
+  {
+    "label": "Our Story",
+    "url": "about.html#story",
+    "published": true
+  },
+  {
+    "label": "Meet Our Team",
+    "url": "team.html",
+    "published": true
+  },
+  {
+    "label": "Our Programs",
+    "url": "programs.html",
+    "published": true
+  },
+  {
+    "label": "Our Impact",
+    "url": "impact.html",
+    "published": true
+  },
+  {
+    "label": "Impact Stories",
+    "url": "stories.html",
+    "published": true
+  },
+  {
+    "label": "FAQs",
+    "url": "faqs.html",
+    "published": true
+  }
+]

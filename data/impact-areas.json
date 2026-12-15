@@ -1,0 +1,51 @@
+[
+  {
+    "number": "01",
+    "slug": "education-learning",
+    "title": "Education & Learning Access",
+    "summary": "Expanding access to learning resources, academic support, study guidance and educational development opportunities.",
+    "published": true
+  },
+  {
+    "number": "02",
+    "slug": "english-communication-skills",
+    "title": "English & Communication Skills",
+    "summary": "Strengthening English and communication through language learning, reading, writing, speaking practice and peer learning.",
+    "published": true
+  },
+  {
+    "number": "03",
+    "slug": "technology-digital-development",
+    "title": "Digital Skills & Artificial Intelligence",
+    "summary": "Building digital literacy through computer skills, online tools, creative technology and responsible AI learning.",
+    "published": true
+  },
+  {
+    "number": "04",
+    "slug": "opportunities-global-engagement",
+    "title": "Scholarships & Global Opportunities",
+    "summary": "Connecting young people with scholarship guidance, international courses, fellowships, webinars and global opportunities.",
+    "published": true
+  },
+  {
+    "number": "05",
+    "slug": "leadership-personal-development",
+    "title": "Youth Leadership & Development",
+    "summary": "Developing leadership, teamwork, critical thinking, confidence and practical skills through youth-led learning and activities.",
+    "published": true
+  },
+  {
+    "number": "06",
+    "slug": "arts-culture-communication",
+    "title": "Arts, Literature & Cultural Expression",
+    "summary": "Encouraging reading, poetry, literature, creative writing, public speaking, calligraphy and cultural expression.",
+    "published": true
+  },
+  {
+    "number": "07",
+    "slug": "community-support-humanitarian-assistance",
+    "title": "Community Support & Humanitarian Assistance",
+    "summary": "Supporting communities through school supplies, educational assistance, Eid and seasonal giving, and needs-based humanitarian relief.",
+    "published": true
+  }
+]

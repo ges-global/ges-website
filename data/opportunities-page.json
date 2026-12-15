@@ -1,0 +1,21 @@
+{
+  "heroEyebrow": "OPPORTUNITIES HUB",
+  "heroTitle": "Opportunities Hub",
+  "heroDescription": "Explore scholarships, online courses, admissions, internships, fellowships, jobs, competitions, conferences, events and more — curated by the GES team, with direct links to apply.",
+  "sectionEyebrow": "CURATED FOR YOU",
+  "sectionTitle": "Latest opportunities",
+  "sectionDescription": "Select any “Apply now” button to visit the official application page.",
+  "searchPlaceholder": "Search opportunities...",
+  "applyButton": "Apply now",
+  "readMoreButton": "Read more",
+  "emptyMessage": "No published opportunities match your filters. Try another category or search term.",
+  "disclaimer": "GES shares opportunity information for awareness. Always confirm eligibility, deadlines and application details with the official provider.",
+  "searchButton": "Search opportunities",
+  "sortLatest": "Newest posted",
+  "sortClosing": "Closing soon",
+  "sortOldest": "Oldest posted",
+  "sortRecentlyClosed": "Recently closed",
+  "sortExpired": "Deadline passed",
+  "sortOpen": "Open opportunities only",
+  "sampleNotice": "Demo samples — illustrative content only, not real opportunities."
+}

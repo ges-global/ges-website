@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="GES Gallery: photographs from Global Elite Students programs, events, volunteers and community initiatives." name="description"/><title>GES Gallery | Global Elite Students</title><link href="assets/favicon.svg" rel="icon"/><link href="styles.css?v=ges-home-programs-images-getinvolved-20261213-v1" rel="stylesheet"/><link data-ges-global-typography="true" href="ges-typography.css?v=ges-anafae-balanced-scale-20261205" rel="stylesheet"/>
+<link href="assets/ges-get-involved-polish.css?v=ges-polish-20261210" rel="stylesheet"/><link href="assets/ges-final-refinements.css?v=ges-final-20261211e" rel="stylesheet"/><link href="assets/ges-stage3-get-involved.css?v=ges-stage3-light-panel-icons-20261211c" rel="stylesheet"/>
+<link href="assets/ges-final-consistency-fix-20261211.css?v=1" rel="stylesheet"/><link href="assets/ges-core-values-and-icons-final-20261211.css?v=ges-final-values-icons-v5" rel="stylesheet"/>
+<link href="assets/ges-get-involved-icon-reference-20261211.css?v=reference-icons-20261211" rel="stylesheet"/><link href="assets/ges-gallery.css?v=ges-gallery-controls-enlarged-20261212" rel="stylesheet"/><link href="assets/ges-global-adaptive-language-layout-20261213.css?v=ges-global-adaptive-language-layout-20261213-v1" rel="stylesheet"/>
+<style id="ges-gallery-read-more-styles">
+/* GES Gallery only: stable card alignment without stretching neighbouring cards. */
+.ges-gallery-section .ges-gallery-grid {
+  align-items: start !important;
+  grid-auto-rows: auto !important;
+}
+.ges-gallery-section .ges-gallery-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-self: start !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+.ges-gallery-section .ges-gallery-card-cover {
+  position: relative !important;
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  aspect-ratio: 16 / 10 !important;
+  overflow: hidden !important;
+}
+.ges-gallery-section .ges-gallery-card-cover > button,
+.ges-gallery-section .ges-gallery-card-cover .ges-gallery-cover-open {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+.ges-gallery-section .ges-gallery-card-cover img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+.ges-gallery-section .ges-gallery-card-body {
+  display: flex !important;
+  flex: 1 1 auto !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  align-items: stretch !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+/* Equal title area keeps every card's description and metadata on the same baseline. */
+.ges-gallery-section .ges-gallery-card-title {
+  display: -webkit-box !important;
+  -webkit-box-orient: vertical !important;
+  -webkit-line-clamp: 2 !important;
+  height: 2.8em !important;
+  min-height: 2.8em !important;
+  max-height: 2.8em !important;
+  overflow: hidden !important;
+  margin-bottom: 12px !important;
+}
+/* Three-line preview area. The Read More control remains inline with the final words. */
+.ges-gallery-section .ges-gallery-card .ges-gallery-description {
+  display: block !important;
+  position: relative !important;
+  box-sizing: border-box !important;
+  height: calc(1.55em * 3) !important;
+  min-height: calc(1.55em * 3) !important;
+  max-height: calc(1.55em * 3) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  line-height: 1.55 !important;
+  white-space: normal !important;
+  text-align: start !important;
+}
+.ges-gallery-section .ges-gallery-card .ges-gallery-description-text {
+  display: inline !important;
+  white-space: normal !important;
+}
+.ges-gallery-section .ges-gallery-card .ges-gallery-read-more {
+  appearance: none !important;
+  position: static !important;
+  display: inline !important;
+  margin: 0 0 0 5px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--teal, #159a9c) !important;
+  font: inherit !important;
+  font-weight: 700 !important;
+  line-height: inherit !important;
+  white-space: nowrap !important;
+  cursor: pointer !important;
+  text-align: start !important;
+  vertical-align: baseline !important;
+}
+.ges-gallery-section .ges-gallery-card .ges-gallery-read-more:hover {
+  color: var(--navy, #12324b) !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px !important;
+}
+.ges-gallery-section .ges-gallery-card .ges-gallery-read-more:focus-visible {
+  outline: 2px solid var(--teal, #159a9c) !important;
+  outline-offset: 3px !important;
+  border-radius: 2px !important;
+}
+.ges-gallery-section .ges-gallery-card.is-expanded .ges-gallery-description {
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+.ges-gallery-section .ges-gallery-card.is-expanded .ges-gallery-read-more {
+  margin-inline-start: 6px !important;
+}
+/* All cards always carry the same three metadata rows. */
+.ges-gallery-section .ges-gallery-card .ges-gallery-meta {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 5px !important;
+  margin: 10px 0 0 !important;
+  padding: 0 !important;
+}
+.ges-gallery-section .ges-gallery-card .ges-gallery-meta-row {
+  display: grid !important;
+  grid-template-columns: 17px 66px minmax(0, 1fr) !important;
+  align-items: start !important;
+  column-gap: 7px !important;
+  min-height: 30px !important;
+  margin: 0 !important;
+  padding: 2px 0 !important;
+  line-height: 1.4 !important;
+}
+.ges-gallery-section .ges-gallery-card .ges-gallery-meta-row > svg {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  width: 15px !important;
+  height: 15px !important;
+  margin: 2px 0 0 !important;
+  flex: none !important;
+}
+.ges-gallery-section .ges-gallery-card .ges-gallery-meta-row > strong {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  white-space: nowrap !important;
+  margin: 0 !important;
+  font-weight: 700 !important;
+}
+.ges-gallery-section .ges-gallery-card .ges-gallery-meta-row > .ges-gallery-meta-value {
+  grid-column: 3 !important;
+  grid-row: 1 !important;
+  min-width: 0 !important;
+  overflow-wrap: anywhere !important;
+}
+@media (max-width: 640px) {
+  .ges-gallery-section .ges-gallery-card .ges-gallery-meta-row {
+    grid-template-columns: 16px 61px minmax(0, 1fr) !important;
+    column-gap: 6px !important;
+  }
+}
+
+/* Final gallery polish: complete titles, aligned content and equal collapsed cards. */
+.ges-gallery-section .ges-gallery-grid {
+  align-items: start !important;
+  grid-auto-rows: auto !important;
+}
+.ges-gallery-section .ges-gallery-card {
+  box-sizing: border-box !important;
+  align-self: start !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+.ges-gallery-section .ges-gallery-card-title {
+  display: block !important;
+  -webkit-box-orient: initial !important;
+  -webkit-line-clamp: unset !important;
+  line-clamp: unset !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  white-space: normal !important;
+  overflow-wrap: break-word !important;
+  margin: 0 0 12px !important;
+}
+.ges-gallery-section .ges-gallery-card .ges-gallery-description {
+  flex: 0 0 auto !important;
+  margin: 0 !important;
+  height: calc(1.55em * 3) !important;
+  min-height: calc(1.55em * 3) !important;
+  max-height: calc(1.55em * 3) !important;
+  line-height: 1.55 !important;
+}
+.ges-gallery-section .ges-gallery-card.is-expanded .ges-gallery-description {
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+}
+.ges-gallery-section .ges-gallery-card .ges-gallery-meta {
+  flex: 0 0 auto !important;
+  margin: 14px 0 0 !important;
+}
+.ges-gallery-section .ges-gallery-card .ges-gallery-meta-row {
+  box-sizing: border-box !important;
+}
+</style>
+</head><body>
+<header class="header"><div class="wrap nav-wrap"><a class="brand" href="index.html"><span class="brand-mark" id="headerBrandMark">GES</span><span class="brand-name" translate="no">GLOBAL ELITE<br/><b>STUDENTS</b></span></a><button aria-expanded="false" aria-label="Open navigation" class="menu-toggle" id="menuToggle">☰</button><nav id="nav">
+<div class="drop about-nav"><a class="drop-main-link" href="about.html"><span>About Us</span></a><button aria-expanded="false" aria-label="Show About Us pages" class="drop-toggle" type="button">▾</button><div class="drop-menu"><a href="about.html">Who We Are</a><a href="about.html#mission">Our Mission &amp; Vision</a><a href="about.html#story">Our Story</a><a href="about.html#founding-leadership">Founding Leadership</a><a href="about.html#whatWeDoHome">What We Do</a><a href="about.html#how-we-work">How We Work</a><a href="about.html#our-presence">Our Presence</a><a href="about.html#values">Core Values</a><a href="programs.html">Our Programs</a><a href="team.html">Meet Our Team</a><a href="impact.html">Our Impact</a><a href="stories.html">Impact Stories</a><a href="faqs.html">FAQs</a></div></div><a data-page="departments" href="departments.html">Departments</a>
+<a data-page="opportunities" href="opportunities.html">Opportunities</a>
+<a data-page="library" href="library.html">GES Library</a><a data-page="gallery" href="gallery.html">GES Gallery</a><a data-page="studyspace" href="studyspace.html">GES StudySpace</a>
+<div class="drop get-involved-nav">
+<a class="drop-main-link" href="get-involved.html"><span>Get Involved</span></a>
+<button aria-expanded="false" aria-label="Show Get Involved pages" class="drop-toggle" type="button">▾</button>
+<div class="drop-menu">
+<a href="membership.html">Become a Member</a>
+<a href="student-registration.html">Become a GES Student</a>
+<a href="volunteer.html">Volunteer With Us</a>
+<a href="ambassador-application.html">Become a GES Ambassador</a>
+<a href="partner.html">Partner With GES</a>
+<a href="support.html">Donate to GES</a>
+</div>
+</div>
+</nav><div class="nav-actions"><div class="language-control" id="gesLanguageControl" title="Choose website language"><button aria-expanded="false" aria-haspopup="dialog" aria-label="Choose website language" class="language-trigger" id="languageTrigger" type="button"><span aria-hidden="true" class="language-current-flag" id="languageCurrentFlag"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9M12 3c-2.5 2.6-3.8 5.6-3.8 9s1.3 6.4 3.8 9"></path></svg></span></button><div aria-labelledby="languagePanelTitle" aria-modal="true" class="language-panel" hidden="" id="languagePanel" role="dialog"><div class="language-panel-head"><strong id="languagePanelTitle">Choose Language</strong><button aria-label="Close" class="language-close" id="languageClose" type="button">×</button></div><label class="language-search-wrap"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input autocomplete="off" id="languageSearch" placeholder="Search languages..." type="search"/></label><div aria-label="Available languages" class="language-list" id="languageList" role="listbox"></div><p class="language-powered">Translations provided by Google Translate</p></div><select aria-label="Choose language" class="language-native-select" id="language"><option value="en">English</option></select></div><a class="btn btn-small" href="get-involved.html">Join GES</a></div></div></header><div aria-label="Optional announcement space" class="top-space" id="topSpace"></div>
+<main>
+  <section class="page-hero ges-gallery-hero">
+    <div class="wrap">
+      <div class="crumb"><a href="index.html">Home</a> / GES Gallery</div>
+      <p class="eyebrow">GES GALLERY</p>
+      <h1>Moments of learning, leadership and community.</h1>
+      <p>Discover photographs from Global Elite Students’ programs, events, volunteers, collaborations and community initiatives across Afghanistan and beyond.</p>
+    </div>
+  </section>
+  <section class="ges-gallery-section">
+    <div class="wrap">
+      <div class="ges-gallery-heading">
+        <div>
+          <p class="eyebrow">OUR MOMENTS</p>
+          <h2>Explore GES in action</h2>
+          <p>Explore GES activities through photographs. Details such as category, description, department, location and date appear whenever they are available.</p>
+        </div>
+        <div class="ges-gallery-count" id="galleryResultsCount" aria-live="polite" aria-label="26 photographs across 8 activities">
+          <span class="ges-gallery-count-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="17" rx="2.2"/><circle cx="8.2" cy="8.3" r="1.5"/><path d="m4.5 17 5-5 3.2 3 2.4-2.3 4.4 4.3"/></svg></span>
+          <span class="ges-gallery-count-copy"><strong id="galleryCountNumber">26</strong><span id="galleryCountLabel">Photographs</span><small id="galleryCountContext">8 activity albums</small></span>
+        </div>
+      </div>
+      <div class="ges-gallery-preview-notice" id="galleryPreviewNotice" hidden role="status">
+        <strong>Sample preview only</strong>
+        <span>These ten sample entries demonstrate the gallery layout and metadata fields. They are not verified GES activities and are not shown in the public gallery.</span>
+      </div>
+      <div class="ges-gallery-toolbar" aria-label="Search and filter gallery">
+        <label class="ges-gallery-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <input id="gallerySearch" type="search" autocomplete="off" placeholder="Search photos, activities or locations..." aria-label="Search GES Gallery">
+        </label>
+        <label class="ges-gallery-year">
+          <select id="galleryYear" aria-label="Filter gallery by year"><option value="all">All Years</option><option value="1402">1402</option><option value="1401">1401</option></select>
+        </label>
+      </div>
+      <div class="ges-gallery-categories" id="galleryCategoryFilters" aria-label="Filter gallery by category"><button class="ges-gallery-filter is-active" type="button" data-category="all" aria-pressed="true">All Photos</button><button class="ges-gallery-filter" type="button" data-category="Community Support &amp; Humanitarian Assistance" aria-pressed="false">Community Support &amp; Humanitarian Assistance</button><button class="ges-gallery-filter" type="button" data-category="Community Support &amp; Student Benefits" aria-pressed="false">Community Support &amp; Student Benefits</button><button class="ges-gallery-filter" type="button" data-category="Education &amp; Learning" aria-pressed="false">Education &amp; Learning</button><button class="ges-gallery-filter" type="button" data-category="Student Support &amp; Accommodation" aria-pressed="false">Student Support &amp; Accommodation</button></div>
+      <div class="ges-gallery-grid" id="galleryList" aria-live="polite"><article class="ges-gallery-card"><div class="ges-gallery-card-cover" data-gallery-cover data-album-index="0"><button class="ges-gallery-cover-open" type="button" aria-label="Open photo album: Student Discount Collaboration with Kabul Haircut &amp; Men&#x27;s Barbershop"><img data-cover-image src="assets/gallery/activities/barber-exterior.png" alt="Exterior view and sign of Kabul Haircut &amp; Men&#x27;s Barbershop." loading="lazy" decoding="async"></button><span class="ges-gallery-cover-category">Community Support &amp; Student Benefits</span><div class="ges-gallery-carousel" role="group" aria-label="Photo navigation, 2 photographs"><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="-1" aria-label="Previous photo">‹</button><div class="ges-gallery-carousel-dots" role="group" aria-label="Choose a photo"><button class="ges-gallery-carousel-dot is-active" type="button" data-carousel-index="0" aria-label="Show photo 1" aria-pressed="true"><span class="ges-gallery-sr-only">Photo 1</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="1" aria-label="Show photo 2" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 2</span></button></div><span class="ges-gallery-carousel-counter" aria-live="polite">1 / 2</span><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="1" aria-label="Next photo">›</button></div></div><div class="ges-gallery-card-body"><h3 class="ges-gallery-card-title">Student Discount Collaboration with Kabul Haircut &amp; Men&#x27;s Barbershop</h3><p class="ges-gallery-description">Global Elite Students (GES) coordinated with Kabul Haircut &amp; Men&#x27;s Barbershop in Samangan to make grooming services more affordable for students. The salon offered discounts of up to 60%, and hair and beard services were made available for 40 AFN. GES also contributed to the costs of this initiative. The collaboration was intended to make an everyday service more accessible to students.</p><div class="ges-gallery-meta"><div class="ges-gallery-meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></svg><span><strong>Location:</strong> Kabul Haircut &amp; Men’s Barbershop, Qosh-e Asiab, Karte Solh Road, Samangan, Afghanistan</span></div><div class="ges-gallery-meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17"/></svg><span><strong>Date:</strong> 9 Mizan</span></div></div></div></article><article class="ges-gallery-card"><div class="ges-gallery-card-cover" data-gallery-cover data-album-index="1"><button class="ges-gallery-cover-open" type="button" aria-label="Open photo album: Visit to Adult Learning Center (ALC) for Student Training Discounts"><img data-cover-image src="assets/gallery/activities/alc-building.png" alt="The exterior of the Adult Learning Center (ALC) in Samangan." loading="lazy" decoding="async"></button><span class="ges-gallery-cover-category">Education &amp; Learning</span><div class="ges-gallery-carousel" role="group" aria-label="Photo navigation, 1 photograph"><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="-1" aria-label="Previous photo" disabled aria-disabled="true">‹</button><div class="ges-gallery-carousel-dots" role="group" aria-label="Choose a photo"><button class="ges-gallery-carousel-dot is-active" type="button" data-carousel-index="0" aria-label="Show photo 1" aria-pressed="true"><span class="ges-gallery-sr-only">Photo 1</span></button></div><span class="ges-gallery-carousel-counter" aria-live="polite">1 / 1</span><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="1" aria-label="Next photo" disabled aria-disabled="true">›</button></div></div><div class="ges-gallery-card-body"><h3 class="ges-gallery-card-title">Visit to Adult Learning Center (ALC) for Student Training Discounts</h3><p class="ges-gallery-description">On 9 Mizan, GES visited student accommodation rooms associated with Samangan University and met with the Adult Learning Center (ALC) to discuss special learning discounts for students. The center’s management pledged to cooperate and offer discounts of up to 100% across its training programs, depending on each student’s circumstances. This understanding was intended to help students access further learning and skills development.</p><div class="ges-gallery-meta"><div class="ges-gallery-meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></svg><span><strong>Location:</strong> Adult Learning Center (ALC), Mokhaberat Road, Samangan, Afghanistan</span></div><div class="ges-gallery-meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17"/></svg><span><strong>Date:</strong> 9 Mizan</span></div></div></div></article><article class="ges-gallery-card"><div class="ges-gallery-card-cover" data-gallery-cover data-album-index="2"><button class="ges-gallery-cover-open" type="button" aria-label="Open photo album: Eid Visits and Gifts for Students and Community Members"><img data-cover-image src="assets/gallery/activities/eid-visit-01.png" alt="Three young men together during the Eid student outreach." loading="lazy" decoding="async"></button><span class="ges-gallery-cover-category">Community Support &amp; Humanitarian Assistance</span><div class="ges-gallery-carousel" role="group" aria-label="Photo navigation, 5 photographs"><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="-1" aria-label="Previous photo">‹</button><div class="ges-gallery-carousel-dots" role="group" aria-label="Choose a photo"><button class="ges-gallery-carousel-dot is-active" type="button" data-carousel-index="0" aria-label="Show photo 1" aria-pressed="true"><span class="ges-gallery-sr-only">Photo 1</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="1" aria-label="Show photo 2" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 2</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="2" aria-label="Show photo 3" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 3</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="3" aria-label="Show photo 4" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 4</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="4" aria-label="Show photo 5" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 5</span></button></div><span class="ges-gallery-carousel-counter" aria-live="polite">1 / 5</span><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="1" aria-label="Next photo">›</button></div></div><div class="ges-gallery-card-body"><h3 class="ges-gallery-card-title">Eid Visits and Gifts for Students and Community Members</h3><p class="ges-gallery-description">On 6 Saratan 1402, the GES team, together with friends and fellow volunteers, visited private student residences and the homes where students lived near municipal shops and the shops by the university entrance. Many students had travelled from distant parts of the country and were unable to spend Eid with their families; some had been away from home for around three months. GES shared Eid gifts and greetings with dozens of students and other community members, aiming to bring a little happiness and companionship during the holiday. The initiative reflected GES’s belief that the joy of Eid is found in seeing students smile.</p><div class="ges-gallery-meta"><div class="ges-gallery-meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></svg><span><strong>Location:</strong> Private student residences and student homes near the municipal shops and the shops by the Al-Biruni University entrance</span></div><div class="ges-gallery-meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17"/></svg><span><strong>Date:</strong> 6 Saratan</span></div><div class="ges-gallery-meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span><strong>Year:</strong> 1402</span></div></div></div></article><article class="ges-gallery-card"><div class="ges-gallery-card-cover" data-gallery-cover data-album-index="3"><button class="ges-gallery-cover-open" type="button" aria-label="Open photo album: Launch of GES’s Fifth Annual Student Support Initiative in Baghlan"><img data-cover-image src="assets/gallery/activities/baghlan-support-01.png" alt="A student receiving a support item as part of the Baghlan initiative." loading="lazy" decoding="async"></button><span class="ges-gallery-cover-category">Community Support &amp; Humanitarian Assistance</span><div class="ges-gallery-carousel" role="group" aria-label="Photo navigation, 6 photographs"><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="-1" aria-label="Previous photo">‹</button><div class="ges-gallery-carousel-dots" role="group" aria-label="Choose a photo"><button class="ges-gallery-carousel-dot is-active" type="button" data-carousel-index="0" aria-label="Show photo 1" aria-pressed="true"><span class="ges-gallery-sr-only">Photo 1</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="1" aria-label="Show photo 2" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 2</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="2" aria-label="Show photo 3" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 3</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="3" aria-label="Show photo 4" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 4</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="4" aria-label="Show photo 5" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 5</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="5" aria-label="Show photo 6" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 6</span></button></div><span class="ges-gallery-carousel-counter" aria-live="polite">1 / 6</span><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="1" aria-label="Next photo">›</button></div></div><div class="ges-gallery-card-body"><h3 class="ges-gallery-card-title">Launch of GES’s Fifth Annual Student Support Initiative in Baghlan</h3><p class="ges-gallery-description">On 1 Saratan 1402, Global Elite Students (GES), with volunteer students and the support of charitable partners, began the fifth round of its annual assistance initiative in Baghlan. The first distribution included stationery packs for students in need. More than 50 financially disadvantaged students had been identified for support, with assistance planned in stages according to their needs. Beyond financial and essential-item support, GES also set out to seek special student discounts through private learning centers, sports clubs, libraries, internet cafés, city buses, health centers and barbershops. The initiative gives particular attention to students living far from their families, those without access to university accommodation and students from remote areas.</p><div class="ges-gallery-meta"><div class="ges-gallery-meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></svg><span><strong>Location:</strong> Baghlan Province, Afghanistan</span></div><div class="ges-gallery-meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17"/></svg><span><strong>Date:</strong> 1 Saratan</span></div><div class="ges-gallery-meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span><strong>Year:</strong> 1402</span></div></div></div></article><article class="ges-gallery-card"><div class="ges-gallery-card-cover" data-gallery-cover data-album-index="4"><button class="ges-gallery-cover-open" type="button" aria-label="Open photo album: Four-Year Accommodation Support for 14 Students"><img data-cover-image src="assets/gallery/activities/student-accommodation-01.png" alt="Students sharing a meal in a communal accommodation space." loading="lazy" decoding="async"></button><span class="ges-gallery-cover-category">Student Support &amp; Accommodation</span><div class="ges-gallery-carousel" role="group" aria-label="Photo navigation, 1 photograph"><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="-1" aria-label="Previous photo" disabled aria-disabled="true">‹</button><div class="ges-gallery-carousel-dots" role="group" aria-label="Choose a photo"><button class="ges-gallery-carousel-dot is-active" type="button" data-carousel-index="0" aria-label="Show photo 1" aria-pressed="true"><span class="ges-gallery-sr-only">Photo 1</span></button></div><span class="ges-gallery-carousel-counter" aria-live="polite">1 / 1</span><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="1" aria-label="Next photo" disabled aria-disabled="true">›</button></div></div><div class="ges-gallery-card-body"><h3 class="ges-gallery-card-title">Four-Year Accommodation Support for 14 Students</h3><p class="ges-gallery-description">With the support of charitable friends and responsible community members, GES helped arrange four years of hostel accommodation and the necessary facilities for 14 university students. The initiative aimed to reduce some of the daily pressures on students so they could focus more fully on their studies. A further commitment was made to include 10 additional students in the support package.</p></div></article><article class="ges-gallery-card"><div class="ges-gallery-card-cover" data-gallery-cover data-album-index="5"><button class="ges-gallery-cover-open" type="button" aria-label="Open photo album: Congratulating Graduates of Abu Rayhan Al-Biruni University"><img data-cover-image src="assets/gallery/activities/albiruni-graduation-01.png" alt="A GES representative congratulating a university graduate." loading="lazy" decoding="async"></button><span class="ges-gallery-cover-category">Education &amp; Learning</span><div class="ges-gallery-carousel" role="group" aria-label="Photo navigation, 3 photographs"><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="-1" aria-label="Previous photo">‹</button><div class="ges-gallery-carousel-dots" role="group" aria-label="Choose a photo"><button class="ges-gallery-carousel-dot is-active" type="button" data-carousel-index="0" aria-label="Show photo 1" aria-pressed="true"><span class="ges-gallery-sr-only">Photo 1</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="1" aria-label="Show photo 2" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 2</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="2" aria-label="Show photo 3" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 3</span></button></div><span class="ges-gallery-carousel-counter" aria-live="polite">1 / 3</span><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="1" aria-label="Next photo">›</button></div></div><div class="ges-gallery-card-body"><h3 class="ges-gallery-card-title">Congratulating Graduates of Abu Rayhan Al-Biruni University</h3><p class="ges-gallery-description">On Wednesday, 16 Qaws 1401, GES representatives joined the graduation celebration of students at Abu Rayhan Al-Biruni University. The team congratulated the graduates on completing their academic program and encouraged them to continue pursuing specialized study and professional development. Despite difficult circumstances and uncertainty about the future, these students remained committed to education and became examples for other learners. GES recognized their perseverance as an example of the young people who can help rebuild the country. The hope is that graduation will be not an end to learning, but the beginning of further knowledge, renewal, development, coexistence and service to the community.</p><div class="ges-gallery-meta"><div class="ges-gallery-meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></svg><span><strong>Location:</strong> Abu Rayhan Al-Biruni University, Afghanistan</span></div><div class="ges-gallery-meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17"/></svg><span><strong>Date:</strong> 16 Qaws</span></div><div class="ges-gallery-meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span><strong>Year:</strong> 1401</span></div></div></div></article><article class="ges-gallery-card"><div class="ges-gallery-card-cover" data-gallery-cover data-album-index="6"><button class="ges-gallery-cover-open" type="button" aria-label="Open photo album: Student Engagement and Advocacy for Better Learning Conditions"><img data-cover-image src="assets/gallery/activities/student-advocacy-01.png" alt="A speaker addressing a group of students during an educational gathering." loading="lazy" decoding="async"></button><span class="ges-gallery-cover-category">Education &amp; Learning</span><div class="ges-gallery-carousel" role="group" aria-label="Photo navigation, 3 photographs"><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="-1" aria-label="Previous photo">‹</button><div class="ges-gallery-carousel-dots" role="group" aria-label="Choose a photo"><button class="ges-gallery-carousel-dot is-active" type="button" data-carousel-index="0" aria-label="Show photo 1" aria-pressed="true"><span class="ges-gallery-sr-only">Photo 1</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="1" aria-label="Show photo 2" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 2</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="2" aria-label="Show photo 3" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 3</span></button></div><span class="ges-gallery-carousel-counter" aria-live="polite">1 / 3</span><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="1" aria-label="Next photo">›</button></div></div><div class="ges-gallery-card-body"><h3 class="ges-gallery-card-title">Student Engagement and Advocacy for Better Learning Conditions</h3><p class="ges-gallery-description">GES believes that every practical opportunity to connect with students and advance educational goals should be explored. Students are among the country’s most important assets: many have continued their education and remained alongside their communities through difficult circumstances, choosing to direct their energy toward the future of their own country. This student-focused engagement emphasized that students are the backbone of society and deserve better learning environments. Creating those conditions is a shared responsibility—not an act of pity.</p></div></article><article class="ges-gallery-card"><div class="ges-gallery-card-cover" data-gallery-cover data-album-index="7"><button class="ges-gallery-cover-open" type="button" aria-label="Open photo album: Visit to the Parwan, Kapisa and Panjshir Students’ Community"><img data-cover-image src="assets/gallery/activities/student-community-visit-01.png" alt="A student representative speaking during the visit." loading="lazy" decoding="async"></button><span class="ges-gallery-cover-category">Education &amp; Learning</span><div class="ges-gallery-carousel" role="group" aria-label="Photo navigation, 5 photographs"><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="-1" aria-label="Previous photo">‹</button><div class="ges-gallery-carousel-dots" role="group" aria-label="Choose a photo"><button class="ges-gallery-carousel-dot is-active" type="button" data-carousel-index="0" aria-label="Show photo 1" aria-pressed="true"><span class="ges-gallery-sr-only">Photo 1</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="1" aria-label="Show photo 2" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 2</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="2" aria-label="Show photo 3" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 3</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="3" aria-label="Show photo 4" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 4</span></button><button class="ges-gallery-carousel-dot" type="button" data-carousel-index="4" aria-label="Show photo 5" aria-pressed="false"><span class="ges-gallery-sr-only">Photo 5</span></button></div><span class="ges-gallery-carousel-counter" aria-live="polite">1 / 5</span><button class="ges-gallery-carousel-arrow" type="button" data-carousel-step="1" aria-label="Next photo">›</button></div></div><div class="ges-gallery-card-body"><h3 class="ges-gallery-card-title">Visit to the Parwan, Kapisa and Panjshir Students’ Community</h3><p class="ges-gallery-description">GES visited the students’ community representing Parwan, Kapisa and Panjshir and held focused conversations with a number of students. The visit provided an opportunity to meet students, listen to their perspectives and strengthen connections with their community. GES reaffirmed its readiness to cooperate with any student community, council or organization that takes meaningful steps to support students and improve their circumstances. GES welcomes constructive collaboration and remains committed to serving students.</p><div class="ges-gallery-meta"><div class="ges-gallery-meta-row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></svg><span><strong>Location:</strong> Parwan, Kapisa and Panjshir Students’ Community</span></div></div></div></article></div>
+    </div>
+  </section>
+  <dialog class="ges-gallery-dialog" id="galleryDialog" aria-labelledby="galleryDialogTitle">
+    <div class="ges-gallery-album-dialog">
+      <button class="ges-gallery-dialog-close" id="galleryDialogClose" type="button" aria-label="Close activity details">×</button>
+      <header class="ges-gallery-album-header">
+        <span class="ges-gallery-category" id="galleryDialogCategory" hidden></span>
+        <h2 id="galleryDialogTitle">GES Activity</h2>
+        <p id="galleryDialogDescription" hidden></p>
+        <div class="ges-gallery-meta" id="galleryDialogMeta" hidden></div>
+        <span class="ges-gallery-album-photo-count" id="galleryDialogPhotoCount"></span>
+      </header>
+      <section class="ges-gallery-album-photographs" aria-labelledby="galleryDialogPhotosTitle">
+        <h3 id="galleryDialogPhotosTitle">Activity Photographs</h3>
+        <div class="ges-gallery-detail-grid" id="galleryDialogPhotos"></div>
+      </section>
+    </div>
+  </dialog>
+  <dialog class="ges-gallery-lightbox" id="galleryLightbox" aria-label="Photograph viewer">
+    <button class="ges-gallery-lightbox-close" id="galleryLightboxClose" type="button" aria-label="Close photograph">×</button>
+    <button class="ges-gallery-lightbox-nav is-previous" id="galleryLightboxPrevious" type="button" aria-label="Previous photograph">‹</button>
+    <div class="ges-gallery-lightbox-content">
+      <img id="galleryLightboxImage" src="" alt="">
+      <p id="galleryLightboxCaption" hidden></p>
+      <span id="galleryLightboxCounter" class="ges-gallery-lightbox-counter"></span>
+    </div>
+    <button class="ges-gallery-lightbox-nav is-next" id="galleryLightboxNext" type="button" aria-label="Next photograph">›</button>
+  </dialog>
+</main>
+<section class="about-movement-callout site-wide-movement-callout"><div class="wrap"><p class="eyebrow">GET INVOLVED</p><h2>Make a difference with GES</h2><p>Join our community as a learner, volunteer, partner or supporter. Share your skills, support our work, or work with us to create more learning opportunities for young people.</p><div class="movement-actions"><a class="btn btn-light-outline movement-volunteer-btn" href="volunteer.html">Volunteer With Us</a><a class="btn btn-gold" href="support.html">Donate to GES</a><a class="btn btn-light-outline" href="partner.html">Partner With Us</a></div></div></section><footer class="footer ges-footer">
+<div class="wrap ges-footer-grid">
+<section class="ges-footer-brand">
+<a aria-label="Global Elite Students home" class="brand brand-footer" href="index.html"><span class="brand-mark" id="footerBrandMark">GES</span><span class="brand-name" translate="no"><b id="footerBrandName">GLOBAL ELITE<br/>STUDENTS</b></span></a>
+<p id="footerDescription">Connecting young people and women to equitable education, practical skills, leadership, and global opportunities through youth-led learning and community action — from Afghanistan to the world.</p>
+<a class="ges-footer-email" href="mailto:globalelitestudents@gmail.com" id="footerEmailLink"><span aria-hidden="true">✉</span> <span id="footerEmail">globalelitestudents@gmail.com</span></a>
+<a aria-disabled="true" aria-label="Organization Profile PDF" class="ges-profile-link" href="#" id="footerProfileLink"><span aria-hidden="true">⇩</span> <span id="footerProfileText">Organization profile will be available soon.</span></a>
+<div class="ges-recognition"><span class="ges-recognition-label" id="footerAccreditationTitle">Organizational recognition</span><span class="ges-status" id="footerAccreditationStatus">In progress</span><p id="footerAccreditationNote">GES is working toward formal recognition and accreditation.</p></div>
+</section>
+<nav aria-label="About GES" class="ges-footer-nav"><h3 id="footerAboutTitle">About Us</h3><a href="about.html">Who We Are</a><a href="about.html#mission">Our Mission &amp; Vision</a><a href="about.html#story">Our Story</a><a href="team.html">Meet Our Team</a><a href="about.html#whatWeDoHome">What We Do</a><a href="programs.html">Our Programs</a><a href="departments.html">Our Departments</a><a href="impact.html">Our Impact</a><a href="stories.html">Impact Stories</a><a href="faqs.html">FAQs</a><a href="contact.html">Contact</a></nav>
+<nav aria-label="Get Involved" class="ges-footer-nav"><h3 id="footerGetInvolvedTitle">Get Involved</h3><a href="membership.html">Become a Member</a><a href="student-registration.html">Become a GES Student</a><a href="volunteer.html">Volunteer With Us</a><a href="ambassador-application.html">Become a GES Ambassador</a><a href="partner.html">Partner With GES</a><a href="support.html">Donate to GES</a><a href="donate.html">Donation Information</a><a href="ambassadors.html">Global Ambassadors</a><a href="events.html">Events &amp; Webinars</a><a href="verify.html">Verify a GES ID</a></nav>
+<section class="ges-footer-subscribe"><h3 id="footerSubscribeTitle">Stay in the loop</h3><p id="footerSubscribeDescription">Get occasional updates about GES programs, events, learning resources and opportunities.</p>
+<form class="newsletter-form ges-footer-form" data-netlify="true" method="POST" name="newsletter"><input name="form-name" type="hidden" value="newsletter"/><label class="sr-only" for="footerNewsletterEmail">Email address</label><input id="footerNewsletterEmail" name="email" placeholder="Your email address" required="" type="email"/><label class="newsletter-consent"><input name="privacy-consent" required="" type="checkbox"/> <span id="newsletterConsent">I agree to the</span> <a href="privacy-policy.html">Privacy Policy</a>.</label><button class="btn btn-gold" id="footerSubscribeButton" type="submit">Subscribe</button><small id="newsletterNote">Your email will only be used for GES updates.</small></form>
+</section>
+</div>
+<div class="wrap ges-footer-social-row"><h3 id="footerSocialTitle">Connect with us</h3><div class="social-links" id="aesSocialLinks"><span class="social-loading">Social media links</span></div></div>
+<div class="wrap footer-bottom ges-footer-bottom"><span id="footerCopyright">© 2016–2026 Global Elite Students (GES). All rights reserved.</span><span id="footerDisclaimer"></span><a href="privacy-policy.html">Privacy Policy</a></div>
+</footer><script type="application/json" id="gesGalleryEmbeddedData">[{"title":"Student Discount Collaboration with Kabul Haircut & Men's Barbershop","category":"Community Support & Student Benefits","description":"Global Elite Students (GES) coordinated with Kabul Haircut & Men's Barbershop in Samangan to make grooming services more affordable for students. The salon offered discounts of up to 60%, and hair and beard services were made available for 40 AFN. GES also contributed to the costs of this initiative. The collaboration was intended to make an everyday service more accessible to students.","location":"Kabul Haircut & Men’s Barbershop, Qosh-e Asiab, Karte Solh Road, Samangan, Afghanistan","date":"9 Mizan","photos":[{"image":"assets/gallery/activities/barber-exterior.png","alt":"Exterior view and sign of Kabul Haircut & Men's Barbershop.","caption":"The exterior of Kabul Haircut & Men’s Barbershop."},{"image":"assets/gallery/activities/barber-interior.png","alt":"Inside the men's barbershop during the student-support collaboration.","caption":"A moment inside the salon during the collaboration."}],"published":true},{"title":"Visit to Adult Learning Center (ALC) for Student Training Discounts","category":"Education & Learning","description":"On 9 Mizan, GES visited student accommodation rooms associated with Samangan University and met with the Adult Learning Center (ALC) to discuss special learning discounts for students. The center’s management pledged to cooperate and offer discounts of up to 100% across its training programs, depending on each student’s circumstances. This understanding was intended to help students access further learning and skills development.","location":"Adult Learning Center (ALC), Mokhaberat Road, Samangan, Afghanistan","date":"9 Mizan","photos":[{"image":"assets/gallery/activities/alc-building.png","alt":"The exterior of the Adult Learning Center (ALC) in Samangan.","caption":"Adult Learning Center (ALC), Samangan."}],"published":true},{"title":"Eid Visits and Gifts for Students and Community Members","category":"Community Support & Humanitarian Assistance","description":"On 6 Saratan 1402, the GES team, together with friends and fellow volunteers, visited private student residences and the homes where students lived near municipal shops and the shops by the university entrance. Many students had travelled from distant parts of the country and were unable to spend Eid with their families; some had been away from home for around three months. GES shared Eid gifts and greetings with dozens of students and other community members, aiming to bring a little happiness and companionship during the holiday. The initiative reflected GES’s belief that the joy of Eid is found in seeing students smile.","location":"Private student residences and student homes near the municipal shops and the shops by the Al-Biruni University entrance","date":"6 Saratan","year":"1402","photos":[{"image":"assets/gallery/activities/eid-visit-01.png","alt":"Three young men together during the Eid student outreach.","caption":"A moment from the Eid visit."},{"image":"assets/gallery/activities/eid-visit-02.png","alt":"A handwritten note and cash contribution connected with the Eid activity.","caption":"A record associated with the Eid initiative."},{"image":"assets/gallery/activities/eid-visit-03.png","alt":"A room in a student residence.","caption":"Student accommodation visited during the initiative."},{"image":"assets/gallery/activities/eid-visit-04.png","alt":"A GES representative handing support to a student.","caption":"Sharing Eid support with a student."},{"image":"assets/gallery/activities/eid-visit-05.png","alt":"The entrance to the university area.","caption":"The university entrance area."}],"published":true},{"title":"Launch of GES’s Fifth Annual Student Support Initiative in Baghlan","category":"Community Support & Humanitarian Assistance","description":"On 1 Saratan 1402, Global Elite Students (GES), with volunteer students and the support of charitable partners, began the fifth round of its annual assistance initiative in Baghlan. The first distribution included stationery packs for students in need. More than 50 financially disadvantaged students had been identified for support, with assistance planned in stages according to their needs. Beyond financial and essential-item support, GES also set out to seek special student discounts through private learning centers, sports clubs, libraries, internet cafés, city buses, health centers and barbershops. The initiative gives particular attention to students living far from their families, those without access to university accommodation and students from remote areas.","location":"Baghlan Province, Afghanistan","date":"1 Saratan","year":"1402","photos":[{"image":"assets/gallery/activities/baghlan-support-01.png","alt":"A student receiving a support item as part of the Baghlan initiative.","caption":"A student-support handover."},{"image":"assets/gallery/activities/baghlan-support-02.png","alt":"Pens and stationery prepared for student support.","caption":"Stationery prepared for distribution."},{"image":"assets/gallery/activities/baghlan-support-03.png","alt":"A student receiving educational support materials.","caption":"Providing learning-related support."},{"image":"assets/gallery/activities/baghlan-support-04.png","alt":"A student receiving a learning resource.","caption":"A moment during the distribution."},{"image":"assets/gallery/activities/baghlan-support-05.png","alt":"A stack of books and study materials.","caption":"Books and study materials."},{"image":"assets/gallery/activities/baghlan-support-06.png","alt":"A GES representative handing a support item to a student.","caption":"A further student-support handover."}],"published":true},{"title":"Four-Year Accommodation Support for 14 Students","category":"Student Support & Accommodation","description":"With the support of charitable friends and responsible community members, GES helped arrange four years of hostel accommodation and the necessary facilities for 14 university students. The initiative aimed to reduce some of the daily pressures on students so they could focus more fully on their studies. A further commitment was made to include 10 additional students in the support package.","photos":[{"image":"assets/gallery/activities/student-accommodation-01.png","alt":"Students sharing a meal in a communal accommodation space.","caption":"A shared moment in the student accommodation."}],"published":true},{"title":"Congratulating Graduates of Abu Rayhan Al-Biruni University","category":"Education & Learning","description":"On Wednesday, 16 Qaws 1401, GES representatives joined the graduation celebration of students at Abu Rayhan Al-Biruni University. The team congratulated the graduates on completing their academic program and encouraged them to continue pursuing specialized study and professional development. Despite difficult circumstances and uncertainty about the future, these students remained committed to education and became examples for other learners. GES recognized their perseverance as an example of the young people who can help rebuild the country. The hope is that graduation will be not an end to learning, but the beginning of further knowledge, renewal, development, coexistence and service to the community.","location":"Abu Rayhan Al-Biruni University, Afghanistan","date":"16 Qaws","year":"1401","photos":[{"image":"assets/gallery/activities/albiruni-graduation-01.png","alt":"A GES representative congratulating a university graduate.","caption":"Congratulating a graduate."},{"image":"assets/gallery/activities/albiruni-graduation-02.png","alt":"A group of graduates celebrating their achievement.","caption":"Graduates celebrating together."},{"image":"assets/gallery/activities/albiruni-graduation-03.png","alt":"A group photograph with university graduates.","caption":"A group moment with the graduates."}],"published":true},{"title":"Student Engagement and Advocacy for Better Learning Conditions","category":"Education & Learning","description":"GES believes that every practical opportunity to connect with students and advance educational goals should be explored. Students are among the country’s most important assets: many have continued their education and remained alongside their communities through difficult circumstances, choosing to direct their energy toward the future of their own country. This student-focused engagement emphasized that students are the backbone of society and deserve better learning environments. Creating those conditions is a shared responsibility—not an act of pity.","photos":[{"image":"assets/gallery/activities/student-advocacy-01.png","alt":"A speaker addressing a group of students during an educational gathering.","caption":"Addressing students during an engagement session."},{"image":"assets/gallery/activities/student-advocacy-02.png","alt":"A group photograph with students.","caption":"A group moment with students."},{"image":"assets/gallery/activities/student-advocacy-03.png","alt":"Students and organizers gathered outdoors.","caption":"Students and organizers together."}],"published":true},{"title":"Visit to the Parwan, Kapisa and Panjshir Students’ Community","category":"Education & Learning","description":"GES visited the students’ community representing Parwan, Kapisa and Panjshir and held focused conversations with a number of students. The visit provided an opportunity to meet students, listen to their perspectives and strengthen connections with their community. GES reaffirmed its readiness to cooperate with any student community, council or organization that takes meaningful steps to support students and improve their circumstances. GES welcomes constructive collaboration and remains committed to serving students.","location":"Parwan, Kapisa and Panjshir Students’ Community","photos":[{"image":"assets/gallery/activities/student-community-visit-01.png","alt":"A student representative speaking during the visit.","caption":"A student representative speaking."},{"image":"assets/gallery/activities/student-community-visit-02.png","alt":"Students attending a meeting during the visit.","caption":"Students taking part in the gathering."},{"image":"assets/gallery/activities/student-community-visit-03.png","alt":"A wider view of the student gathering.","caption":"A wider view of the meeting."},{"image":"assets/gallery/activities/student-community-visit-04.png","alt":"A speaker addressing students during the gathering.","caption":"Addressing students."},{"image":"assets/gallery/activities/student-community-visit-05.png","alt":"A group photograph with members of the students’ community.","caption":"A group moment with the students’ community."}],"published":true}]</script>
+<script type="application/json" id="gesGalleryEmbeddedPreviewData">[{"title":"English Reading & Communication Session","category":"English & Communication Skills","description":"Sample description: a learning-session entry showing how a short account of an English activity appears in the gallery.","department":"English & Communication Department","location":"Charikar, Parwan, Afghanistan","date":"2025-03-14","year":"2025","event":"English Learning Session","image":"assets/gallery/sample-01.svg","alt":"Illustrative sample artwork for an English learning session.","isSample":true,"published":false},{"title":"Digital Skills & AI Learning Workshop","category":"Digital Skills & AI","description":"Sample description: an example record for a digital-literacy or introductory artificial-intelligence workshop.","department":"Digital Skills & AI Department","location":"Kabul, Afghanistan","date":"2025-05-22","year":"2025","event":"Digital Learning Workshop","image":"assets/gallery/sample-02.svg","alt":"Illustrative sample artwork for a digital skills workshop.","isSample":true,"published":false},{"title":"Youth Leadership Development Workshop","category":"Youth Leadership & Development","description":"Sample description: an example of a leadership activity focused on teamwork, communication and personal development.","department":"Youth Leadership Department","location":"Charikar, Parwan, Afghanistan","date":"2024-08-19","year":"2024","event":"Leadership Development Workshop","image":"assets/gallery/sample-03.svg","alt":"Illustrative sample artwork for a youth leadership workshop.","isSample":true,"published":false},{"title":"Education & Learning Support Activity","category":"Education & Learning","description":"Sample description: a sample caption for an educational activity or learning-support initiative.","department":"Education Department","location":"Parwan, Afghanistan","date":"2024-04-11","year":"2024","event":"Learning Support Activity","image":"assets/gallery/sample-04.svg","alt":"Illustrative sample artwork for an education activity.","isSample":true,"published":false},{"title":"Scholarship Guidance & Global Opportunities","category":"Scholarships & Global Opportunities","description":"Sample description: an example record for a session sharing information about scholarships, courses and international opportunities.","department":"Opportunities Department","location":"Online","date":"2026-02-07","year":"2026","event":"Global Opportunities Information Session","image":"assets/gallery/sample-05.svg","alt":"Illustrative sample artwork for a scholarship guidance session.","isSample":true,"published":false},{"title":"Arts, Literature & Cultural Expression","category":"Arts, Literature & Culture","description":"Sample description: a sample entry for a creative activity involving literature, poetry, art or cultural expression.","department":"Arts & Culture Department","location":"Kabul, Afghanistan","date":"2025-10-09","year":"2025","event":"Creative Expression Activity","image":"assets/gallery/sample-06.svg","alt":"Illustrative sample artwork for an arts and culture activity.","isSample":true,"published":false},{"title":"Community School Supplies Support","category":"Community Support & Humanitarian Assistance","description":"Sample description: an example caption for an education-support or community-assistance activity.","department":"Community Support Department","location":"Parwan, Afghanistan","date":"2023-09-16","year":"2023","event":"School Supplies Support","image":"assets/gallery/sample-07.svg","alt":"Illustrative sample artwork for a community school supplies activity.","isSample":true,"published":false},{"title":"GES Educational Webinar","category":"Events & Webinars","description":"Sample description: an example entry for an online webinar or public learning event.","department":"Events & Programs Department","location":"Online","date":"2026-03-12","year":"2026","event":"Educational Webinar","image":"assets/gallery/sample-08.svg","alt":"Illustrative sample artwork for an educational webinar.","isSample":true,"published":false},{"title":"Volunteer Coordination & Team Meeting","category":"Volunteers & Ambassadors","description":"Sample description: an example record for volunteer coordination, team planning or ambassador engagement.","department":"Volunteer Coordination","location":"Kabul, Afghanistan","date":"2025-12-05","year":"2025","event":"Volunteer Team Meeting","image":"assets/gallery/sample-09.svg","alt":"Illustrative sample artwork for a volunteer team meeting.","isSample":true,"published":false},{"title":"Community Partnership Meeting","category":"Partnerships & Outreach","description":"Sample description: a demonstration record for a community outreach or partnership meeting.","department":"Partnerships Department","location":"Kabul, Afghanistan","date":"2026-04-20","year":"2026","event":"Partnership & Outreach Meeting","image":"assets/gallery/sample-10.svg","alt":"Illustrative sample artwork for a partnership meeting.","isSample":true,"published":false}]</script>
+<script src="site.js?v=ges-global-adaptive-l10n-20261213-v1"></script><script src="assets/ges-gallery.js?v=ges-gallery-controls-enlarged-20261212"></script>
+<script id="ges-gallery-read-more-script">
+(() => {
+  const section = document.querySelector('.ges-gallery-section');
+  if (!section) return;
+
+  const iconMarkup = {
+    Location: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></svg>',
+    Date: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17"/></svg>',
+    Year: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>'
+  };
+  const keys = ['Location', 'Date', 'Year'];
+
+  function readMetadata(card) {
+    const values = { Location: 'Not specified', Date: 'Not specified', Year: 'Not specified' };
+    const oldMeta = card.querySelector('.ges-gallery-meta');
+    if (!oldMeta) return values;
+
+    oldMeta.querySelectorAll('.ges-gallery-meta-row').forEach((row) => {
+      const label = row.querySelector('strong');
+      if (!label) return;
+      const key = label.textContent.trim().replace(/:$/, '');
+      if (!Object.prototype.hasOwnProperty.call(values, key)) return;
+      const valueNode = row.querySelector('.ges-gallery-meta-value') || row.querySelector('span') || row;
+      let value = valueNode.textContent.trim();
+      value = value.replace(new RegExp('^' + key + '\\s*:\\s*', 'i'), '').trim();
+      if (value) values[key] = value;
+    });
+    return values;
+  }
+
+  function makeMetadata(card) {
+    const values = readMetadata(card);
+    const meta = document.createElement('div');
+    meta.className = 'ges-gallery-meta';
+    keys.forEach((key) => {
+      const row = document.createElement('div');
+      row.className = 'ges-gallery-meta-row';
+      row.innerHTML = iconMarkup[key];
+      const label = document.createElement('strong');
+      label.textContent = key + ':';
+      const value = document.createElement('span');
+      value.className = 'ges-gallery-meta-value';
+      value.textContent = values[key] || 'Not specified';
+      row.append(label, value);
+      meta.appendChild(row);
+    });
+    return meta;
+  }
+
+  function lineHeightOf(element) {
+    const css = getComputedStyle(element);
+    const value = parseFloat(css.lineHeight);
+    return Number.isFinite(value) ? value : parseFloat(css.fontSize) * 1.55;
+  }
+
+  function getPreviewText(fullText, description, titleText) {
+    const words = fullText.split(/\s+/).filter(Boolean);
+    if (!words.length) return { text: '', needsButton: false };
+
+    const measure = document.createElement('p');
+    measure.className = description.className;
+    measure.style.cssText = [
+      'position:fixed!important', 'left:-10000px!important', 'top:0!important',
+      'visibility:hidden!important', 'pointer-events:none!important',
+      'width:' + description.clientWidth + 'px!important',
+      'height:auto!important', 'min-height:0!important', 'max-height:none!important',
+      'overflow:visible!important', 'margin:0!important', 'padding:0!important'
+    ].join(';');
+    const textNode = document.createElement('span');
+    textNode.className = 'ges-gallery-description-text';
+    const more = document.createElement('button');
+    more.type = 'button';
+    more.className = 'ges-gallery-read-more';
+    more.textContent = 'Read More';
+    measure.append(textNode, more);
+    description.parentElement.appendChild(measure);
+
+    const maxHeight = lineHeightOf(description) * 3 + 1;
+    const fits = (count) => {
+      const value = words.slice(0, count).join(' ') + (count < words.length ? '… ' : ' ');
+      textNode.textContent = value;
+      return measure.getBoundingClientRect().height <= maxHeight;
+    };
+
+    // If the whole description fits without a control, do not add a redundant button.
+    textNode.textContent = fullText + ' ';
+    if (measure.getBoundingClientRect().height <= maxHeight) {
+      measure.remove();
+      return { text: fullText, needsButton: false };
+    }
+
+    let low = 1, high = words.length - 1, best = 0;
+    while (low <= high) {
+      const mid = Math.floor((low + high) / 2);
+      if (fits(mid)) { best = mid; low = mid + 1; }
+      else high = mid - 1;
+    }
+    if (best === 0) best = 1;
+    const preview = words.slice(0, best).join(' ') + '…';
+    measure.remove();
+    return { text: preview, needsButton: true };
+  }
+
+  function enhanceCard(card) {
+    if (!(card instanceof HTMLElement) || card.dataset.readMoreReady === 'true') return;
+    const description = card.querySelector('.ges-gallery-description');
+    const body = card.querySelector('.ges-gallery-card-body');
+    if (!body) return;
+
+    const meta = makeMetadata(card);
+    const previousMeta = card.querySelector('.ges-gallery-meta');
+    if (previousMeta) previousMeta.remove();
+
+    if (!description) {
+      body.appendChild(meta);
+      card.dataset.readMoreReady = 'true';
+      return;
+    }
+
+    const fullText = (description.textContent || '').replace(/\s+/g, ' ').trim();
+    card.dataset.fullDescription = fullText;
+    description.replaceChildren();
+    const preview = getPreviewText(fullText, description, card.querySelector('.ges-gallery-card-title')?.textContent.trim() || 'this activity');
+    const descriptionText = document.createElement('span');
+    descriptionText.className = 'ges-gallery-description-text';
+    descriptionText.textContent = preview.text;
+    description.appendChild(descriptionText);
+
+    if (preview.needsButton) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'ges-gallery-read-more';
+      button.textContent = 'Read More';
+      button.setAttribute('aria-expanded', 'false');
+      button.setAttribute('aria-label', 'Read more about ' + (card.querySelector('.ges-gallery-card-title')?.textContent.trim() || 'this activity'));
+      description.appendChild(button);
+
+      // Toggle only the clicked card; neighbouring cards keep their own collapsed state and size.
+      card.dataset.previewDescription = preview.text;
+      button.addEventListener('click', (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        const expanded = button.getAttribute('aria-expanded') !== 'true';
+        card.classList.toggle('is-expanded', expanded);
+        descriptionText.textContent = expanded ? card.dataset.fullDescription : card.dataset.previewDescription;
+        button.textContent = expanded ? 'Read Less' : 'Read More';
+        button.setAttribute('aria-expanded', String(expanded));
+      });
+    }
+
+    description.insertAdjacentElement('afterend', meta);
+    card.dataset.readMoreReady = 'true';
+  }
+
+  function enhanceWithin(root) {
+    if (root instanceof Element && root.matches('.ges-gallery-card')) enhanceCard(root);
+    if (root && typeof root.querySelectorAll === 'function') {
+      root.querySelectorAll('.ges-gallery-card').forEach(enhanceCard);
+    }
+  }
+
+  enhanceWithin(section);
+  const observer = new MutationObserver((records) => {
+    records.forEach((record) => {
+      record.addedNodes.forEach((node) => {
+        if (node.nodeType === Node.ELEMENT_NODE) enhanceWithin(node);
+      });
+    });
+  });
+  observer.observe(section, { childList: true, subtree: true });
+
+  // Recalculate the excerpt at responsive widths while keeping toggle state local to each card.
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      section.querySelectorAll('.ges-gallery-card[data-read-more-ready="true"]').forEach((card) => {
+        if (card.classList.contains('is-expanded')) return;
+        const description = card.querySelector('.ges-gallery-description');
+        const span = description?.querySelector('.ges-gallery-description-text');
+        if (!description || !span) return;
+        const fullText = card.dataset.fullDescription || '';
+        const preview = getPreviewText(fullText, description, card.querySelector('.ges-gallery-card-title')?.textContent.trim() || 'this activity');
+        card.dataset.previewDescription = preview.text;
+        span.textContent = preview.text;
+        let button = description.querySelector('.ges-gallery-read-more');
+        if (preview.needsButton && !button) {
+          button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'ges-gallery-read-more';
+          button.textContent = 'Read More';
+          button.setAttribute('aria-expanded', 'false');
+          button.addEventListener('click', (event) => {
+            event.preventDefault(); event.stopPropagation();
+            const expanded = button.getAttribute('aria-expanded') !== 'true';
+            card.classList.toggle('is-expanded', expanded);
+            span.textContent = expanded ? card.dataset.fullDescription : card.dataset.previewDescription;
+            button.textContent = expanded ? 'Read Less' : 'Read More';
+            button.setAttribute('aria-expanded', String(expanded));
+          });
+          description.appendChild(button);
+        } else if (!preview.needsButton && button) {
+          button.remove();
+        }
+      });
+    }, 120);
+  });
+  window.addEventListener('load', () => window.dispatchEvent(new Event('resize')), { once: true });
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => window.dispatchEvent(new Event('resize')));
+  }
+})();
+</script>
+<div aria-hidden="true" class="google-translate-hidden" id="google_translate_element"></div><script async="" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<script id="ges-gallery-card-equalizer">
+(() => {
+  const section = document.querySelector('.ges-gallery-section');
+  const grid = section?.querySelector('.ges-gallery-grid');
+  if (!section || !grid) return;
+
+  let rafPending = false;
+  let resizeTimer = 0;
+
+  const important = (element, property, value) => {
+    element.style.setProperty(property, value, 'important');
+  };
+
+  function equalizeGalleryCards() {
+    rafPending = false;
+    const cards = Array.from(grid.querySelectorAll('.ges-gallery-card'));
+    if (!cards.length) return;
+
+    // Measure full, unclipped titles first, then reserve the same title height on every card.
+    const titles = cards.map(card => card.querySelector('.ges-gallery-card-title')).filter(Boolean);
+    titles.forEach(title => {
+      important(title, 'height', 'auto');
+      important(title, 'min-height', '0px');
+      important(title, 'max-height', 'none');
+    });
+    const titleHeight = Math.max(0, ...titles.map(title => title.getBoundingClientRect().height));
+    titles.forEach(title => important(title, 'min-height', `${titleHeight}px`));
+
+    // Each metadata row is measured independently so Location, Date and Year line up
+    // across every card, even when a longer location wraps onto another line.
+    for (let rowIndex = 0; rowIndex < 3; rowIndex += 1) {
+      const rows = cards
+        .map(card => card.querySelectorAll('.ges-gallery-meta-row')[rowIndex])
+        .filter(Boolean);
+      rows.forEach(row => {
+        important(row, 'height', 'auto');
+        important(row, 'min-height', '0px');
+      });
+      const rowHeight = Math.max(0, ...rows.map(row => row.getBoundingClientRect().height));
+      rows.forEach(row => important(row, 'min-height', `${rowHeight}px`));
+    }
+
+    // All collapsed cards receive the same minimum height. The clicked card can still
+    // grow naturally while expanded; neighbouring cards keep their collapsed height.
+    cards.forEach(card => important(card, 'min-height', '0px'));
+    const collapsedCards = cards.filter(card => !card.classList.contains('is-expanded'));
+    const commonCardHeight = Math.max(0, ...collapsedCards.map(card => card.getBoundingClientRect().height));
+    cards.forEach(card => important(card, 'min-height', `${commonCardHeight}px`));
+  }
+
+  function scheduleEqualize() {
+    if (rafPending) return;
+    rafPending = true;
+    requestAnimationFrame(() => requestAnimationFrame(equalizeGalleryCards));
+  }
+
+  scheduleEqualize();
+
+  const observer = new MutationObserver(scheduleEqualize);
+  observer.observe(grid, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['class', 'hidden'] });
+
+  window.addEventListener('resize', () => {
+    window.clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(scheduleEqualize, 260);
+  });
+  window.addEventListener('load', scheduleEqualize, { once: true });
+  if (document.fonts?.ready) document.fonts.ready.then(scheduleEqualize);
+})();
+</script>
+</body></html>

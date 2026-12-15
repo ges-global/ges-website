@@ -1,0 +1,98 @@
+[
+  {
+    "value": "≈27,000",
+    "label": "Students in Our Programs",
+    "note": "Approximately 27,000 learners reached through GES programs and activities.",
+    "published": true,
+    "iconType": "education",
+    "iconImage": ""
+  },
+  {
+    "value": "250",
+    "label": "Active Volunteers",
+    "note": "Total active volunteers contributing time and skills to GES activities.",
+    "published": true,
+    "iconType": "volunteers",
+    "iconImage": ""
+  },
+  {
+    "value": "50",
+    "label": "Leadership Program Graduates",
+    "note": "Total participants who have graduated from GES leadership development programs.",
+    "published": true,
+    "iconType": "leadership",
+    "iconImage": ""
+  },
+  {
+    "value": "13,000",
+    "label": "Women Supported",
+    "note": "Women reached through GES educational and community support initiatives.",
+    "published": true,
+    "iconType": "women",
+    "iconImage": ""
+  },
+  {
+    "value": "1",
+    "label": "Countries & Regions Reached",
+    "note": "GES activities and engagement have reached one country.",
+    "published": true,
+    "iconType": "globe",
+    "iconImage": ""
+  },
+  {
+    "value": "100%",
+    "label": "Free Learning Access",
+    "note": "GES learning opportunities are provided without a participation fee.",
+    "published": true,
+    "iconType": "commitment",
+    "iconImage": ""
+  },
+  {
+    "value": "1,000+",
+    "label": "Learning Resources Shared",
+    "note": "More than 1,000 educational and learning resources shared through GES channels and activities.",
+    "published": true,
+    "iconType": "book",
+    "iconImage": ""
+  },
+  {
+    "value": "1,200+",
+    "label": "Events & Webinars Hosted",
+    "note": "More than 1,200 sessions and webinars in total, as reported by GES.",
+    "published": true,
+    "iconType": "event",
+    "iconImage": ""
+  },
+  {
+    "value": "50+",
+    "label": "Skills Development Workshops",
+    "note": "More than 50 skills development workshops organized or facilitated by GES.",
+    "published": true,
+    "iconType": "workshop",
+    "iconImage": ""
+  },
+  {
+    "value": "1,000+",
+    "label": "Scholarship Opportunities Shared",
+    "note": "More than 1,000 scholarship and fellowship opportunities shared with the GES community.",
+    "published": true,
+    "iconType": "scholarship",
+    "iconImage": ""
+  },
+  {
+    "value": "30+",
+    "label": "Community Initiatives",
+    "note": "More than 30 community initiatives organized, supported or delivered with local collaborators.",
+    "published": true,
+    "iconType": "community",
+    "iconImage": ""
+  },
+  {
+    "value": "5+",
+    "label": "Partner Organizations",
+    "note": "More than five organizations collaborating with GES through partnerships or activities.",
+    "published": true,
+    "iconType": "partners",
+    "iconImage": ""
+  }
+]

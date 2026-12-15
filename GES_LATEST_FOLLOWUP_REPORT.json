@@ -1,0 +1,55 @@
+{
+  "html_pages": 32,
+  "shared_nav_icon_replacements": {
+    "volunteer.html": 29,
+    "ambassador-application.html": 29,
+    "partner.html": 29
+  },
+  "shared_nav_instances": {
+    "volunteer.html": 29,
+    "ambassador-application.html": 29,
+    "partner.html": 29
+  },
+  "homepage_icon_replacements": {
+    "volunteer": 1,
+    "ambassador": 1,
+    "partner": 1
+  },
+  "get_involved_page_icon_replacements": {
+    "volunteer": 1,
+    "ambassador": 1,
+    "partner": 1
+  },
+  "impact_link_present_and_correct": true,
+  "mobile_involved_single_column_rule": true,
+  "purpose_desktop_alignment": {
+    "left_heading_shift_px": 12,
+    "right_copy_shift_px": 12,
+    "mobile_reset": true
+  },
+  "why_choose_spacing": "Reduced vertical gaps, row height and item padding while preserving all five statements.",
+  "get_involved_mobile_layout": "Homepage pathway cards use one column below 760px.",
+  "icon_updates": {
+    "volunteer": "Two people with raised arms",
+    "ambassador": "Globe with adjacent location pin",
+    "partnership": "Handshake",
+    "surfaces": [
+      "homepage cards",
+      "shared navigation panels",
+      "Get Involved pathway cards"
+    ]
+  },
+  "impact_cta": {
+    "text": "See the full impact →",
+    "href": "impact.html"
+  },
+  "stylesheet_cache_busting": "Updated to ges-stage3-final-polish-20261211b in all 29 pages that load the shared stylesheet.",
+  "static_checks": {
+    "html_pages_parsed": 32,
+    "json_data_files_parsed": 27,
+    "javascript_node_check": "passed",
+    "updated_stylesheet_css_parse": "passed, 0 top-level parse errors",
+    "zip_integrity": "will be checked after packaging"
+  },
+  "browser_visual_check": "Not completed: the available Chromium runtime blocked local page navigation (ERR_BLOCKED_BY_ADMINISTRATOR). The three new icon SVGs were separately rendered and visually inspected."
+}
