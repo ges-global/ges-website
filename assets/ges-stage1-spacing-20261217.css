@@ -1,0 +1,22 @@
+/* GES Stage 1 — restrained section spacing on Home and About Us only. */
+body.home-page main>section.section,
+body.about-page main>section.section{
+  padding-block:clamp(42px,4.5vw,60px)!important;
+}
+body.home-page main>section.section>.wrap,
+body.about-page main>section.section>.wrap{min-width:0}
+body.home-page main>.section .section-head,
+body.about-page main>.section .section-head{margin-bottom:clamp(18px,2vw,24px)}
+body.about-page .about-intro-grid{gap:clamp(20px,2.7vw,34px)}
+body.about-page .ges-founder-card .ges-founder-role{display:block}
+body.about-page .ges-founder-card .ges-founder-role-secondary{margin-top:5px}
+@media(max-width:760px){
+  body.home-page main>section.section,
+  body.about-page main>section.section{padding-block:36px!important}
+  body.home-page main>.section .section-head,
+  body.about-page main>.section .section-head{margin-bottom:18px}
+  body.about-page .about-intro-grid{gap:22px}
+}
+@media(prefers-reduced-motion:reduce){
+  body.about-page .about-photo-card img{transition:none}
+}
