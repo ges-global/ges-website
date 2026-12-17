@@ -8,7 +8,7 @@
     "iconImage": ""
   },
   {
-    "value": "250",
+    "value": "250+",
     "label": "Active Volunteers",
     "note": "Total active volunteers contributing time and skills to GES activities.",
     "published": true,
@@ -16,7 +16,7 @@
     "iconImage": ""
   },
   {
-    "value": "50",
+    "value": "50+",
     "label": "Leadership Program Graduates",
     "note": "Total participants who have graduated from GES leadership development programs.",
     "published": true,
@@ -24,7 +24,7 @@
     "iconImage": ""
   },
   {
-    "value": "13,000",
+    "value": "13,000+",
     "label": "Women Supported",
     "note": "Women reached through GES educational and community support initiatives.",
     "published": true,
