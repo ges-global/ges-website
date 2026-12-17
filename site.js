@@ -823,25 +823,14 @@ function departmentIconSvg(type){
 async function initDepartments(){
  const host=$('#departmentList');if(!host)return;
  const items=(await readList('data/departments.json')).filter(x=>x.published===true);
- host.innerHTML=items.length?items.map((d,i)=>{
-  const panelId='ges-department-panel-'+i;
-  const topics=String(d.focus||'').split('·').map(x=>x.trim()).filter(Boolean);
-  return `<details class="ges-department-accordion">
-   <summary class="ges-department-accordion-trigger" aria-controls="${panelId}">
-    <span class="ges-department-accordion-number">${safe(d.number||String(i+1).padStart(2,'0'))}</span>
-    <span class="ges-department-accordion-title">${safe(d.title||'GES Department')}</span>
-    <span class="ges-department-accordion-chevron" aria-hidden="true">›</span>
-   </summary>
-   <div class="ges-department-accordion-panel" id="${panelId}">
-    ${topics.length?`<div class="ges-department-accordion-topics">${topics.map(t=>`<span>${safe(t)}</span>`).join('')}</div>`:''}
-    <p>${safe(d.summary||'')}</p>
-   </div>
-  </details>`;
- }).join(''):'<p class="empty-state">GES department information will be published here soon.</p>';
- const accordions=[...host.querySelectorAll('.ges-department-accordion')];
- accordions.forEach(detail=>detail.addEventListener('toggle',()=>{
-  if(detail.open)accordions.forEach(other=>{if(other!==detail)other.open=false;});
- }));
+ host.innerHTML=items.length?items.map(d=>`<a class="ges-department-card" href="department-detail.html?slug=${encodeURIComponent(d.slug||'')}" aria-label="Open ${safe(d.title)} department details">
+  <span class="ges-department-icon">${departmentIconSvg(d.icon)}</span>
+  <span class="ges-department-kicker">GES DEPARTMENT · ${safe(d.number||'')}</span>
+  <h3>${safe(d.title||'Department')}</h3>
+  ${d.focus?`<span class="ges-department-focus">${safe(d.focus)}</span>`:''}
+  <p class="ges-department-summary">${safe(d.summary||'')}</p>
+  <span class="ges-department-card-action">More information coming soon <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+ </a>`).join(''):'<p class="empty-state">GES department information will be published here soon.</p>';
 }
 async function initDepartmentDetail(){
  const host=$('#departmentDetailArticle');if(!host)return;
