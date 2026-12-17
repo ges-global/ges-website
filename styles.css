@@ -10456,3 +10456,39 @@ html[dir="rtl"] .home-get-involved-actions{justify-content:flex-start}
   #homeProgramsList .home-program-card>img,
   #programList .program-list-card>img{aspect-ratio:16/9!important;height:auto!important;min-height:0!important;}
 }
+
+
+/* GES Stage 1 — Departments navigation dropdown and consistent accordion arrows. */
+#nav .departments-nav{display:flex;align-items:center;gap:5px;position:relative;white-space:nowrap}
+#nav .departments-nav>.drop-main-link{display:inline-flex;align-items:center;padding:10px 0;color:#344a5b;font-size:12px;font-weight:700;text-decoration:none;transition:color .2s}
+#nav .departments-nav>.drop-main-link:hover,
+#nav .departments-nav.active>.drop-main-link{color:var(--teal,#159a9c)}
+#nav .departments-nav>.drop-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:22px;padding:8px 2px;border:0;background:transparent;color:#344a5b;font:700 12px 'DM Sans',Arial,sans-serif;line-height:1;cursor:pointer;transition:transform .2s ease,color .2s ease}
+#nav .departments-nav>.drop-menu{min-width:270px;max-width:min(340px,calc(100vw - 32px));max-height:min(72vh,560px);overflow-y:auto;overflow-x:hidden;padding:9px;z-index:1000}
+#nav .departments-nav>.drop-menu a{display:flex;align-items:center;min-height:36px;padding:8px 10px;border-radius:6px;color:#29485d;font-size:12.5px;line-height:1.4;text-decoration:none;white-space:normal}
+#nav .departments-nav>.drop-menu a:hover,
+#nav .departments-nav>.drop-menu a:focus-visible{background:#edf7f6;color:#087f83}
+header.header #nav .drop>.drop-toggle{transition:transform .2s ease,color .2s ease}
+header.header #nav .drop.expanded>.drop-toggle{transform:rotate(180deg);color:#087f83}
+.op-category-main .op-category-chevron{display:inline-block;transition:transform .2s ease}
+.op-category-main[aria-expanded="true"] .op-category-chevron{transform:rotate(180deg)}
+.faq-list details summary,
+.team-bio-more summary{position:relative}
+.faq-list details summary::after,
+.team-bio-more summary::after{content:"⌄"!important;display:inline-block!important;margin-inline-start:9px;font-size:17px;line-height:1;transition:transform .2s ease}
+.faq-list details[open] summary::after,
+.team-bio-more[open] summary::after{content:"⌄"!important;transform:rotate(180deg)}
+@media (max-width:760px){
+  header.header #nav .departments-nav{
+    display:grid!important;grid-template-columns:minmax(0,max-content) 42px;grid-template-areas:"main toggle" "menu menu";
+    width:100%;gap:0;align-items:center;white-space:normal
+  }
+  header.header #nav .departments-nav>.drop-main-link{grid-area:main;justify-self:start;width:max-content;padding:10px 0}
+  header.header #nav .departments-nav>.drop-toggle{grid-area:toggle;justify-self:start;width:42px!important;min-height:36px;padding:10px 0!important}
+  header.header #nav .departments-nav>.drop-menu{grid-area:menu;position:static!important;inset:auto!important;width:100%!important;min-width:0!important;max-width:100%!important;max-height:min(60vh,480px);margin:7px 0 5px!important;padding:8px 10px!important;border:1px solid #e3eaee!important;border-radius:10px!important;background:#f8fbfc!important;box-shadow:inset 0 1px 2px rgba(18,59,93,.04)!important;overflow-y:auto!important}
+  header.header #nav .departments-nav:not(.expanded)>.drop-menu{display:none!important}
+  header.header #nav .departments-nav.expanded>.drop-menu{display:grid!important}
+  header.header #nav .departments-nav>.drop-menu a{min-height:38px!important;padding:8px 10px!important;font-size:13px!important}
+  html[dir="rtl"] .faq-list details summary,
+  html[dir="rtl"] .team-bio-more summary{padding-right:0;padding-left:28px}
+}
