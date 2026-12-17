@@ -38,7 +38,7 @@
   {
     "category": "Programs & Learning",
     "question": "Are GES programs free?",
-    "answer": "GES aims to make learning and opportunity information accessible. Any fees, costs or participation conditions will be clearly stated in the relevant program announcement. Do not assume that an external course or service is free unless its provider confirms it.",
+    "answer": "Yes. All programs, classes, learning activities and services provided directly by Global Elite Students are free of charge. Opportunities offered by external providers may have separate conditions or fees, which must be confirmed with the provider.",
     "published": true
   },
   {
@@ -80,7 +80,7 @@
   {
     "category": "Membership & GES ID",
     "question": "What is a GES ID and how can I get one?",
-    "answer": "A GES ID is intended to help identify a registered GES member. If ID services are available for your membership category, the team will share the relevant process after reviewing your membership information. Use the official verification page only when you have been issued an ID.",
+    "answer": "GES is not currently issuing membership IDs. If this service becomes available in the future, GES will publish the official process through its website and communication channels. Please do not treat an application submission as an issued ID.",
     "published": true
   },
   {
@@ -104,7 +104,7 @@
   {
     "category": "Events, Stories & Achievements",
     "question": "How can I learn about GES events and webinars?",
-    "answer": "Check the Events page and GES official communication channels for announcements, registration details and updates.",
+    "answer": "GES events and webinars are not currently available for registration through the website. When activities are scheduled and confirmed, their details will be announced through official GES channels.",
     "published": true
   },
   {
@@ -123,6 +123,12 @@
     "category": "Contact & Support",
     "question": "How can I correct information I submitted?",
     "answer": "Contact GES through an official channel and explain which submission needs correction. Share only the information needed to identify your submission, and avoid sending sensitive documents unless a verified GES representative explains a necessary and secure process.",
+    "published": true
+  },
+  {
+    "category": "Events, Stories & Achievements",
+    "question": "Are GES achievements currently available?",
+    "answer": "The Achievements section is not currently available on the website. GES will share confirmed achievement information through its official channels when it is ready for publication.",
     "published": true
   }
 ]
