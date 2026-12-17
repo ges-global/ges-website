@@ -1,0 +1,23 @@
+/* GES Impact Stories inactive-state notice: plain text, no empty card or image frame. */
+.impact-stories-coming-soon{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  min-height:120px;
+  margin:0 auto;
+  padding:28px 18px;
+  background:transparent;
+  border:0;
+  box-shadow:none;
+  text-align:center;
+}
+.impact-stories-coming-soon p{
+  margin:0;
+  color:#526170;
+  font-size:16px;
+  line-height:1.7;
+  font-weight:600;
+}
+html[dir="rtl"] .impact-stories-coming-soon{text-align:center}
+@media(max-width:600px){.impact-stories-coming-soon{min-height:100px;padding:22px 14px}.impact-stories-coming-soon p{font-size:14px}}
