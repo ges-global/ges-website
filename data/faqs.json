@@ -2,127 +2,103 @@
   {
     "category": "About GES",
     "question": "What is Global Elite Students (GES)?",
-    "answer": "Global Elite Students (GES) is a youth-led, volunteer-powered international learning community. We connect young people with educational resources, practical skills, leadership experiences and opportunities to contribute positively to their communities.",
+    "answer": "Global Elite Students (GES) is a youth-led organization founded in Afghanistan. It works to connect young people and women with equitable education, practical skills, leadership development, and meaningful opportunities through learning and community action.",
     "published": true
   },
   {
     "category": "About GES",
-    "question": "What is the purpose of GES?",
-    "answer": "Our purpose is to help young people grow through learning, skills development and meaningful participation. We encourage education, digital confidence, leadership, creativity and community service.",
+    "question": "What is GES's mission?",
+    "answer": "GES works to expand access to education, support practical and digital skills, encourage youth leadership and creativity, and help learners contribute positively to their communities.",
     "published": true
   },
   {
     "category": "About GES",
-    "question": "Is GES an international organization?",
-    "answer": "GES has an international outlook and welcomes connections with students, volunteers and partners across borders. Our work has roots in Afghanistan, while our learning community and ambitions extend internationally.",
-    "published": true
-  },
-  {
-    "category": "About GES",
-    "question": "Who can participate in GES activities?",
-    "answer": "Students and young people interested in learning, personal development and community contribution are welcome to explore our activities. Specific requirements may vary by program or opportunity and will be stated in its announcement.",
+    "question": "Who can take part in GES programs?",
+    "answer": "Young people and women interested in learning and community participation can explore GES programs. Any age, eligibility, or participation requirements specific to an activity will be stated in its announcement.",
     "published": true
   },
   {
     "category": "Programs & Learning",
-    "question": "What programs and learning areas does GES support?",
-    "answer": "GES supports learning in English and language development, computer and digital skills, artificial intelligence, drawing and visual arts, calligraphy, public speaking, declamation, leadership and other educational activities.",
+    "question": "What learning areas does GES support?",
+    "answer": "GES supports education and learning access, English and communication, computer and digital skills, artificial intelligence awareness, mathematics and science, Islamic education, youth leadership, and arts and cultural expression. Available activities vary by program.",
     "published": true
   },
   {
     "category": "Programs & Learning",
-    "question": "Are GES classes and activities online or in person?",
-    "answer": "Learning formats depend on the activity. GES may organize online sessions, webinars and virtual classes, while other activities may be arranged locally when possible. Please check each announcement for its format.",
+    "question": "Are GES programs and services free?",
+    "answer": "Yes. Programs and services provided directly by GES are free. If GES shares an external course or opportunity, any fees or costs set by the external provider are separate and should be checked on that provider's official website.",
     "published": true
   },
   {
     "category": "Programs & Learning",
-    "question": "Are GES programs free?",
-    "answer": "GES aims to make learning and opportunity information accessible. Any fees, costs or participation conditions will be clearly stated in the relevant program announcement. Do not assume that an external course or service is free unless its provider confirms it.",
+    "question": "Are activities online or in person?",
+    "answer": "The format depends on the activity and local arrangements. Some learning and information-sharing activities may take place online, while selected activities may be organized in person. Check the specific announcement for confirmed details.",
     "published": true
   },
   {
     "category": "Programs & Learning",
-    "question": "Does GES provide English and computer training?",
-    "answer": "English language development and computer or digital skills are among GES learning areas. Available classes, schedules and levels depend on the activities announced by the team.",
-    "published": true
-  },
-  {
-    "category": "Programs & Learning",
-    "question": "Does GES offer AI or creative skills learning?",
-    "answer": "GES supports awareness and learning in artificial intelligence and creative areas such as drawing and calligraphy. The subjects and format available may vary by learning cycle.",
+    "question": "Does GES provide English, computer, or AI learning?",
+    "answer": "English, digital skills, and AI awareness are among GES's learning areas. The availability, schedule, and level of each activity depend on current programs and announcements.",
     "published": true
   },
   {
     "category": "Opportunities & Scholarships",
-    "question": "Does GES provide scholarships directly?",
-    "answer": "GES shares scholarship and educational opportunity information and may provide guidance to help learners understand application processes. Scholarships are offered and awarded by their respective providers; GES cannot guarantee selection or funding.",
+    "question": "Does GES award scholarships directly?",
+    "answer": "GES shares information about scholarships and other educational opportunities and may provide general guidance. Scholarships are awarded by their respective providers; GES cannot guarantee selection or funding.",
     "published": true
   },
   {
     "category": "Opportunities & Scholarships",
-    "question": "Can GES help me find international courses and opportunities?",
-    "answer": "GES aims to connect learners with relevant courses, scholarships, events, training and other opportunities. Applicants should always review the official provider’s eligibility criteria, deadlines and instructions.",
+    "question": "How can I check an opportunity before applying?",
+    "answer": "Read the opportunity details carefully and follow its official provider or application link. Confirm eligibility, deadlines, required documents, location, and any fees directly with the provider.",
     "published": true
   },
   {
-    "category": "Membership & GES ID",
-    "question": "How can I become a GES member?",
-    "answer": "Visit the Become a Member page and complete the membership application. The GES team reviews submissions and communicates any next steps through the contact details provided.",
+    "category": "Membership",
+    "question": "How can I express interest in becoming a GES member?",
+    "answer": "You can use the Become a Member application page to submit your information. Submitting a form does not by itself confirm acceptance; the GES team will communicate any next steps through the contact details you provide.",
     "published": true
   },
   {
-    "category": "Membership & GES ID",
-    "question": "Does submitting a membership form guarantee acceptance?",
-    "answer": "No. Submitting an application expresses your interest; it does not automatically confirm membership. Membership is confirmed only through an official communication from GES.",
+    "category": "Membership",
+    "question": "Does GES currently issue membership cards or GES ID numbers?",
+    "answer": "No. A membership card and membership ID-number system are not currently available. Please do not expect an ID card or number after submitting a membership application.",
     "published": true
   },
   {
-    "category": "Membership & GES ID",
-    "question": "What is a GES ID and how can I get one?",
-    "answer": "A GES ID is intended to help identify a registered GES member. If ID services are available for your membership category, the team will share the relevant process after reviewing your membership information. Use the official verification page only when you have been issued an ID.",
+    "category": "Membership",
+    "question": "Does submitting an application guarantee membership?",
+    "answer": "No. An application records your interest and is subject to review. Membership is confirmed only through an official communication from GES.",
     "published": true
   },
   {
     "category": "Volunteering & Partnerships",
     "question": "How can I volunteer with GES?",
-    "answer": "Visit the Volunteer With Us page and submit the volunteer form. You can describe your interests, skills and the ways you would like to contribute. Available roles depend on current activities and team needs.",
+    "answer": "Visit the Volunteer With Us page and submit the volunteer application. You can describe your interests, skills, and availability. Roles depend on current activities and team needs; age-appropriate responsibilities and safeguarding considerations apply to younger volunteers.",
     "published": true
   },
   {
     "category": "Volunteering & Partnerships",
     "question": "Do I need previous experience to volunteer?",
-    "answer": "Not every volunteer role requires previous experience. Some roles may require specific skills or availability, which will be explained in the relevant announcement or discussed by the team.",
+    "answer": "Not every role requires previous experience. If a role needs particular skills, experience, or availability, those expectations will be explained by the GES team.",
     "published": true
   },
   {
     "category": "Volunteering & Partnerships",
     "question": "Can an organization or institution partner with GES?",
-    "answer": "Yes. Organizations, educational institutions and initiatives can contact GES through the Partner With GES page to introduce their work and suggest areas for collaboration. A partnership is confirmed only after mutual agreement.",
-    "published": true
-  },
-  {
-    "category": "Events, Stories & Achievements",
-    "question": "How can I learn about GES events and webinars?",
-    "answer": "Check the Events page and GES official communication channels for announcements, registration details and updates.",
-    "published": true
-  },
-  {
-    "category": "Events, Stories & Achievements",
-    "question": "Can I share my learning experience or story with GES?",
-    "answer": "Yes. You can use the Share Your Story form on the Impact Stories page to submit an experience related to learning, participation or contribution. Submissions are reviewed before any story is published.",
+    "answer": "Organizations, educational institutions, and community initiatives can use the Partner With GES page to introduce their work and suggest areas for collaboration. A partnership begins only after both sides agree on its scope and arrangements.",
     "published": true
   },
   {
     "category": "Contact & Support",
-    "question": "How can I contact Global Elite Students?",
-    "answer": "Use the Contact page or the official email address listed on this website: globalelitestudents@gmail.com. You can also follow the official GES social media links provided on the site.",
+    "question": "How can I contact GES?",
+    "answer": "Use the Contact page or the official email address listed on this website: globalelitestudents@gmail.com. You can also use the official social media links provided on the site.",
     "published": true
   },
   {
     "category": "Contact & Support",
-    "question": "How can I correct information I submitted?",
-    "answer": "Contact GES through an official channel and explain which submission needs correction. Share only the information needed to identify your submission, and avoid sending sensitive documents unless a verified GES representative explains a necessary and secure process.",
+    "question": "Are GES events and achievement programs currently available?",
+    "answer": "Events and achievement programs are not currently active as regular GES services. Any confirmed activity or new program will be announced through official GES channels.",
     "published": true
   }
 ]
