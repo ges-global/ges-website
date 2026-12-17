@@ -30,7 +30,7 @@
 </div></section>
 <section class="section impact-stories-latest" id="stories"><div class="wrap">
 <div class="section-head impact-stories-section-head"><div><p class="eyebrow">LATEST FROM GES</p><h2>Stories &amp; updates</h2><p>The latest news and success stories from our community.</p></div></div>
-<form class="story-search-form" id="storySearchForm" onsubmit="return false;" role="search">
+<form hidden class="story-search-form" id="storySearchForm" onsubmit="return false;" role="search">
 <label class="story-search-title" for="storySearch">Search by member name</label>
 <div class="story-search-controls">
 <span aria-hidden="true" class="story-search-icon">⌕</span>
@@ -38,13 +38,13 @@
 <button class="btn btn-primary" id="storySearchButton" type="submit">Search <span aria-hidden="true">→</span></button>
 </div>
 </form>
-<div class="story-search-share"><a class="btn btn-outline" href="#share-story">Share your story <span aria-hidden="true">→</span></a></div>
+<div hidden class="story-search-share"><a class="btn btn-outline" href="#share-story">Share your story <span aria-hidden="true">→</span></a></div>
 <div class="story-list-shell" id="storyListShell">
-<div class="card-grid listing-grid impact-story-grid" id="storyList"><div class="empty-state"><h3>New stories are coming soon</h3><p>We are bringing together experiences and updates from GES learners, volunteers and community members. Have a story to share? We would be glad to hear from you.</p></div></div>
+<div class="impact-stories-coming-soon" id="storyList"><p>GES Impact Stories will be published soon.</p></div>
 <div class="story-load-more-wrap" hidden="" id="storyLoadMoreWrap"><button class="btn btn-outline" id="storyLoadMore" type="button">Load more stories <span aria-hidden="true">↓</span></button></div>
 </div>
 </div></section>
-<section class="section impact-share-section" id="share-story">
+<section hidden class="section impact-share-section" id="share-story">
 <div class="wrap impact-share-layout">
 <div class="impact-share-intro">
 <p class="eyebrow">GET FEATURED</p>
